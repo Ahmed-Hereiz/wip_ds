@@ -1,7 +1,7 @@
 """Exploration -- what each bundle's cordis.patch.yml changes in DSH's profile, and how broadly.
 
 Population: common.population() (1,914 bundles). DSH's profile: the 187 rows of its base and web-app layers at the end
-of collection (official_rows.csv; their settings and on/off state in experiment-v3/RQ2/conflicts.py), grouped by DSH's
+of collection (official_rows.csv; their settings and on/off state in RQs/RQ2/conflicts.py), grouped by DSH's
 own package groups (official_groups.py -> data/official_row_groups.json; packages/README.md).
 Each top-level step of a bundle's patches (rows inside agent presets are not counted) is one of:
   own plugin       inserts a row with a new id that loads the bundle's own package

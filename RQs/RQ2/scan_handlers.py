@@ -6,7 +6,7 @@ bail / parallel registration on an agent-loop event (agent/, tools/, llm/, appro
 every `tools.guard(` / `tools.restrict(` call, writes the handler body (comments stripped, first 4,000 chars).
 Output: out/handlers.jsonl  {bundle_id, event, file, body}
 
-  ./run_sail.sh python3 -u ../experiment-v2/RQ2/scan_handlers.py      (from ~/dsh-plugin/2_extraction)
+  ./run_sail.sh python3 -u ../RQs/RQ2/scan_handlers.py      (from ~/dsh-plugin/2_extraction)
 """
 
 import csv

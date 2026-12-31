@@ -1,6 +1,6 @@
 """Names that bundles register into DSH services, so collisions can be found (run on sail; needs the clones).
 
-Population and files: as experiment-v3/RQ1/scan_layers.py (the code DSH loads, followed from the package entries,
+Population and files: as RQs/RQ1/scan_layers.py (the code DSH loads, followed from the package entries,
 at the collected commit; experiment/RQ3/code_scan.reachable). Literal names only (template strings skipped); calls must go through the Cordis context (ctx. / this.ctx.),
 so bundled third-party libraries with their own register() APIs are not counted.
 With --official, scans the official packages of the DSH release in ~/dsh-sandbox instead (lib/*.js), so DSH's
@@ -15,7 +15,7 @@ Per bundle (out/names.jsonl, or data/official_names.jsonl with --official):
   slots     UI cells:        slots.register({ name: 'slot', id: 'cell', priority? ...  ->  "slot#cell"
   skills    skill names:     skills.register({ name: 'x' ...
 
-    ./run_sail.sh python3 -u ../experiment-v3/RQ2/scan_names.py          (from ~/dsh-plugin/2_extraction)
+    ./run_sail.sh python3 -u ../RQs/RQ2/scan_names.py          (from ~/dsh-plugin/2_extraction)
     python3 scan_names.py --official                                        (locally)
 """
 
@@ -92,7 +92,7 @@ def official():
 def bundles():
     sys.path.insert(0, str(ROOT / "experiment" / "RQ3"))
     import code_scan
-    ids = set((ROOT / "experiment-v3" / "RQ1" / "data" / "population_ids.txt").read_text().split())
+    ids = set((ROOT / "RQs" / "RQ1" / "data" / "population_ids.txt").read_text().split())
     allrows = list(csv.DictReader(open(ROOT / "data" / "bundles.csv", encoding="utf-8")))
     dirs = defaultdict(set)
     for r in allrows:

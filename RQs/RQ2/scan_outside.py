@@ -21,7 +21,7 @@ Per bundle (out/outside.jsonl):
   services_used   ctx.<key> accesses that are not Cordis core properties (DSH vendor/cordis reflect.ts mixins)
   provides        services the bundle provides (ctx.provide / ctx.set / super(ctx, 'x') in a Service class)
 
-    cd ~/dsh-plugin/2_extraction && ./run_sail.sh python3 -u ../experiment-v2/RQ2/scan_outside.py
+    cd ~/dsh-plugin/2_extraction && ./run_sail.sh python3 -u ../RQs/RQ2/scan_outside.py
 """
 
 import csv

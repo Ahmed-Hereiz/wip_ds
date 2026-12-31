@@ -28,8 +28,8 @@ Per bundle (out/layers.jsonl):
              { kind: 'enter', messages } after next() is not a stop;
              returns_value: returns something other than next(), undefined, or nothing
 
-    scp scan_layers.py data/population_ids.txt sail:~/dsh-plugin/experiment-v3/RQ1/...
-    ssh sail 'cd ~/dsh-plugin/2_extraction && ./run_sail.sh python3 -u ../experiment-v3/RQ1/scan_layers.py'
+    scp scan_layers.py data/population_ids.txt sail:~/dsh-plugin/RQs/RQ1/...
+    ssh sail 'cd ~/dsh-plugin/2_extraction && ./run_sail.sh python3 -u ../RQs/RQ1/scan_layers.py'
 """
 
 import csv

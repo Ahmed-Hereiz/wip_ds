@@ -15,7 +15,7 @@ Inputs
   out/names.jsonl         command and skill names bundles register, and more tool / route / UI cell names
                           (scan_names.py; unioned with layers.jsonl)
   data/official_names.jsonl  the same names in DSH's own packages (scan_names.py --official)
-  experiment-v2/RQ2/out/skills.csv     SKILL.md files in bundles (dot-folders such as .claude/ left out)
+  RQs/RQ2/out/skills.csv     SKILL.md files in bundles (dot-folders such as .claude/ left out)
 """
 
 import collections as C
@@ -28,7 +28,7 @@ from pathlib import Path
 HERE = Path(__file__).resolve().parent
 ROOT = HERE.parents[1]
 sys.path.insert(0, str(HERE.parent / "RQ1"))
-import layers  # noqa: E402  (also puts experiment-v3 and experiment/RQ4 on sys.path)
+import layers  # noqa: E402  (also puts RQs and experiment/RQ4 on sys.path)
 from common import population  # noqa: E402
 import rq4  # noqa: E402
 from rq4 import rq3  # noqa: E402
@@ -126,7 +126,7 @@ DSH_NAMES["slots"] = {n for n in DSH_NAMES["slots"] if not n.endswith("#")}     
 NM = Path.home() / "dsh-sandbox" / "app" / "node_modules" / "@deepseek-ai"
 DSH_NAMES["skills"] = {p.parent.name for p in NM.glob("*/*/*/SKILL.md")} | {p.parent.name for p in NM.glob("*/*/SKILL.md")}
 SKILLS = C.defaultdict(set)
-for r in csv.DictReader(open(ROOT / "experiment-v2" / "RQ2" / "out" / "skills.csv")):
+for r in csv.DictReader(open(ROOT / "RQs" / "RQ2" / "out" / "skills.csv")):
     if r["bundle_id"] in BY and not r["path"].startswith("."):
         SKILLS[r["bundle_id"]].add(r["skill"])
 
