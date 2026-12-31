@@ -1,0 +1,190 @@
+bundles 1,914 | DSH rows 191 in 42 package groups
+  own plugins added                bundles 1,726 (90.2%) | rows  2,415 | max 34
+  DeepSeek parts added             bundles   236 (12.3%) | rows    389 | max 27
+  DSH settings changed             bundles   104 (5.4%) | rows    243 | max 25
+  DSH rows removed                 bundles    70 (3.7%) | rows    194 | max 46
+  DSH rows enabled                 bundles    10 (0.5%) | rows     18 | max 5
+  DSH rows run from own copy       bundles     9 (0.5%) | rows    134 | max 73
+  copies of DSH rows (no change)   bundles    15 (0.8%) | rows    236 | max 78
+  turn-offs DSH already makes (no change) bundles    24 (1.3%) | rows    281 | max 23
+change DSH (>= 1 change): 147 (7.7%) | only add (own plugins / DeepSeek parts), no change: 1,719
+bundles by DSH groups changed: 0: 1767, 1: 97, 2: 20, 3: 7, 4: 5, 5: 4, 6: 1, 7: 3, 8: 2, 9: 1, 11: 2, 12: 2, 13: 1, 17: 1, 29: 1
+
+top 15 by groups changed, then own plugins (own / parts / settings / removed / enabled / own copy | copies):
+  @pentest-harness/dsh-base                groups 29 | 5/0/0/0/0/73 | 0 | S1N6H/pentest-harness (429*)
+      subagent (7/8): subagent, subagent-fork-in-process, subagent-spawn-in-process, tool-subagent, tool-subagent-control, tool-subagent-fork, tool-subagent-list-agents
+      session (6/12): session-checkpoint-policy, session-persistence-jsonl, session-projection, session-telemetry-otel, session-title, session-title-llm
+      core (6/6): agent, agent-default-model, agent-loop, session, system-prompt, tools
+      llm (5/8): llm, llm-deepseek, llm-pi-ai, llm-retry, token-meter
+      shell (5/5): bash-sandbox, pwsh-sandbox, shell-env, tool-bash, tool-pwsh
+      goal (4/4): command-goal, goal, goal-round-driver, tool-goal
+      interaction (4/4): approval, commands, permission, user-questions
+      fs (4/4): fs-observation-policy, fs-sandbox, tool-fs, tool-fs-search
+      compaction (3/4): command-compact, compaction-basic, tool-result-pruner
+      web (3/5): tool-web, web, web-search-deepseek
+      skill (3/3): skill, skill-filesystem, tool-skill
+      sandbox (2/2): sandbox, sandbox-policy
+      guard (2/2): repeat-tool-reminder, timeout-policy
+      jobs (2/2): jobs, tool-jobs
+      spill (2/2): spill-local, spill-policy
+      typert (2/2): typert, typert-loader
+      subprocess (1/1): subprocess
+      api (1/10): typert-gateway
+      context (1/4): agent-instructions
+      vendor/timer (1/1): timer
+      boot (1/4): hmr
+      plan (1/1): plan-mode
+      attachment (1/1): attachment-local
+      session-query (1/2): session-query-sqlite
+      credentials (1/3): credentials
+      todo (1/1): tool-todo
+      feedback (1/2): command-feedback
+      settings (1/1): settings
+      workflow (1/2): tool-workflow
+  @agi-fans/oh-my-dsh                      groups 17 | 32/27/25/0/0/1 | 61 | agi-fans/oh-my-dsh (33*)
+      web (3/5): tool-web, web, web-search-deepseek
+      core (3/6): agent-default-model, system-prompt, tools
+      preset (3/5): preset-cordis, preset-minimal, preset-standard
+      interaction (2/4): approval, permission
+      session (2/12): session-title, session-title-llm
+      llm (2/8): llm-deepseek, llm-deepseek-account
+      storage (1/3): storage-json
+      api (1/10): session-controller
+      schedule (1/1): schedule
+      ptc-runtime (1/1): ptc-runtime
+      sandbox (1/2): sandbox-policy
+      shell (1/5): shell-env
+      spill (1/2): spill-policy
+      credentials (1/3): credentials
+      workflow (1/2): tool-workflow
+      plan (1/1): plan-mode
+      skill (1/3): skill-filesystem
+  @pentest-harness/dsh-web-app             groups 13 | 5/0/1/1/0/53 | 0 | S1N6H/pentest-harness (429*)
+      client (34/59): client-hmr, connection, locale, modules, ui-agent-preset, ui-attachment, ui-brand-official, ui-commands, ui-conversation, ui-deliverables, ui-goal, ui-input-trigger, ui-jobs, ui-layout, ui-message-feedback, ui-model-selection, ui-permission, ui-plan, ui-reference, ui-renderer, ui-settings, ui-settings-general, ui-settings-models, ui-settings-plugin-inventory, ui-settings-plugins, ui-sidebar, ui-skill, ui-subagent, ui-theme, ui-tool, ui-trajectory, ui-user-questions, ui-workflow-run, ui-workspace
+      host (3/5): directory-picker, plugin-inventory, webserver
+      extensions (3/4): cordis-client-runner, cordis-host-runner, ui-cordis
+      storage (3/3): storage, storage-domain, storage-json
+      context (2/4): file-reference-local, session-reference
+      session (2/12): session-projection-cache, session-stats
+      bundle (2/2): web-runtime, web-startup
+      boot (1/4): hmr
+      api (1/10): api-remotes
+      workspace (1/1): workspace
+      session-query (1/2): session-log-download
+      feedback (1/2): message-feedback
+      core (1/6): system-prompt
+  corum-desktop                            groups 12 | 27/3/6/11/0/0 | 0 | kukucaiCndy/Corum-Harness (89*)
+      client (4/59): ui-model-selection, ui-open-in-app, ui-settings-models, ui-settings-plugins
+      core (2/6): agent-default-model, system-prompt
+      host (2/5): directory-picker, webserver
+      sandbox (1/2): sandbox
+      goal (1/4): goal-round-driver
+      subagent (1/8): subagent
+      session-query (1/2): session-log-download
+      storage (1/3): storage-domain
+      web (1/5): web
+      bundle (1/2): web-runtime
+      api (1/10): api-remotes
+      credentials (1/3): credentials
+  @teloa/bundle                            groups 12 | 12/4/16/13/0/0 | 0 | teloa-ai/teloa (19*)
+      client (7/59): client-hmr, product-analytics, ui-layout, ui-schedule, ui-settings-general, ui-settings-plugins, ui-sidebar
+      preset (4/5): agent-preset-registry, preset-cordis, preset-ptc, preset-standard
+      session (3/12): session-log-deepseek, session-telemetry-otel, working-directory
+      web (3/5): web-deepseek-api, web-fetch-http, web-search-deepseek
+      boot (2/4): hmr, plugin-manager
+      core (2/6): system-prompt, tools
+      attachment (1/1): attachment-local
+      host (1/5): desktop-product-telemetry
+      session-query (1/2): session-query-sqlite
+      sandbox (1/2): sandbox-policy
+      credentials (1/3): credentials
+      interaction (1/4): approval
+  @bees/dsh-plugin                         groups 11 | 3/3/11/4/3/0 | 0 | Bees-bot/bees-desktop (17*)
+      client (3/59): ui-chat, ui-schedule, ui-settings-models
+      subagent (3/8): tool-subagent, tool-subagent-control, tool-subagent-fork
+      web (2/5): tool-web, web-fetch-http
+      schedule (1/1): schedule
+      session-query (1/2): session-query-sqlite
+      preset (1/5): preset-standard
+      sandbox (1/2): sandbox-policy
+      bundle (1/2): web-runtime
+      llm (1/8): llm-deepseek
+      spill (1/2): spill-policy
+      core (1/6): agent-default-model
+  @dsh-cyber/harness-bundle                groups 11 | 1/0/7/5/5/0 | 0 | cyber-ai-agent/dsh-cyber (11*)
+      session (3/12): session-log-deepseek, session-telemetry-otel, session-title-llm
+      compaction (2/4): compaction-basic, tool-result-pruner
+      interaction (2/4): approval, permission
+      fs (2/4): tool-fs, tool-fs-search
+      shell (2/5): tool-bash, tool-pwsh
+      llm (1/8): plugin-package-inventory-deepseek
+      skill (1/3): skill-filesystem
+      sandbox (1/2): sandbox-policy
+      boot (1/4): hmr
+      workflow (1/2): tool-workflow
+      core (1/6): system-prompt
+  @univerjs/workspace-agent                groups  9 | 3/0/8/7/0/0 | 0 | dream-num/univer-workspace (2,269*)
+      client (7/59): connection, ui-permission, ui-reference, ui-settings-models, ui-settings-plugin-inventory, ui-settings-plugins, ui-sidebar
+      session-query (1/2): session-query-sqlite
+      attachment (1/1): attachment-local
+      session (1/12): session-persistence-jsonl
+      bundle (1/2): web-runtime
+      storage (1/3): storage-json
+      host (1/5): webserver
+      credentials (1/3): credentials
+      settings (1/1): settings
+  oh-my-dsh                                groups  8 | 12/2/4/6/0/0 | 0 | gulagala001/oh-my-dsh (39*)
+      client (2/59): ui-chat, ui-conversation
+      shell (2/5): bash-sandbox, pwsh-sandbox
+      jobs (1/2): jobs
+      sandbox (1/2): sandbox-policy
+      preset (1/5): agent-preset-registry
+      interaction (1/4): approval
+      fs (1/4): fs-observation-policy
+      core (1/6): system-prompt
+  @open-slidestudio/dsh-slides-bundle      groups  8 | 3/2/4/46/0/0 | 0 | aa2246740/dsh-slidestudio (24*)
+      client (42/59): ui-agent-preset, ui-approval, ui-attachment, ui-brand-official, ui-chat, ui-commands, ui-conversation, ui-deliverables, ui-goal, ui-input-trigger, ui-jobs, ui-layout, ui-message-feedback, ui-model-selection, ui-open-in-app, ui-permission, ui-plan, ui-plugin-manager, ui-reference, ui-schedule, ui-settings-account, ui-settings-agent-loop, ui-settings-general, ui-settings-models, ui-settings-plugin-inventory, ui-settings-plugins, ui-settings-shell, ui-settings-subagent, ui-settings-web-search, ui-sidebar, ui-sidebar-browser, ui-sidebar-documentpreview, ui-sidebar-files, ui-sidebar-right, ui-sidebar-terminal, ui-skill, ui-subagent, ui-tool, ui-trajectory, ui-user-questions, ui-workflow-run, ui-workspace
+      core (2/6): agent-default-model, system-prompt
+      llm (1/8): llm-pi-ai
+      host (1/5): directory-picker
+      preset (1/5): agent-preset-registry
+      extensions (1/4): ui-cordis
+      session-query (1/2): session-log-download
+      session (1/12): session-telemetry-otel
+  dsh-remote-ssh                           groups  7 | 13/6/2/6/0/0 | 0 | Yan-Zero/dsh-remote-ssh (12*)
+      shell (2/5): bash-sandbox, pwsh-sandbox
+      host (1/5): directory-picker
+      subprocess (1/1): subprocess
+      sandbox (1/2): sandbox-policy
+      fs (1/4): fs-sandbox
+      spill (1/2): spill-local
+      interaction (1/4): approval
+  dsh-profile-tavern                       groups  7 | 6/2/8/1/0/0 | 0 | flizzywine/dsh-tavern (1,213*)
+      shell (2/5): bash-sandbox, pwsh-sandbox
+      interaction (2/4): approval, permission
+      sandbox (1/2): sandbox-policy
+      session (1/12): session-persistence-jsonl
+      storage (1/3): storage-json
+      client (1/59): ui-agent-preset
+      preset (1/5): agent-preset-registry
+  dsh-tavern-plugin                        groups  7 | 2/2/8/1/0/0 | 0 | flizzywine/dsh-tavern (1,213*)
+      shell (2/5): bash-sandbox, pwsh-sandbox
+      interaction (2/4): approval, permission
+      sandbox (1/2): sandbox-policy
+      session (1/12): session-persistence-jsonl
+      storage (1/3): storage-json
+      client (1/59): ui-agent-preset
+      preset (1/5): agent-preset-registry
+  dsh-code                                 groups  6 | 4/9/3/2/1/0 | 9 | qiz029/dscode (998*)
+      host (1/5): webserver
+      session-query (1/2): session-query-sqlite
+      preset (1/5): agent-preset-registry
+      boot (1/4): hmr
+      skill (1/3): skill-filesystem
+      api (1/10): session-controller
+  @pawwork/dsh-bundle                      groups  5 | 8/5/4/4/1/0 | 0 | Astro-Han/pawwork (203*)
+      web (3/5): tool-web, web, web-search-deepseek
+      llm (2/8): llm-deepseek, llm-deepseek-account
+      session-query (1/2): session-query-sqlite
+      host (1/5): directory-picker
+      bundle (1/2): web-runtime

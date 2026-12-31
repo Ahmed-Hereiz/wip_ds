@@ -1,0 +1,20 @@
+bundles with code 1,711 | need a program, remote/local service, or credential 798 (46.6%)
+  npm packages / npm libraries: 1,094 (63.9%) | checked 189 (17.3%)
+  npm packages / official DSH packages: 913 (53.4%) | checked 157 (17.2%)
+  npm packages / other bundles: 51 (3.0%) | checked 7 (13.7%)
+  Remote services / other web services (search, chat apps, ...): 315 (18.4%) | checked 0 (0.0%)
+  Remote services / code or package hosting: 294 (17.2%) | checked 0 (0.0%)
+  Remote services / model providers: 201 (11.7%) | checked 0 (0.0%)
+  Local services / localhost URLs: 441 (25.8%) | checked 0 (0.0%)
+  Programs / OS tools: 164 (9.6%) | checked 135 (82.3%)
+  Programs / git / GitHub CLI: 56 (3.3%) | checked 50 (89.3%)
+  Programs / other CLIs (ffmpeg, adb, ...): 43 (2.5%) | checked 41 (95.3%)
+  Programs / Node, Python, or package managers: 38 (2.2%) | checked 31 (81.6%)
+  Credentials / API keys / tokens in env: 98 (5.7%) | checked 5 (5.1%)
+  Platform & runtime / operating system: 483 (28.2%) | checked 408 (84.5%)
+  Platform & runtime / Node version: 103 (6.0%) | checked 25 (24.3%)
+  credentials with a ?? / || default: 80
+guarded import: 210
+services: use 1,311 | inject 1,369 | ctx.get 757 | undeclared 416 (31.7% of users) | other bundle's service 266
+  undeclared: agents 41, llm 41, tools 39, remote 36, sessions 35, fs 34, skills 29, slots 28, settings 25, credentials 25, workspaceRegistry 25, attachments 24
+  other bundles' services: workspaces 60, uiWorkspace 42, sessionController 34, wework 21, profileContext 14, betterSidebar 13, uiSkinLoader 12, workdshIdentity 6, pluginManager 5, weworkDesktop 4

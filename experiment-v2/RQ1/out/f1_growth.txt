@@ -1,0 +1,21 @@
+Finding 1: growth (cumulative, Jun 10 - Oct 22, 2026)
+
+(a) Bundles published on npm / packages: total 885 | before Jun 10 0 | at Aug 13 52 (5.9%) | added since Aug 13 833 (94.1%) | added in last 30 days 131 (14.8%)
+(b) Commits to bundles (1,051 repos) / commits: total 169,611 | before Jun 10 3,062 | at Aug 13 16,022 (9.4%) | added since Aug 13 153,589 (90.6%) | added in last 30 days 61,528 (36.3%)
+(c) Bundles created / bundles: total 1,914 | before Jun 10 202 | at Aug 13 527 (27.5%) | added since Aug 13 1,387 (72.5%) | added in last 30 days 256 (13.4%)
+(c) Bundles created / repositories: total 1,055 | before Jun 10 136 | at Aug 13 331 (31.4%) | added since Aug 13 724 (68.6%) | added in last 30 days 89 (8.4%)
+(d) Discussions and issues / discussions (DSH repository): total 10,521 | before Jun 10 0 | at Aug 13 538 (5.1%) | added since Aug 13 9,983 (94.9%) | added in last 30 days 3,032 (28.8%)
+(d) Discussions and issues / issues (915 third-party bundle repos): total 30,590 | before Jun 10 0 | at Aug 13 1,360 (4.4%) | added since Aug 13 29,230 (95.6%) | added in last 30 days 14,279 (46.7%)
+
+npm packages per week after Aug 13: 453, 124, 62, 51, 33, 31, 34, 26, 38, 23, 10
+bundles created per week after Aug 13: 928, 105, 89, 38, 100, 41, 45, 73, 26, 112
+
+weekly series Aug 13 - Oct 22 (10 weeks): Mann-Kendall test and Sen's slope
+  npm packages                         453   124    62    51    33    31    34    26    38    23 | S=-33 z=-2.86 p=0.004 | Sen -10.0/week
+  commits touching bundles           24348 19099 14032 11098 11725 12869 13775 14861 14716 16333 | S=1 z=0.00 p=1.000 | Sen +114.0/week
+  bundles created                      928   105    89    38   100    41    45    73    26   112 | S=-13 z=-1.07 p=0.283 | Sen -9.5/week
+  new developers (first repo)          449    71    31    15    35    24    19    29    16     8 | S=-29 z=-2.50 p=0.012 | Sen -7.0/week
+  discussions (DSH repository)        3357  1203   766   608   804   751   852   587   606   861 | S=-15 z=-1.25 p=0.210 | Sen -49.5/week
+  issues (third-party bundle repos)   2853  2677  2347  2202  2560  2439  2505  3118  3647  4374 | S=17 z=1.43 p=0.152 | Sen +118.5/week
+
+issues until END 30,590 | by the repo owner 9,302 (30.4%) | by github-actions/bots 350 | by other users 20,938 (end of August 5,598) | repos with an issue 777 | issue authors 8,593

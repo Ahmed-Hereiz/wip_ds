@@ -1,0 +1,64 @@
+coded 419 / input 419 | missing []
+4 bugs: 265 (63.2%) | excluded 154: feature_request 46, question 26, intended_behavior 22, duplicate 20, misuse_or_user_config 18, off_topic 16, test 6
+  bugs by category: Q&A 162, General 99, Ideas 4 | [bug]-tagged title: 71
+
+=== BUG TYPE  (ours | Zhang et al.)
+   134  50.6% |  67.0  Functional
+    73  27.5% |   7.6  Compatibility
+    28  10.6% |  17.9  Usability & UI
+    27  10.2% |   5.9  Performance
+     3   1.1% |   1.7  Security
+
+=== ROOT CAUSE  (ours | Zhang et al.)
+    63  23.8% |  15.9  Configuration & Setup
+    36  13.6% |  21.4  API & Integration Errors
+    29  10.9% |   6.6  State & Context Management
+    25   9.4% |     -  Unknown
+    21   7.9% |  10.5  Environment & Platform Compatibility
+    17   6.4% |   4.1  Permissions & Security
+    16   6.0% |  11.1  User Interaction & UI
+    15   5.7% |   8.0  Performance & Resource Limits
+    12   4.5% |   6.8  Command Execution & Parsing
+    11   4.2% |   5.6  Code & File Handling
+     8   3.0% |  10.0  AI Logic & Behavior
+     6   2.3% |     -  Implementation Logic Errors
+     6   2.3% |     -  Plugin & Extension Errors
+  subcategories: Configuration & Setup/Misconfigured Tools / Files 26; Unknown/None 25; Configuration & Setup/Installation & Update Problems 25; State & Context Management/State Reset / Corruption 17; API & Integration Errors/Third-Party Integration 13; Permissions & Security/Security Restrictions 12; Environment & Platform Compatibility/OS / Platform Restrictions 11; User Interaction & UI/UI Rendering / Display 11; API & Integration Errors/Malformed Input Handling 9; Configuration & Setup/Path & Directory Problems 7; State & Context Management/Session Persistence Issues 7; API & Integration Errors/API Structure / Validation 7; Performance & Resource Limits/Memory / Context Exceeded 6; Command Execution & Parsing/Process Control 6; Environment & Platform Compatibility/Node Version Issues 6; API & Integration Errors/Network / Proxy / VPN Issues 6; Code & File Handling/Line Endings & Encoding 5; User Interaction & UI/Input / Output Handling 5; AI Logic & Behavior/Incorrect Output 4; Permissions & Security/Insufficient Permissions 4; Performance & Resource Limits/Infinite Loops / Recursion 4; Code & File Handling/Large File Issues 3; State & Context Management/Instruction / Memory Handling 3; Code & File Handling/File State Management 3; Configuration & Setup/Environment Variable Issues 3
+
+=== SYMPTOM  (ours | Zhang et al.)
+    55  20.8% |   4.3  Installation & Setup
+    34  12.8% |  12.7  Command Execution
+    33  12.5% |  18.3  API & Server Communication
+    26   9.8% |  14.0  CLI/Terminal Experience
+    24   9.1% |   5.8  Session & State Management
+    19   7.2% |   5.4  Configuration & State
+    14   5.3% |   3.0  Integration & Compatibility
+    11   4.2% |   6.3  User Feedback & Usability
+    10   3.8% |   6.7  Authentication & Access
+     9   3.4% |   7.3  Code & File Operations
+     6   2.3% |   7.0  AI Model & Output Control
+     6   2.3% |   2.5  Model Selection & Availability
+     6   2.3% |   0.9  Image & Media Handling
+     4   1.5% |     -  Performance Degradation
+     3   1.1% |   3.3  Security & Data Management
+     3   1.1% |   1.0  Cost & Billing
+     2   0.8% |   1.4  Hook & Automation Issues
+  subcategories: Installation & Setup/Package Management 30; CLI/Terminal Experience/UI Rendering Problems 19; Session & State Management/Session Persistence 18; Installation & Setup/Platform Compatibility 14; API & Server Communication/API Errors & Status Codes 12; Command Execution/Interrupted Sessions 11; Configuration & State/Settings Persistence 11; Command Execution/Timeouts & Hanging 11; User Feedback & Usability/Misleading Output 9; API & Server Communication/Connection/Timeout Issues 9; Installation & Setup/Shell/Environment Issues 8; Integration & Compatibility/Third-party Tool Support 7; API & Server Communication/Invalid/Blocked Requests 6; Command Execution/Unsupported Commands 6; Image & Media Handling/Image Upload/Processing Errors 6; API & Server Communication/API Schema & Contract Errors 6; Authentication & Access/Permissions/Authorization 6; Command Execution/Shell & Terminal Bugs 6; Code & File Operations/File/Folder Structure 5; Integration & Compatibility/Proxy/VPN/Networking 4; Session & State Management/Unsaved Progress & Task Resumption 3; AI Model & Output Control/Misleading/Incorrect AI Output 3; CLI/Terminal Experience/Input & Keybinding Issues 3; Configuration & State/State Persistence Issues 3; Configuration & State/Env Variables & Paths 3
+
+=== LOCATION  (ours | Zhang et al.)
+    70  26.4% |  25.0  Command Execution & Monitoring
+    65  24.5% |  16.3  User Interface & Interaction
+    41  15.5% |   6.4  LLM Reasoning & Planning
+    34  12.8% |   9.1  State & Memory Management
+    24   9.1% |  37.6  Tool / API Orchestration
+    14   5.3% |   5.6  Prompt Engineering & Context Management
+    11   4.2% |     -  Plugin System
+     6   2.3% |     -  Packaging & Distribution
+
+=== COMPONENT: dsh_core 186, environment 25, unclear 20, third_party_plugin 18, model_provider 16
+=== RESOLVED BY: community 85, reporter 74, none 41, dsh_release 27, unclear 22, third_party_plugin 15, dsh_team 1
+=== CONFIDENCE: None 154, medium 111, high 111, low 43
+
+=== OTHER (to open-code)
+
+=== INVALID LABELS: none

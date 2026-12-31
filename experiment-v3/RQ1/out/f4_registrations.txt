@@ -1,0 +1,6 @@
+bundles 1,914 | with code 1,711 | register into >= 1 DSH service 815 (42.6%)
+DSH services registered into: 18
+
+by service: tools 443, webServer 290, systemPrompt 166, skills 101, llm 66, commands 64, web 22, agentPresets 20, sessionProjections 18, settings 18, typert 12, subagents 7, userQuestions 3, shellEnv 2, browserUse 1, workspaceRegistry 1, computerUse 1, sessionTitle 1
+
+by call: tools.register 424, webServer.register 285, systemPrompt.section 166, llm.registerAdapter 65, commands.register 64, skills.registerProvider 57, skills.register 45, tools.guard 34, tools.restrict 26, llm.registerConfigurableProviders 24, webServer.tapIndex 19, web.registerSearchProvider 19, sessionProjections.register 18, settings.register 17, agentPresets.mount 16, webServer.registerUpgrade 13, typert.register 12, web.registerFetchProvider 10, subagents.registerProvider 7, llm.registerModelDiscovery 7, agentPresets.register 5, shellEnv.register 2, userQuestions.registerProvider 2, webServer.registerFallback 1, userQuestions.registerObserver 1, browserUse.register 1, workspaceRegistry.add 1, workspaceRegistry.register 1, computerUse.register 1, sessionTitle.register 1, settings.section 1

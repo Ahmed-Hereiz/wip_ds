@@ -1,0 +1,24 @@
+Finding 4: imports in the code vs package.json (repos > 10 stars, clone HEAD)
+
+bundles scanned: 2,091 (ok 2,089, no package.json at HEAD 2) | with code: 2,033
+bundles with at least one mismatch: 1,137 (55.9%)
+
+imported at run time, not declared anywhere: 337 bundles (16.6%)
+    official DSH package: 241 bundles, 456 packages | e.g. dsh-status-rotator (01Virex/dsh-status-rotator): @deepseek-ai/dsh-settings; dsh-status-rotator (01Virex/dsh-status-rotator): @deepseek-ai/schemastery; dsh-api-dashboard (133563825as-ai/dsh-api-dashboard): @deepseek-ai/dsh-client-ui-primitives
+    npm library: 142 bundles, 273 packages | e.g. cute-fat-fish-pet (12we21/cute-fat-fish-pet): electron; @dsh-external/dsh-social-card (1420079678-ctrl/agent-body): playwright-core; dsh-rotakit (2861292267/DSH-Official-WorkBuddy-Credit-Proxy): undici
+    another bundle: 6 bundles, 7 packages | e.g. @dsh-external/dsh-stage-gate (SeaOf0/dsh-redteam-model): @dsh-external/dsh-attack-atlas; @dsh-external/dsh-stage-gate (SeaOf0/dsh-redteam-model): @dsh-external/dsh-redteam-results; @dsh-external/dsh-attack-atlas (SeaOf0/dsh-redteam-model): @dsh-external/dsh-redteam-results
+imported at run time, declared only as dev: 287 bundles (14.1%)
+    official DSH package: 165 bundles, 306 packages | e.g. @yolk_vat-y/dsh-project-memory (00080000/dsh-project-memory): @deepseek-ai/dsh-client-ui-primitives; dsh-diff-approval (9087/dsh-diff-approval): @deepseek-ai/dsh-client-ui-primitives; dsh-diff-approval (9087/dsh-diff-approval): @deepseek-ai/dsh-session
+    npm library: 148 bundles, 474 packages | e.g. dsh-ui-auth (0QwQ0/dsh-ui-auth): @simplewebauthn/browser; dsh-pet-live2d (A8Chann/dsh-pet-live2d): pixi.js; dsh-pet-live2d (A8Chann/dsh-pet-live2d): untitled-pixi-live2d-engine
+    another bundle: 9 bundles, 12 packages | e.g. dsh-tauri-pet (dsh-tauri/deepseek-harness-desktop): dsh-tauri-ui; dsh-tauri-archive (dsh-tauri/deepseek-harness-desktop): dsh-tauri-ui; dsh-tauri-worktree (dsh-tauri/deepseek-harness-desktop): dsh-tauri-ui
+declared for run time, never imported: 870 bundles (42.8%)
+    official DSH package: 737 bundles, 2,593 packages | e.g. @yolk_vat-y/dsh-project-memory (00080000/dsh-project-memory): @deepseek-ai/cordis; dsh-status-rotator (01Virex/dsh-status-rotator): @deepseek-ai/cordis; dsh-ui-auth (0QwQ0/dsh-ui-auth): @deepseek-ai/cordis
+    npm library: 249 bundles, 579 packages | e.g. @yolk_vat-y/dsh-project-memory (00080000/dsh-project-memory): leanvec; cute-fat-fish-pet (12we21/cute-fat-fish-pet): @electron-internal/extract-zip; cute-fat-fish-pet (12we21/cute-fat-fish-pet): @electron/get
+    another bundle: 41 bundles, 76 packages | e.g. @captain1275/dsh-web-ui-all (CAPTAIN1275/dsh-ui-web): @captain1275/dsh-client-ui-skin-aurora; @captain1275/dsh-web-ui-all (CAPTAIN1275/dsh-ui-web): @captain1275/dsh-full-stats; @captain1275/dsh-web-ui-all (CAPTAIN1275/dsh-ui-web): @captain1275/dsh-skins
+
+libraries imported only in client code (bundled into client.js, not counted): undeclared 506, dev only 462
+most often declared-but-never-imported official packages: @deepseek-ai/cordis 319, @deepseek-ai/dsh 131, @deepseek-ai/dsh-client-ui-slots 72, @deepseek-ai/dsh-client-locale 71, @deepseek-ai/dsh-client-connection 65, @deepseek-ai/dsh-settings 62, @deepseek-ai/dsh-llm 55, @deepseek-ai/dsh-host-webserver 51, @deepseek-ai/dsh-agent 48, @deepseek-ai/dsh-client-ui-conversation 48
+most often dev-only official packages imported at run time: @deepseek-ai/dsh-client-ui-primitives 56, @deepseek-ai/schemastery 30, @deepseek-ai/dsh-tools 28, @deepseek-ai/dsh-client-store 27, @deepseek-ai/dsh-llm 24, @deepseek-ai/cordis 22, @deepseek-ai/dsh-session 13, @deepseek-ai/dsh-credentials 10
+bundles importing at run time a @deepseek-ai/dsh* package that DSH's compatibility check cannot see (undeclared or dev only): 352 (17.3%)
+most often undeclared official packages: @deepseek-ai/dsh-client-ui-primitives 118, @deepseek-ai/dsh-llm 36, @deepseek-ai/schemastery 33, @deepseek-ai/dsh-tools 22, @deepseek-ai/dsh-client-store 13, @deepseek-ai/dsh-session 10, @deepseek-ai/dsh 9, @deepseek-ai/dsh-agent 8, @deepseek-ai/cordis 7, @deepseek-ai/dsh-app-boot 7
+most often undeclared libraries (outside client code): react 40, electron 14, react-dom 14, yaml 11, lucide-react 8, zod 7, esbuild 6, playwright 5, three 5, @earendil-works/pi-ai 4

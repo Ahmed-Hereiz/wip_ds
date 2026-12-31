@@ -1,0 +1,222 @@
+bundle_id,kind,item,status,last_dsh_release_with_it,gone_since,where
+0xsline/dsh-spotlight:.,service,invariants,DSH removed or renamed,2026-09-29,2026-10-03,
+1420079678-ctrl/agent-body:workspace/plugins/dsh-agent-teams-pro,service,conversationEvents,DSH removed or renamed,2026-08-21,2026-08-28,
+1475505/miliastra-beyond-simulator:.,config key,tool-subagent: backgroundMode,DSH removed or renamed,dsh-v0.2.1-alpha.1,2026-10-09,own row or preset
+1475505/miliastra-beyond-simulator:.,config key,tool-subagent: enableRunInBackground,DSH removed or renamed,dsh-v0.2.1-alpha.1,2026-10-09,own row or preset
+AcidGr/dsh-preset-mobile-use:.,config key,tool-subagent: backgroundMode,DSH removed or renamed,dsh-v0.2.1-alpha.1,2026-10-09,own row or preset
+AgentConnect/dsh-awiki:.,service,invariants,DSH removed or renamed,2026-09-29,2026-10-03,
+Astro-Han/pawwork:packages/desktop-electron/resources/dsh/bundle,config key,web-app: trustedHosts,DSH removed or renamed,dsh-v0.2.1-alpha.1,2026-10-09,DSH's row
+Bees-bot/bees-desktop:dsh-runtime/plugin,config key,experimental-agent-team: maxPendingMessagesPerMember,DSH removed or renamed,dsh-v0.2.1-alpha.1,2026-10-09,own row or preset
+Bees-bot/bees-desktop:dsh-runtime/plugin,config key,tool-subagent: backgroundMode,DSH removed or renamed,dsh-v0.2.1-alpha.1,2026-10-09,DSH's row
+Bees-bot/bees-desktop:dsh-runtime/plugin,config key,web-app: trustedHosts,DSH removed or renamed,dsh-v0.2.1-alpha.1,2026-10-09,DSH's row
+Bees-bot/bees-desktop:dsh-runtime/plugin,row id,time-context,DSH removed or renamed,dsh-v0.1.7-rc.2,2026-09-28,
+CAPTAIN1275/dsh-ui-web:packages/dsh-git-graph,service,invariants,DSH removed or renamed,2026-09-29,2026-10-03,
+CAPTAIN1275/dsh-ui-web:packages/dsh-live-stats,service,invariants,DSH removed or renamed,2026-09-29,2026-10-03,
+Chinesezjc/dsh-interconnect:.,service,invariants,DSH removed or renamed,2026-09-29,2026-10-03,
+ChongCyrus/Vibe-Mathematics:.,config key,tool-subagent: backgroundMode,DSH removed or renamed,dsh-v0.2.1-alpha.1,2026-10-09,own row or preset
+Core-Mate/OpenGUI:deepseek-harness-plugin,service,invariants,DSH removed or renamed,2026-09-29,2026-10-03,
+EarzuChan/DshVibeLearning:.,event,agent/session-start,DSH removed or renamed,dsh-v0.1.5-rc.3,2026-09-22,
+EdgeTypE/dsh-better-deepseek:.,service,invariants,DSH removed or renamed,2026-09-29,2026-10-03,
+Ephemeral-AI-Lab/dsh-plugins:plugins/herdr-agent-state,event,agent/session-start,DSH removed or renamed,dsh-v0.1.5-rc.3,2026-09-22,
+Ephemeral-AI-Lab/dsh-plugins:plugins/sessions,config key,session-persistence-jsonl: packChunks,DSH removed or renamed,dsh-v0.1.2-rc.1,2026-09-04,DSH's row
+EricWang1358/dsh-web-studyhub:.,config key,tool-subagent: backgroundMode,DSH removed or renamed,dsh-v0.2.1-alpha.1,2026-10-09,own row or preset
+ExElectron/dsh-gov-portal:.,service,apiProxy,DSH removed or renamed,2026-08-21,2026-08-28,
+FSMargoo/dsh-at-file:.,service,invariants,DSH removed or renamed,2026-09-29,2026-10-03,
+Fei2411/DeepSeek-Bot:app/engine,config key,tool-subagent: backgroundMode,DSH removed or renamed,dsh-v0.2.1-alpha.1,2026-10-09,own row or preset
+Fei2411/DeepSeek-Bot:app/engine,row id,tool-ralph,DSH removed or renamed,dsh-v0.2.1-alpha.1,2026-10-09,
+Guzhou2002/Fairy-DSH-Optimized:fairy-visual/dsh-fairy-visual,service,settingsScope,DSH removed or renamed,2026-09-22,2026-09-23,
+Hilbert-beinghappy/seektty:.,config key,tool-subagent: backgroundMode,DSH removed or renamed,dsh-v0.2.1-alpha.1,2026-10-09,own row or preset
+Hilbert-beinghappy/seektty:.,row id,tool-ralph,DSH removed or renamed,dsh-v0.2.1-alpha.1,2026-10-09,
+Hilbert-beinghappy/seektty:.,row id,tool-str-replace-editor,DSH removed or renamed,dsh-v0.1.3-alpha.1,2026-09-07,
+Hilbert-beinghappy/seektty:optional/creator,config key,tool-subagent: backgroundMode,DSH removed or renamed,dsh-v0.2.1-alpha.1,2026-10-09,own row or preset
+Huanuyn1/Galcode:packages/dsh-galcode,row id,dsh-tui-agent-preset-registry,another bundle's row,,,
+Jueze-2019/dsh-redteam-mode:packages/redteam-bundle,config key,tool-subagent: backgroundMode,DSH removed or renamed,dsh-v0.2.1-alpha.1,2026-10-09,own row or preset
+Jueze-2019/dsh-redteam-mode:packages/redteam-bundle,row id,redteam-store,never in DSH,,,
+Jueze-2019/dsh-redteam-mode:packages/redteam-bundle,row id,redteam-ui,never in DSH,,,
+JunNanLYS/dsh-layered-memory:.,event,agent/session-start,DSH removed or renamed,dsh-v0.1.5-rc.3,2026-09-22,
+Kaalia0912/dsh-whale-musume-persona:.,config key,system-prompt: persona,DSH removed or renamed,dsh-v0.1.3-alpha.1,2026-09-07,DSH's row
+Kaalia0912/dsh-whale-musume-persona:.,row id,agent-presets,DSH removed or renamed,dsh-v0.1.5-rc.3,2026-09-22,
+KannaKuron/dsh-gitbash-shell:.,row id,better-sidebar,another bundle's row,,,
+Karbo123/DSH-EvoResearch:packages/evoresearch-app,row id,tool-ralph,DSH removed or renamed,dsh-v0.2.1-alpha.1,2026-10-09,
+Karbo123/DSH-EvoResearch:packages/evoresearch-app,row id,workflow-worker-thread,DSH removed or renamed,dsh-v0.1.5-rc.3,2026-09-22,
+KurohaneKaoruko/DSH-Novelist:.,config key,tool-subagent: backgroundMode,DSH removed or renamed,dsh-v0.2.1-alpha.1,2026-10-09,own row or preset
+KurohaneKaoruko/DSH-Novelist:.,config key,tool-subagent: enableRunInBackground,DSH removed or renamed,dsh-v0.2.1-alpha.1,2026-10-09,own row or preset
+LKQ667/metamath-harness:plugins/dsh-cline-key-card,service,settingsScope,DSH removed or renamed,2026-09-22,2026-09-23,
+LKQ667/metamath-harness:plugins/dsh-provider-qoder,service,invariants,DSH removed or renamed,2026-09-29,2026-10-03,
+LKQ667/metamath-harness:plugins/dsh-provider-qoder,service,settingsScope,DSH removed or renamed,2026-09-22,2026-09-23,
+LaplaceYoung/dsh-qq2006:.,service,invariants,DSH removed or renamed,2026-09-29,2026-10-03,
+LoserFox/dsh-gal:.,service,conversationEvents,DSH removed or renamed,2026-08-21,2026-08-28,
+LoserFox/dsh-gal:.,service,invariants,DSH removed or renamed,2026-09-29,2026-10-03,
+Mason1035/uniclub-main:dsh-niulai-pet-master,service,settingsScope,DSH removed or renamed,2026-09-22,2026-09-23,
+MemPalace/mempalace:.dsh-plugin,event,agent/session-start,DSH removed or renamed,dsh-v0.1.5-rc.3,2026-09-22,
+MochiNek0/dsh-web-search-free:.,service,settingsScope,DSH removed or renamed,2026-09-22,2026-09-23,
+NanmiCoder/dsh-agent-teams:.,event,agent/session-start,DSH removed or renamed,dsh-v0.1.5-rc.3,2026-09-22,
+Nwflower/dsh-chat-import:.,event,agent/session-start,DSH removed or renamed,dsh-v0.1.5-rc.3,2026-09-22,
+PerryLink/dsh-auto-review:.,service,invariants,DSH removed or renamed,2026-09-29,2026-10-03,
+PerryLink/dsh-doublecheck:.,service,invariants,DSH removed or renamed,2026-09-29,2026-10-03,
+PerryLink/dsh-output-styles:.,service,invariants,DSH removed or renamed,2026-09-29,2026-10-03,
+RSLN-creator/dsh-web-bridge:package/dsh-webcode-bridge,config key,tool-subagent: backgroundMode,DSH removed or renamed,dsh-v0.2.1-alpha.1,2026-10-09,own row or preset
+S1N6H/pentest-harness:packages/bundle/base,service,invariants,DSH removed or renamed,2026-09-29,2026-10-03,
+S1N6H/pentest-harness:packages/bundle/headless,config key,system-prompt: persona,DSH removed or renamed,dsh-v0.1.3-alpha.1,2026-09-07,DSH's row
+S1N6H/pentest-harness:packages/bundle/headless,service,invariants,DSH removed or renamed,2026-09-29,2026-10-03,
+S1N6H/pentest-harness:packages/bundle/web-app,config key,system-prompt: persona,DSH removed or renamed,dsh-v0.1.3-alpha.1,2026-09-07,DSH's row
+S1N6H/pentest-harness:packages/bundle/web-app,row id,tool-ralph,DSH removed or renamed,dsh-v0.2.1-alpha.1,2026-10-09,
+S1N6H/pentest-harness:packages/bundle/web-app,row id,tool-str-replace-editor,DSH removed or renamed,dsh-v0.1.3-alpha.1,2026-09-07,
+S1N6H/pentest-harness:packages/bundle/web-app,row id,workflow-worker-thread,DSH removed or renamed,dsh-v0.1.5-rc.3,2026-09-22,
+S1N6H/pentest-harness:packages/bundle/web-app,service,invariants,DSH removed or renamed,2026-09-29,2026-10-03,
+S1N6H/pentest-harness:packages/subagent/subagent-claude-code,service,invariants,DSH removed or renamed,2026-09-29,2026-10-03,
+S1N6H/pentest-harness:packages/subagent/subagent-codex,service,invariants,DSH removed or renamed,2026-09-29,2026-10-03,
+SeaOf0/dsh-redteam-model:.,config key,persona: text,DSH removed or renamed,dsh-v0.1.3-alpha.1,2026-09-07,own row or preset
+SeaOf0/dsh-redteam-model:.,config key,tool-subagent: backgroundMode,DSH removed or renamed,dsh-v0.2.1-alpha.1,2026-10-09,own row or preset
+SeaOf0/dsh-redteam-model:.,config key,tool-subagent: enableRunInBackground,DSH removed or renamed,dsh-v0.2.1-alpha.1,2026-10-09,own row or preset
+SeaOf0/dsh-redteam-model:plugins/dsh-attack-atlas,service,settingsScope,DSH removed or renamed,2026-09-22,2026-09-23,
+SeaOf0/dsh-redteam-model:plugins/dsh-campaign-memory,service,settingsScope,DSH removed or renamed,2026-09-22,2026-09-23,
+SeaOf0/dsh-redteam-model:plugins/dsh-hunter,service,settingsScope,DSH removed or renamed,2026-09-22,2026-09-23,
+SeaOf0/dsh-redteam-model:plugins/dsh-redteam-results,service,settingsScope,DSH removed or renamed,2026-09-22,2026-09-23,
+SeaOf0/dsh-redteam-model:plugins/dsh-webshell-mgr,service,settingsScope,DSH removed or renamed,2026-09-22,2026-09-23,
+SparkShieldLab/deepseek-harness-security-guard:.,event,agent/session-start,DSH removed or renamed,dsh-v0.1.5-rc.3,2026-09-22,
+SuperLogicAI/Logic-Loop:dsh-terminal-app,row id,headless-runner,another bundle's row,,,
+SuperLogicAI/Logic-Loop:dsh-terminal-app,row id,headless-startup,another bundle's row,,,
+TQSY114514/dsh-ui-appearance:.,service,invariants,DSH removed or renamed,2026-09-29,2026-10-03,
+TomoyoNatsume/dsh-qq-bridge:.,service,settingsScope,DSH removed or renamed,2026-09-22,2026-09-23,
+UynajGI/dsh-ssh:.,service,invariants,DSH removed or renamed,2026-09-29,2026-10-03,
+VideoVerses/Cuti-Harness:packages/bundle/video-agent,service,invariants,DSH removed or renamed,2026-09-29,2026-10-03,
+WZZNNE/DSH-CyberWorkStation:plugins/dsh-import-note,service,settingsScope,DSH removed or renamed,2026-09-22,2026-09-23,
+WestFox-AwA/dsh-wish-specializer:.,config key,tool-subagent: backgroundMode,DSH removed or renamed,dsh-v0.2.1-alpha.1,2026-10-09,own row or preset
+XDTrees/dsh-xdpool:.,row id,billion-context-xdpool,never in DSH,,,
+Yan-Zero/dsh-codex:.,service,invariants,DSH removed or renamed,2026-09-29,2026-10-03,
+Yunado/dsh-qwen38-local-qol:.,config key,tool-subagent: backgroundMode,DSH removed or renamed,dsh-v0.2.1-alpha.1,2026-10-09,own row or preset
+ZhangFengshun/dsh-remote-ssh:.,row id,better-sidebar,another bundle's row,,,
+a86582751/dsh-nexttavern:integrations/auth-webserver,config key,web-app: trustedHosts,DSH removed or renamed,dsh-v0.2.1-alpha.1,2026-10-09,DSH's row
+aa2246740/dsh-slidestudio:packages/dsh-slides-bundle,config key,system-prompt: persona,DSH removed or renamed,dsh-v0.1.3-alpha.1,2026-09-07,DSH's row
+adoresever/graph-memory:.,event,agent/session-start,DSH removed or renamed,dsh-v0.1.5-rc.3,2026-09-22,
+agentscope-ai/AgentTeams:plugins/teamharness/adapters/deepseek-harness,row id,headless-runner,another bundle's row,,,
+agi-fans/oh-my-dsh:apps/omdsh,config key,llm-deepseek-account: maxTokens,never in DSH,,,own row or preset
+agi-fans/oh-my-dsh:apps/omdsh,config key,llm-deepseek-api-key: maxTokens,never in DSH,,,own row or preset
+agi-fans/oh-my-dsh:apps/omdsh,config key,session-title-first-prompt-llm: maxInputBytes,never in DSH,,,own row or preset
+agi-fans/oh-my-dsh:apps/omdsh,config key,session-title-first-prompt-llm: maxOutputTokens,never in DSH,,,own row or preset
+agi-fans/oh-my-dsh:apps/omdsh,config key,session-title-first-prompt-llm: timeoutMs,never in DSH,,,own row or preset
+alingalingling/ui-status-label:.,service,invariants,DSH removed or renamed,2026-09-29,2026-10-03,
+alingalingling/ui-status-label:.,service,settingsScope,DSH removed or renamed,2026-09-22,2026-09-23,
+anywhere-labs/dsh-desktop:dsh-plugin-desktop,config key,web-app: trustedHosts,DSH removed or renamed,dsh-v0.2.1-alpha.1,2026-10-09,DSH's row
+anywhere-labs/dsh-desktop:dsh-plugin-desktop-beta,config key,web-app: trustedHosts,DSH removed or renamed,dsh-v0.2.1-alpha.1,2026-10-09,DSH's row
+baianquanzu/dsh-pentest:.,service,invariants,DSH removed or renamed,2026-09-29,2026-10-03,
+caob23/dsh-browser-control:.,service,invariants,DSH removed or renamed,2026-09-29,2026-10-03,
+ccch1mneyyy/dsh-TUI:.,config key,llm-deepseek-api-key: baseURL,never in DSH,,,DSH's row
+ccch1mneyyy/dsh-TUI:.,config key,llm-deepseek-api-key: reasoningEffort,never in DSH,,,DSH's row
+ccch1mneyyy/dsh-TUI:.,config key,llm-deepseek-api-key: thinking,never in DSH,,,DSH's row
+ccch1mneyyy/dsh-TUI:.,row id,tool-ralph,DSH removed or renamed,dsh-v0.2.1-alpha.1,2026-10-09,
+cyber-ai-agent/dsh-cyber:packages/harness-bundle,config key,system-prompt: persona,DSH removed or renamed,dsh-v0.1.3-alpha.1,2026-09-07,DSH's row
+cyber-ai-agent/dsh-cyber:packages/harness-bundle,row id,tool-ralph,DSH removed or renamed,dsh-v0.2.1-alpha.1,2026-10-09,
+dataelement/dsh-desktop:packages/ppt-runtime/adapter,service,invariants,DSH removed or renamed,2026-09-29,2026-10-03,
+dataelement/dsh-desktop:packages/ppt-runtime/core,service,invariants,DSH removed or renamed,2026-09-29,2026-10-03,
+datit309/supergraph:plugins/supergraph,config key,tool-subagent: backgroundMode,DSH removed or renamed,dsh-v0.2.1-alpha.1,2026-10-09,own row or preset
+dpskh/dsh-a2a:.,service,invariants,DSH removed or renamed,2026-09-29,2026-10-03,
+dpskh/dsh-a2a:ui-a2a,service,invariants,DSH removed or renamed,2026-09-29,2026-10-03,
+dream-num/univer-workspace:apps/agent,config key,web-app: trustedHosts,DSH removed or renamed,dsh-v0.2.1-alpha.1,2026-10-09,DSH's row
+dream-num/univer-workspace:packages/dsh-univer-workspace-plugin,service,settingsScope,DSH removed or renamed,2026-09-22,2026-09-23,
+ds-hu/dsh-acp-paseo:packages/dsh-acp-plus,row id,acp,never in DSH,,,
+dsh-tui/dsh-tui:.,config key,llm-deepseek-api-key: reasoningEffort,never in DSH,,,DSH's row
+dsh-tui/dsh-tui:.,config key,llm-deepseek-api-key: thinking,never in DSH,,,DSH's row
+dsh-tui/dsh-tui:.,config key,system-prompt: persona,DSH removed or renamed,dsh-v0.1.3-alpha.1,2026-09-07,DSH's row
+dsh-tui/dsh-tui:.,service,invariants,DSH removed or renamed,2026-09-29,2026-10-03,
+dslsdzc/rev-skills:.,config key,tool-subagent: backgroundMode,DSH removed or renamed,dsh-v0.2.1-alpha.1,2026-10-09,own row or preset
+eleckoi/ElecKoi:packages/client/features/dsh-client-roleplay,config key,spill-policy: exemptTools,never in DSH,,,DSH's row
+eleckoi/ElecKoi:packages/client/features/dsh-client-roleplay,config key,spill-policy: pagedTools,never in DSH,,,DSH's row
+firstintent/ccteam:dsh-plugins/ccteam-ui,service,settingsScope,DSH removed or renamed,2026-09-22,2026-09-23,
+franksong2702/dsh-codex-connect:.,service,invariants,DSH removed or renamed,2026-09-29,2026-10-03,
+gantrol/AgentController:micro-bridge/DeepSeekHarness,service,apiProxy,DSH removed or renamed,2026-08-21,2026-08-28,
+godv61/dsh-task-engine:.,config key,tool-subagent: backgroundMode,DSH removed or renamed,dsh-v0.2.1-alpha.1,2026-10-09,own row or preset
+gosomea/dsh-godot-ai:.,config key,tool-subagent: backgroundMode,DSH removed or renamed,dsh-v0.2.1-alpha.1,2026-10-09,own row or preset
+gxinxing/deepseek-harness-tui:.,row id,headless-runner,another bundle's row,,,
+gxinxing/deepseek-harness-tui:.,row id,headless-startup,another bundle's row,,,
+hewzhew/dsh-agent-rp:.,event,agent/session-start,DSH removed or renamed,dsh-v0.1.5-rc.3,2026-09-22,
+hewzhew/dsh-agent-rp:.,row id,agent-presets,DSH removed or renamed,dsh-v0.1.5-rc.3,2026-09-22,
+hikarioyama/Smart-DSH:dsh-esc-stop,service,settingsScope,DSH removed or renamed,2026-09-22,2026-09-23,
+hkcreeper55-alt/dsh-unrestricted-catgirl:.,service,settingsScope,DSH removed or renamed,2026-09-22,2026-09-23,
+hongshuxifan321/dsh-mobile-app:server/plugin,config key,web-app: trustedHosts,DSH removed or renamed,dsh-v0.2.1-alpha.1,2026-10-09,DSH's row
+hr98w/dsh-memory:benchmark/locomo/agent-guard,event,agent/session-start,DSH removed or renamed,dsh-v0.1.5-rc.3,2026-09-22,
+huiliyi37/dsh-tianshu-tui:.,config key,tool-subagent: backgroundMode,DSH removed or renamed,dsh-v0.2.1-alpha.1,2026-10-09,own row or preset
+huiliyi37/dsh-tianshu-tui:.,row id,tool-ralph,DSH removed or renamed,dsh-v0.2.1-alpha.1,2026-10-09,
+jigjoy-ai/baro:packages/baro-dsh,config key,tool-subagent: backgroundMode,DSH removed or renamed,dsh-v0.2.1-alpha.1,2026-10-09,own row or preset
+jigjoy-ai/baro:packages/baro-dsh,config key,tool-subagent: enableRunInBackground,DSH removed or renamed,dsh-v0.2.1-alpha.1,2026-10-09,own row or preset
+jimoto-no-llm/rustdsh:plugins/rdsh-subagent-optimizer,config key,tool-subagent: backgroundMode,DSH removed or renamed,dsh-v0.2.1-alpha.1,2026-10-09,own row or preset
+jimoto-no-llm/rustdsh:plugins/rdsh-subagent-optimizer,config key,tool-subagent: enableRunInBackground,DSH removed or renamed,dsh-v0.2.1-alpha.1,2026-10-09,own row or preset
+jyh20030112/dsh-visual-plugin:.,service,invariants,DSH removed or renamed,2026-09-29,2026-10-03,
+kenz1117/dsh-ui-usage-billing:.,service,invariants,DSH removed or renamed,2026-09-29,2026-10-03,
+kukucaiCndy/Corum-Harness:packages/desktop,config key,system-prompt: persona,DSH removed or renamed,dsh-v0.1.3-alpha.1,2026-09-07,DSH's row
+kukucaiCndy/Corum-Harness:packages/desktop,config key,web-app: trustedHosts,DSH removed or renamed,dsh-v0.2.1-alpha.1,2026-10-09,DSH's row
+linhut/gongwen-skill:.,service,settingsScope,DSH removed or renamed,2026-09-22,2026-09-23,
+lninghaha/dsh-coding-subscription-oauth:.,service,invariants,DSH removed or renamed,2026-09-29,2026-10-03,
+loopx-project/loopx:packages/dsh-loopx-plugin,event,agent/session-start,DSH removed or renamed,dsh-v0.1.5-rc.3,2026-09-22,
+luowang-ui/dsh-purge-plus:.,row id,redteam-mode,another bundle's row,,,
+luowang-ui/dsh-purge-plus:.,row id,redteam-mode-store,another bundle's row,,,
+luowang-ui/dsh-purge-plus:.,row id,redteam-mode-ui,another bundle's row,,,
+luowang-ui/dsh-purge-plus:.,row id,redteam-store,never in DSH,,,
+luowang-ui/dsh-purge-plus:.,row id,redteam-ui,never in DSH,,,
+lxzy-7/dsh-plugin-guard:.,service,settingsScope,DSH removed or renamed,2026-09-22,2026-09-23,
+ma-pony/deepspider:.,row id,agent-presets,DSH removed or renamed,dsh-v0.1.5-rc.3,2026-09-22,
+memorax-ai/memorax-code:packages/ts/memorax-code-dsh-adapter,event,agent/session-start,DSH removed or renamed,dsh-v0.1.5-rc.3,2026-09-22,
+mmparko/dsh-purge:.,row id,redteam-mode,another bundle's row,,,
+mmparko/dsh-purge:.,row id,redteam-mode-store,another bundle's row,,,
+mmparko/dsh-purge:.,row id,redteam-mode-ui,another bundle's row,,,
+mmparko/dsh-purge:.,row id,redteam-store,never in DSH,,,
+mmparko/dsh-purge:.,row id,redteam-ui,never in DSH,,,
+nano-muse/nanoMuse:harness/dsh-nanomuse,config key,tool-subagent: backgroundMode,DSH removed or renamed,dsh-v0.2.1-alpha.1,2026-10-09,own row or preset
+naodeng/dsh-qa:.,config key,tool-subagent: backgroundMode,DSH removed or renamed,dsh-v0.2.1-alpha.1,2026-10-09,own row or preset
+naodeng/dsh-qa:preset/quality-control,config key,tool-subagent: backgroundMode,DSH removed or renamed,dsh-v0.2.1-alpha.1,2026-10-09,own row or preset
+newbieYi/dsh-dify-builder:packages/dsh-dify-sidebar,service,invariants,DSH removed or renamed,2026-09-29,2026-10-03,
+nexu-io/open-design:packages/dsh-runtime,config key,system-prompt: persona,DSH removed or renamed,dsh-v0.1.3-alpha.1,2026-09-07,DSH's row
+nexu-io/open-design:packages/dsh-runtime,service,invariants,DSH removed or renamed,2026-09-29,2026-10-03,
+ningbainb/deepseek-harness-desktop:packages/dsh-live-stats,service,invariants,DSH removed or renamed,2026-09-29,2026-10-03,
+oil-oil/dsh-vision:.,service,settingsScope,DSH removed or renamed,2026-09-22,2026-09-23,
+omdsh-dev/dsh-browser:packages/browser/bridge-browser,service,invariants,DSH removed or renamed,2026-09-29,2026-10-03,
+omdsh-dev/dsh-custom-tool:.,service,invariants,DSH removed or renamed,2026-09-29,2026-10-03,
+omdsh-dev/dsh-custom-tool:.,service,settingsScope,DSH removed or renamed,2026-09-22,2026-09-23,
+omdsh-dev/dsh-lark:.,service,invariants,DSH removed or renamed,2026-09-29,2026-10-03,
+omdsh-dev/dsh-notification:.,service,invariants,DSH removed or renamed,2026-09-29,2026-10-03,
+omdsh-dev/dsh-open-in-vscode:.,service,invariants,DSH removed or renamed,2026-09-29,2026-10-03,
+openma-ai/Martty:npm,row id,acp-bridge,another bundle's row,,,
+openma-ai/Martty:npm,row id,acp-plugin,another bundle's row,,,
+openma-ai/Martty:npm,row id,acp-server,never in DSH,,,
+openma-ai/Martty:npm,row id,tui-creator-overlay,another bundle's row,,,
+openma-ai/deepseek-harness-acp:.,row id,acp,never in DSH,,,
+openma-ai/deepseek-harness-acp:.,row id,acp-app-startup,another bundle's row,,,
+openma-ai/deepseek-harness-acp:.,row id,tool-ralph,DSH removed or renamed,dsh-v0.2.1-alpha.1,2026-10-09,
+openma-ai/deepseek-harness-acp:.,row id,tool-str-replace-editor,DSH removed or renamed,dsh-v0.1.3-alpha.1,2026-09-07,
+openma-ai/deepseek-harness-acp:.,row id,workflow-worker-thread,DSH removed or renamed,dsh-v0.1.5-rc.3,2026-09-22,
+orziz/odai:dsh/agent,config key,tool-subagent: backgroundMode,DSH removed or renamed,dsh-v0.2.1-alpha.1,2026-10-09,own row or preset
+pengyue-polaron/deepseek-harness-genui:.,service,invariants,DSH removed or renamed,2026-09-29,2026-10-03,
+picoaide/picoaide-harness:packages/host/enterprise,row id,desktop-shell,another bundle's row,,,
+quantskills/QuantStudio:.,config key,web-app: trustedHosts,DSH removed or renamed,dsh-v0.2.1-alpha.1,2026-10-09,DSH's row
+quantskills/QuantStudio:.,row id,skill-badge,DSH removed or renamed,dsh-v0.2.1-alpha.1,2026-10-09,
+ranxianglei/billion-context:.,config key,llm-deepseek-account: retryPolicy,never in DSH,,,DSH's row
+ranxianglei/billion-context:.,config key,llm-deepseek-api-key: retryPolicy,never in DSH,,,DSH's row
+riesbri/dshline:packages/dshline,config key,tool-subagent: backgroundMode,DSH removed or renamed,dsh-v0.2.1-alpha.1,2026-10-09,own row or preset
+riesbri/dshline:packages/dshline,row id,tool-ralph,DSH removed or renamed,dsh-v0.2.1-alpha.1,2026-10-09,
+rootkiller6788/dsh-flow:.,event,agent/session-start,DSH removed or renamed,dsh-v0.1.5-rc.3,2026-09-22,
+sugarforever/dsh-lark:.,service,settingsScope,DSH removed or renamed,2026-09-22,2026-09-23,
+swnotmetal/Project-Koma:packages/koma-miko-dsh,event,agent/session-start,DSH removed or renamed,dsh-v0.1.5-rc.3,2026-09-22,
+taichuy/deepseek-harness-auth:.,config key,web-app: trustedHosts,DSH removed or renamed,dsh-v0.2.1-alpha.1,2026-10-09,DSH's row
+teloa-ai/teloa:packages/bundle,config key,tool-subagent: enableRunInBackground,DSH removed or renamed,dsh-v0.2.1-alpha.1,2026-10-09,own row or preset
+vb2250158/RabiRoute:plugins/rabi-dsh-context,event,agent/session-start,DSH removed or renamed,dsh-v0.1.5-rc.3,2026-09-22,
+vectorize-io/hindsight:hindsight-integrations/coding-agents,event,agent/session-start,DSH removed or renamed,dsh-v0.1.5-rc.3,2026-09-22,
+william-jin-cmu/dsh-stickers:.,service,invariants,DSH removed or renamed,2026-09-29,2026-10-03,
+xbzbing/dsh-auth-gateway:.,config key,web-app: trustedHosts,DSH removed or renamed,dsh-v0.2.1-alpha.1,2026-10-09,DSH's row
+xliaoy/DeepSeekHarness:app/src/main/assets/builtin-plugins/dsh-client-ui-aqua,service,invariants,DSH removed or renamed,2026-09-29,2026-10-03,
+xujingchen1996/research-app-toolkit:.,config key,tool-subagent: backgroundMode,DSH removed or renamed,dsh-v0.2.1-alpha.1,2026-10-09,own row or preset
+xx-hub/dsh-craft-your-textbook:.,config key,tool-subagent: backgroundMode,DSH removed or renamed,dsh-v0.2.1-alpha.1,2026-10-09,own row or preset
+yangbobo2021/relay-dsh-plugin-codex:.,service,settingsScope,DSH removed or renamed,2026-09-22,2026-09-23,
+yjh051108/dsh-agi-harness:plugins/dsh-browser-panel,service,invariants,DSH removed or renamed,2026-09-29,2026-10-03,
+yjh051108/dsh-agi-harness:plugins/dsh-closedloop-mode,service,settingsScope,DSH removed or renamed,2026-09-22,2026-09-23,
+yjh051108/fengcha-2.0:.,config key,tool-subagent: backgroundMode,DSH removed or renamed,dsh-v0.2.1-alpha.1,2026-10-09,own row or preset
+ymh0000123/dsh-theme-endfield:.,service,settingsScope,DSH removed or renamed,2026-09-22,2026-09-23,
+yoli-mi/dsh-client-ui-custom:.,service,invariants,DSH removed or renamed,2026-09-29,2026-10-03,
+yoli-mi/dsh-client-ui-custom:.,service,settingsScope,DSH removed or renamed,2026-09-22,2026-09-23,
+yu-wenchao/dsh-opencode-free-models:plugin/dsh-opencode-free-models,service,settingsScope,DSH removed or renamed,2026-09-22,2026-09-23,
+yuanqiyibiansheng/DeepSeek-Harness-GUI:packages/bundle/dsh-modef,service,settingsScope,DSH removed or renamed,2026-09-22,2026-09-23,
+yukk4159-bit/charcard-workshop:.,config key,tool-subagent: backgroundMode,DSH removed or renamed,dsh-v0.2.1-alpha.1,2026-10-09,own row or preset
+yzi1b/whale-craft:.,config key,tool-subagent: backgroundMode,DSH removed or renamed,dsh-v0.2.1-alpha.1,2026-10-09,own row or preset
+zhangle1/AiAgent:plugins/aiagent-remote,config key,llm-deepseek-api-key: baseURL,never in DSH,,,DSH's row
+zhangle1/AiAgent:plugins/aiagent-remote,config key,llm-deepseek-api-key: models,never in DSH,,,DSH's row
+zuoyunlai/lunheng-article-pipeline-dsh:.,config key,tool-subagent: backgroundMode,DSH removed or renamed,dsh-v0.2.1-alpha.1,2026-10-09,own row or preset

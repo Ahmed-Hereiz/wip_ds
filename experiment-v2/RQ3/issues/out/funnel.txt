@@ -1,0 +1,16 @@
+closed issues created since 2026-08-13 in the top 10 repos: 6,228
+  removed: bot 67, owner/maintainer 1487, closed as duplicate 12
+  kept (external, not duplicate): 4,662
+    zhu1090093659/dsh-web: {'closed': 1364, 'kept': 1329, 'duplicate': 6, 'self': 19, 'bot': 10}
+    ranxianglei/billion-context: {'closed': 2880, 'kept': 1390, 'self': 1439, 'bot': 50, 'duplicate': 1}
+    dsh-market/dsh-market: {'closed': 673, 'kept': 657, 'self': 15, 'bot': 1}
+    omdsh-dev/DSH-better-sidebar: {'closed': 444, 'kept': 429, 'bot': 2, 'self': 13}
+    liustack/modlens: {'closed': 116, 'kept': 113, 'bot': 1, 'duplicate': 1, 'self': 1}
+    bowenliang123/dsh-context: {'closed': 200, 'kept': 195, 'bot': 1, 'duplicate': 4}
+    MichengAI/dsh-codex-ui: {'closed': 109, 'kept': 109}
+    MeteorNOX/DeepSeek-Balance-Whale-Widget: {'closed': 97, 'kept': 96, 'bot': 1}
+    MichengAI/dsh-skills-manager: {'closed': 86, 'kept': 85, 'bot': 1}
+    omdsh-dev/dsh-mnemon: {'closed': 259, 'kept': 259}
+  within the Discussions window (created <= 2026-10-25): 3,484
+  random sample (95% confidence, 5% margin), stratified by repo: 385: dsh-web 131/1184, billion-context 94/855, dsh-market 55/499, DSH-better-sidebar 39/351, dsh-mnemon 18/162, dsh-context 14/128, modlens 11/104, DeepSeek-Balance-Whale-Widget 11/95, dsh-skills-manager 6/55, dsh-codex-ui 6/51
+  report a bug (Zhang et al.'s exclusion rules, LLM coders): 277 of 385 (excluded 108: feature_request 59, intended_behavior 15, duplicate 15, question 6, deprecated 5, test 4, misuse_or_user_config 3, off_topic 1)

@@ -1,0 +1,42 @@
+REGISTRATIONS (incl. UI cells) | bundles registering: 1035 (54.1%)
+  adds new          999 (52.2%)
+  instructs model   166 (8.7%)
+  changes DSH       142 (7.4%)
+  only add: 757 (39.6%) | instruct the model or change DSH's items: 278 (14.5%)
+    UI cells                   adds new         514
+    tools                      adds new         424
+    HTTP routes                adds new         287
+    system prompt sections     instructs model  166
+    skills                     adds new         101
+    model providers            adds new         66
+    commands                   adds new         64
+    re-render tool calls       changes DSH      50
+    other                      adds new         46
+    guard tool calls           changes DSH      34
+    replace DSH's main screen  changes DSH      28
+    restrict tools             changes DSH      26
+    web search / fetch         adds new         22
+    agent presets              adds new         20
+    rewrite DSH's web page     changes DSH      20
+    settings pages             adds new         18
+  UI areas (bundles): {'settings': 226, 'conversation': 185, 'sidebar': 141, 'app shell': 91, 'plugin manager': 68, 'tool calls': 52, 'main screen': 29, "bundles' own slots": 22}
+
+EVENTS | bundles with a readable listener on a change-capable event: 383
+  decides or stops  strongest  120 (31.3%)
+  changes value     strongest  202 (52.7%)
+  passes on         strongest   19 (5.0%)
+  only observes     strongest   42 (11.0%)
+  return a value/decision or stop the chain: 322 (16.8% of all bundles)
+  stop the chain (lower bound): 5 listeners in 5 bundles {'tools/pre-execute': 1, 'user-questions/request': 1, 'agent/pre-step': 2, 'agent/turn-stopping': 1}
+    agent/pre-step               waterfall 134 {'passes on': 9, 'decides or stops': 53, 'changes value': 66, 'only observes': 6}
+    agent/created                serial    113 {'only observes': 72, 'changes value': 39, 'decides or stops': 1, 'passes on': 1}
+    tools/pre-execute            waterfall  79 {'decides or stops': 52, 'changes value': 18, 'passes on': 9}
+    system-prompt/assemble       waterfall  74 {'only observes': 12, 'changes value': 62}
+    approval/request             waterfall  53 {'changes value': 35, 'decides or stops': 10, 'passes on': 7, 'only observes': 1}
+    agent/turn-stopping          serial     47 {'changes value': 26, 'only observes': 15, 'passes on': 5, 'decides or stops': 1}
+    tools/post-execute           waterfall  45 {'changes value': 28, 'decides or stops': 13, 'only observes': 4}
+    llm/stream                   waterfall  39 {'changes value': 37, 'passes on': 2}
+    agent/request                waterfall  39 {'changes value': 37, 'only observes': 1, 'passes on': 1}
+    tools/execute                waterfall  33 {'passes on': 5, 'changes value': 28}
+    user-questions/request       waterfall  28 {'changes value': 23, 'decides or stops': 1, 'passes on': 3, 'only observes': 1}
+    agent/request-error          waterfall  25 {'only observes': 2, 'passes on': 2, 'decides or stops': 11, 'changes value': 10}

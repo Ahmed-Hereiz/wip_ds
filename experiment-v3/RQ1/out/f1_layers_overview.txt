@@ -1,0 +1,18 @@
+bundles 1,914 | with code 1,711
+Config (cordis.patch.yml)
+  inserts its own plugin rows: 1,727 (90.2%)
+  changes the settings of a row DSH ships: 100 (5.2%)
+  turns off a row DSH ships: 81 (4.2%)
+  turns on a row DSH ships turned off: 10 (0.5%)
+Services (ctx.<name>)
+  uses a DSH service: 1,194 (62.4%)
+  provides a service of its own: 249 (13.0%)
+  replaces a DSH service: 35 (1.8%)
+Registrations (service.register(...))
+  adds items to a DSH service: 815 (42.6%)
+Events (ctx.on('event', ...))
+  listens to a DSH event: 574 (30.0%)
+  listens at a moment where DSH lets it change the result: 427 (22.3%)
+
+changes what DSH ships (config or service): 158 (8.3%)
+... or listens where it can change the result: 523 (27.3%)

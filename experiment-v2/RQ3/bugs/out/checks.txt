@@ -1,0 +1,121 @@
+=== (1) AGREEMENT between two independent coders (419 threads)
+  bug filter: agreement 95.7%, kappa 0.91 | coder1 bugs 265, coder2 bugs 265
+  both bug: 256
+  bug type           agreement 90.6%, kappa 0.86
+  root cause         agreement 86.3%, kappa 0.84
+  root cause (sub)   agreement 82.0%, kappa 0.81
+  symptom            agreement 90.2%, kappa 0.89
+  symptom (sub)      agreement 83.6%, kappa 0.83
+  location           agreement 90.2%, kappa 0.88
+  filter disagreements (18): #51 c1=bug c2=off_topic; #185 c1=bug c2=question; #323 c1=feature_request c2=bug; #1947 c1=misuse_or_user_config c2=bug; #1959 c1=duplicate c2=bug; #2897 c1=bug c2=misuse_or_user_config; #2988 c1=bug c2=feature_request; #3305 c1=bug c2=feature_request; #4358 c1=duplicate c2=bug; #5293 c1=intended_behavior c2=bug; #5421 c1=bug c2=misuse_or_user_config; #6299 c1=bug c2=question; #7448 c1=bug c2=duplicate; #7693 c1=feature_request c2=bug; #8128 c1=question c2=bug; #8293 c1=duplicate c2=bug; #8988 c1=duplicate c2=bug; #9257 c1=bug c2=intended_behavior
+
+=== (2) PLUGINS in the 265 bugs (plugins listed by coder 2; scope by coder 2)
+  scope: dsh 179, external 41, third_party_plugin 20, unclear 16, not a bug for coder 2 9
+  bugs with any plugin 137 | with a third-party plugin 42 | with an official plugin 111
+  third-party plugin roles (bugs): cause 18, trigger 2, fix 19, affected 4
+  third-party plugin mentions 52: in RQ1 population 30, collected but <= 10 stars 10, not collected 12
+  RQ1 category of third-party plugins, role=cause: (not in population)/ 6; Interface & access/Workspace panels 4; Models & providers/Model access & routing 3; Models & providers/Usage & cost 3; Plugin & skill management/Plugin markets 2; Appearance & companions/Companions, pets & games 1; Interface & access/Remote access & channels 1; Agent tools/Web search & browser use 1; Agent tools/Media generation 1; Development & security/Software development 1; Interface & access/Chat & composer 1
+  RQ1 category of third-party plugins, role=trigger: (not in population)/ 2
+  RQ1 category of third-party plugins, role=fix: (not in population)/ 12; Appearance & companions/Skins & themes 3; Agent tools/Execution & bridges 2; Interface & access/Workspace panels 2; Plugin & skill management/Aggregator bundles 1; Development & security/Security & control 1; Models & providers/Model access & routing 1
+  RQ1 category of third-party plugins, role=affected: (not in population)/ 2; Models & providers/Model access & routing 1; Interface & access/Workspace panels 1
+  all third-party plugin mentions:
+    #3241 dsh-vision-router role=affected | RQ1: Models & providers / Model access & routing | repo ysr666/dsh-vision-router (1165*)
+    #5893 dsh-better-sidebar role=affected | RQ1: Interface & access / Workspace panels | repo omdsh-dev/DSH-better-sidebar (4440*)
+    #6655 basic-memory role=affected | RQ1: None / None | repo None (None*)
+    #8800 dsh-notify-me role=affected | RQ1: None / None | repo None (None*)
+    #328 dsh-web-ui role=cause | RQ1: None / None | repo wryyyds7/dsh-web-ui (14*)
+    #328 @linxin666/dsh-pet role=cause | RQ1: Appearance & companions / Companions, pets & games | repo ningbainb/deepseek-harness-desktop (856*)
+    #328 @linxin666/dsh-remote-web-ui role=cause | RQ1: Interface & access / Remote access & channels | repo zhu1090093659/dsh-web (9321*)
+    #1677 dsh-plan-debate role=cause | RQ1: None / None | repo None (None*)
+    #1909 dsh-balance-viewer role=cause | RQ1: None / None | repo None (None*)
+    #2667 dsh-restart role=cause | RQ1: None / None | repo anweat/dsh-restart (9*)
+    #4827 @a1soyo0/dsh-agy role=cause | RQ1: Models & providers / Model access & routing | repo chaos-03x/dsh-agy (60*)
+    #5322 dsh-browser role=cause | RQ1: Agent tools / Web search & browser use | repo omdsh-dev/dsh-browser (884*)
+    #5687 unnamed gateway plugin (网关插件) role=cause | RQ1: None / None | repo None (None*)
+    #5716 dshmarket role=cause | RQ1: Plugin & skill management / Plugin markets | repo dsh-market/dsh-market (8235*)
+    #5860 dsh-better-sidebar role=cause | RQ1: Interface & access / Workspace panels | repo omdsh-dev/DSH-better-sidebar (4440*)
+    #5860 dshmarket role=cause | RQ1: Plugin & skill management / Plugin markets | repo dsh-market/dsh-market (8235*)
+    #5860 @anionex/dsh-vision-toolkit role=cause | RQ1: Agent tools / Media generation | repo Anionex/dsh-vision-toolkit (903*)
+    #5860 @mlgbnb/dsh-archive-manager role=cause | RQ1: Development & security / Software development | repo z953218350/dsh-archive-manager (12*)
+    #5881 dsh-file-upload role=cause | RQ1: Interface & access / Chat & composer | repo HongMing-Huang/dsh-file-upload (26*)
+    #6627 dsh-cost-meter role=cause | RQ1: Models & providers / Usage & cost | repo Han-1413141/dsh-cost-meter (498*)
+    #6747 @earendil-works/pi-ai role=cause | RQ1: None / None | repo None (None*)
+    #6906 dsh-better-sidebar role=cause | RQ1: Interface & access / Workspace panels | repo omdsh-dev/DSH-better-sidebar (4440*)
+    #7384 dsh-smooth-stream role=cause | RQ1: Models & providers / Model access & routing | repo Laplace-bit/dsh-smooth-stream (88*)
+    #7800 dsh-vision-router role=cause | RQ1: Models & providers / Model access & routing | repo ysr666/dsh-vision-router (1165*)
+    #9355 dsh-opencode-session-header role=cause | RQ1: Interface & access / Workspace panels | repo beihzb/dsh-opencode-session-header (16*)
+    #9355 dsh-cost-meter role=cause | RQ1: Models & providers / Usage & cost | repo Han-1413141/dsh-cost-meter (498*)
+    #9938 @linxin666/dsh-session-archive role=cause | RQ1: Interface & access / Workspace panels | repo zhu1090093659/dsh-web (9321*)
+    #10181 dsh-cost-meter role=cause | RQ1: Models & providers / Usage & cost | repo Han-1413141/dsh-cost-meter (498*)
+    #255 dsh-corrupt-session-repair role=fix | RQ1: None / None | repo None (None*)
+    #328 @linxin666/dsh-web-ui-all role=fix | RQ1: Plugin & skill management / Aggregator bundles | repo ningbainb/deepseek-harness-desktop (856*)
+    #1358 pi2dsh role=fix | RQ1: Appearance & companions / Skins & themes | repo weijiafu14/pi2dsh (222*)
+    #1358 @tintinweb/pi-subagents role=fix | RQ1: None / None | repo None (None*)
+    #3867 dsh-win32 role=fix | RQ1: Development & security / Security & control | repo sjh9714/dsh-win32 (139*)
+    #4473 pi2dsh role=fix | RQ1: Appearance & companions / Skins & themes | repo weijiafu14/pi2dsh (222*)
+    #4473 @tintinweb/pi-subagents role=fix | RQ1: None / None | repo None (None*)
+    #4518 dsh-fetch-timeouts role=fix | RQ1: None / None | repo d3vmeh/dsh-fetch-timeouts (7*)
+    #4565 dsh-ptc-plus role=fix | RQ1: Agent tools / Execution & bridges | repo muyuanjin/dsh-ptc-plus (18*)
+    #4598 dsh-corrupt-session-repair role=fix | RQ1: None / None | repo None (None*)
+    #4666 @argszero/cordis-plugin-subagent-effort role=fix | RQ1: None / None | repo argszero/cordis-plugin-subagent-effort (0*)
+    #5103 dsh-session-surgeon role=fix | RQ1: Interface & access / Workspace panels | repo xiaoshenming/dsh-session-surgeon (12*)
+    #5740 pi2dsh role=fix | RQ1: Appearance & companions / Skins & themes | repo weijiafu14/pi2dsh (222*)
+    #5740 dsh-codex role=fix | RQ1: Models & providers / Model access & routing | repo Yan-Zero/dsh-codex (81*)
+    #5923 dsh-sandbox-escalation-fix role=fix | RQ1: Agent tools / Execution & bridges | repo HakureiMonika/dsh-sandbox-escalation-fix (56*)
+    #6476 @argszero/cordis-plugin-content-exists-risk role=fix | RQ1: None / None | repo argszero/cordis-plugin-content-exists-risk (1*)
+    #6970 empty-response-guard role=fix | RQ1: None / None | repo None (None*)
+    #7181 @argszero/cordis-plugin-content-exists-risk role=fix | RQ1: None / None | repo argszero/cordis-plugin-content-exists-risk (1*)
+    #9255 @argszero/dsh-image-price-fallback role=fix | RQ1: None / None | repo argszero/dsh-image-price-fallback (0*)
+    #9279 @argszero/dsh-tool-identity-pin-guard role=fix | RQ1: None / None | repo argszero/dsh-tool-identity-pin-guard (0*)
+    #9683 @argszero/cordis-plugin-thinking-loop-guard role=fix | RQ1: None / None | repo argszero/cordis-plugin-thinking-loop-guard (5*)
+    #10429 dsh-session-surgeon role=fix | RQ1: Interface & access / Workspace panels | repo xiaoshenming/dsh-session-surgeon (12*)
+    #2778 @dsh-plugins/ref-lib role=trigger | RQ1: None / None | repo None (None*)
+    #6284 dsh-harness role=trigger | RQ1: None / None | repo onchainyaotoshi/dsh-harness (0*)
+  official plugins: @deepseek-ai/dsh-session-persistence-jsonl 5, @deepseek-ai/dsh-sandbox-windows-acl 4, @deepseek-ai/dsh-host-directory-picker-native 3, @deepseek-ai/dsh-host-directory-picker-browse 3, ui-conversation 3, @deepseek-ai/dsh-subagent 3, @deepseek-ai/dsh-llm-pi-ai 3, @deepseek-ai/dsh-client-connection 3, @deepseek-ai/dsh-client-ui-settings-models 3, @deepseek-ai/dsh-tools 3, open-in-app 3, llm-deepseek 2, dsh-tools 2, dsh-sandbox-windows-acl 2, dsh-llm-pi-ai 2, @deepseek-ai/dsh-client-ui-sidebar-documentpreview 2, @deepseek-ai/dsh-subagent-codex 2, dsh-llm-deepseek 2, @deepseek-ai/dsh-client-ui-settings 2, @deepseek-ai/dsh-tool-subagent 2
+
+=== (3) RESOLVED bugs (265) vs UNRESOLVED bug-tagged sample (116 bugs of 120 sampled; excluded: duplicate 2, intended_behavior 1, misuse_or_user_config 1)
+  bug type:
+     50.6% |  60.3%  Functional
+     27.5% |  19.0%  Compatibility
+     10.6% |  10.3%  Usability & UI
+     10.2% |   7.8%  Performance
+      1.1% |   2.6%  Security
+  root cause:
+     23.8% |  14.7%  Configuration & Setup
+     13.6% |  12.9%  API & Integration Errors
+     10.6% |  14.7%  State & Context Management
+      9.4% |  10.3%  Unknown
+      7.9% |   8.6%  Other
+      6.0% |   7.8%  Permissions & Security
+      6.8% |   6.9%  Environment & Platform Compatibility
+      6.0% |   6.9%  User Interaction & UI
+      4.2% |   6.9%  Performance & Resource Limits
+      4.5% |   6.0%  Command Execution & Parsing
+      4.2% |   3.4%  Code & File Handling
+      3.0% |   0.9%  AI Logic & Behavior
+  symptom:
+     20.8% |   8.6%  Installation & Setup
+     12.8% |  16.4%  Command Execution
+      9.8% |  17.2%  CLI/Terminal Experience
+     12.5% |  10.3%  API & Server Communication
+      8.3% |  13.8%  Session & State Management
+      7.2% |  10.3%  Configuration & State
+      4.2% |   4.3%  User Feedback & Usability
+      3.8% |   4.3%  Authentication & Access
+      5.3% |   2.6%  Integration & Compatibility
+      3.4% |   3.4%  Code & File Operations
+      2.3% |   1.7%  AI Model & Output Control
+      0.8% |   2.6%  Hook & Automation Issues
+      2.3% |   0.9%  Other
+      2.3% |   0.9%  Model Selection & Availability
+      2.3% |   0.9%  Image & Media Handling
+      1.1% |   0.9%  Cost & Billing
+      1.1% |   0.9%  Security & Data Management
+  location:
+     26.4% |  24.1%  Command Execution & Monitoring
+     24.5% |  19.8%  User Interface & Interaction
+     15.5% |  17.2%  LLM Reasoning & Planning
+     12.8% |  16.4%  State & Memory Management
+      9.1% |  13.8%  Tool / API Orchestration
+      6.4% |   5.2%  Other
+      5.3% |   3.4%  Prompt Engineering & Context Management

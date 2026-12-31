@@ -1,0 +1,64 @@
+coded 385 / sample 385 | missing []
+bugs: 277 (71.9%) | excluded 108: feature_request 59, intended_behavior 15, duplicate 15, question 6, deprecated 5, test 4, misuse_or_user_config 3, off_topic 1
+by repo (bugs / sampled): dsh-web 90/131, billion-context 77/94, dsh-market 42/55, DSH-better-sidebar 25/39, dsh-mnemon 14/18, dsh-context 8/14, modlens 6/11, DeepSeek-Balance-Whale-Widget 7/11, dsh-skills-manager 4/6, dsh-codex-ui 4/6
+
+=== BUG TYPE   plugin issues | DSH discussions | Zhang
+   158  57.0% |  50.6% |  67.0  Functional
+    57  20.6% |  10.6% |  17.9  Usability & UI
+    47  17.0% |  27.5% |   7.6  Compatibility
+    12   4.3% |  10.2% |   5.9  Performance
+     3   1.1% |   1.1% |   1.7  Security
+
+=== ROOT CAUSE   plugin issues | DSH discussions | Zhang
+    88  31.8% |   2.3% |     -  Implementation Logic Errors
+    39  14.1% |   6.0% |  11.1  User Interaction & UI
+    29  10.5% |  23.8% |  15.9  Configuration & Setup
+    27   9.7% |   2.3% |     -  Plugin & Extension Errors
+    24   8.7% |  10.9% |   6.6  State & Context Management
+    21   7.6% |  13.6% |  21.4  API & Integration Errors
+    17   6.1% |   5.7% |   8.0  Performance & Resource Limits
+    12   4.3% |   7.9% |  10.5  Environment & Platform Compatibility
+     7   2.5% |   4.5% |   6.8  Command Execution & Parsing
+     5   1.8% |   6.4% |   4.1  Permissions & Security
+     5   1.8% |   9.4% |     -  Unknown
+     2   0.7% |   3.0% |  10.0  AI Logic & Behavior
+     1   0.4% |   4.2% |   5.6  Code & File Handling
+  subcategories: Implementation Logic Errors/Control-Flow Error 43; User Interaction & UI/UI Rendering / Display 35; Implementation Logic Errors/Incomplete Feature Wiring 25; Implementation Logic Errors/Data Transformation Error 20; Plugin & Extension Errors/Plugin-Core Version Skew 17; Configuration & Setup/Path & Directory Problems 11; State & Context Management/Stale State Snapshot 10; Performance & Resource Limits/Inefficient Processing 9; Configuration & Setup/Installation & Update Problems 9; API & Integration Errors/Third-Party Integration 7; Environment & Platform Compatibility/OS / Platform Restrictions 7; Plugin & Extension Errors/Plugin Composition Conflict 7; State & Context Management/Context Compaction Errors 6; API & Integration Errors/Malformed Input Handling 6; State & Context Management/State Reset / Corruption 5; API & Integration Errors/Network / Proxy / VPN Issues 5; Unknown/None 5; Command Execution & Parsing/Argument Formatting 4; User Interaction & UI/Input / Output Handling 4; Configuration & Setup/Misconfigured Tools / Files 4
+
+=== SYMPTOM   plugin issues | DSH discussions | Zhang
+    64  23.1% |   9.8% |  14.0  CLI/Terminal Experience
+    33  11.9% |   7.2% |   5.4  Configuration & State
+    32  11.6% |   4.2% |   6.3  User Feedback & Usability
+    29  10.5% |  12.5% |  18.3  API & Server Communication
+    29  10.5% |  20.8% |   4.3  Installation & Setup
+    22   7.9% |   9.1% |   5.8  Session & State Management
+    14   5.1% |   5.3% |   3.0  Integration & Compatibility
+    11   4.0% |   1.5% |     -  Performance Degradation
+     9   3.2% |   2.3% |   0.9  Image & Media Handling
+     9   3.2% |  12.8% |  12.7  Command Execution
+     9   3.2% |   3.4% |   7.3  Code & File Operations
+     4   1.4% |   1.1% |   1.0  Cost & Billing
+     4   1.4% |   0.8% |   1.4  Hook & Automation Issues
+     3   1.1% |   3.8% |   6.7  Authentication & Access
+     2   0.7% |   1.1% |   3.3  Security & Data Management
+     2   0.7% |   2.3% |   2.5  Model Selection & Availability
+     1   0.4% |   2.3% |   7.0  AI Model & Output Control
+  subcategories: CLI/Terminal Experience/UI Rendering Problems 48; User Feedback & Usability/Misleading Output 24; Installation & Setup/Package Management 23; Configuration & State/Settings Persistence 19; Session & State Management/Context Compaction Failure 16; API & Server Communication/API Errors & Status Codes 14; Integration & Compatibility/Third-party Tool Support 9; Performance Degradation/Slow Response 8; CLI/Terminal Experience/Input & Keybinding Issues 7; Command Execution/Interrupted Sessions 7; Configuration & State/State Persistence Issues 7; API & Server Communication/Connection/Timeout Issues 7; API & Server Communication/Invalid/Blocked Requests 6; CLI/Terminal Experience/Terminal Output Errors 6; Code & File Operations/File/Folder Structure 5; Integration & Compatibility/Proxy/VPN/Networking 5; Image & Media Handling/Image Display Issues 5; Installation & Setup/Platform Compatibility 5; Configuration & State/Configuration File Bloat 4; User Feedback & Usability/Logging & Notifications 4
+
+=== LOCATION   plugin issues | DSH discussions | Zhang
+   102  36.8% |  24.5% |  16.3  User Interface & Interaction
+    55  19.9% |   4.2% |     -  Plugin System
+    33  11.9% |   5.3% |   5.6  Prompt Engineering & Context Management
+    27   9.7% |  12.8% |   9.1  State & Memory Management
+    20   7.2% |  15.5% |   6.4  LLM Reasoning & Planning
+    14   5.1% |   9.1% |  37.6  Tool / API Orchestration
+    14   5.1% |  26.4% |  25.0  Command Execution & Monitoring
+    12   4.3% |   2.3% |     -  Packaging & Distribution
+
+=== FAULT ORIGIN: plugin 240 (87%), dsh_upstream 22 (8%), environment 5 (2%), unclear 4 (1%), other_plugin 4 (1%), model_provider 2 (1%)
+=== RESOLVED BY: maintainer_fix 209 (75%), none 42 (15%), reporter 12 (4%), maintainer_workaround 6 (2%), unclear 5 (2%), community 3 (1%)
+=== CONFIDENCE: high 185, None 107, medium 76, low 17
+
+=== OTHER (to open-code)
+
+=== INVALID LABELS: none

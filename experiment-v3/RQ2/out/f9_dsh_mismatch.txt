@@ -1,0 +1,19 @@
+DSH releases compared: 33 (dsh-v0.1.0-rc.7 .. d02ea37) | bundles 1,914
+DSH at end: rows 191, packages with config keys 143, events 82, services 203
+
+bundles using something DSH removed or renamed: 142 (7.4%)
+  row id        14 bundles (0.7%) | items 6 | top: tool-ralph 9, tool-str-replace-editor 3, agent-presets 3, workflow-worker-thread 3, time-context 1, skill-badge 1
+  config key    51 bundles (2.7%) | items 7 | top: tool-subagent: backgroundMode 32, web-app: trustedHosts 11, system-prompt: persona 8, tool-subagent: enableRunInBackground 6, experimental-agent-team: maxPendingMessagesPerMember 1, session-persistence-jsonl: packChunks 1, persona: text 1
+  service       75 bundles (3.9%) | items 4 | top: invariants 48, settingsScope 28, conversationEvents 2, apiProxy 2
+  event         16 bundles (0.8%) | items 1 | top: agent/session-start 16
+
+not removed, but never in DSH:
+  row id        14 bundles | {"another bundle's row": 19, 'never in DSH': 10} | top: redteam-store 3, redteam-ui 3, headless-runner 3, better-sidebar 2, headless-startup 2, acp 2, redteam-mode 2, redteam-mode-store 2, redteam-mode-ui 2, dsh-tui-agent-preset-registry 1
+  config key     6 bundles | {'never in DSH': 16} | top: llm-deepseek-api-key: baseURL 2, llm-deepseek-api-key: reasoningEffort 2, llm-deepseek-api-key: thinking 2, llm-deepseek-account: maxTokens 1, llm-deepseek-api-key: maxTokens 1, session-title-first-prompt-llm: maxInputBytes 1, session-title-first-prompt-llm: maxOutputTokens 1, session-title-first-prompt-llm: timeoutMs 1, spill-policy: exemptTools 1, spill-policy: pagedTools 1
+
+when DSH removed what bundles still use (first release without it):
+  row id      2026-09-07 3, 2026-09-22 6, 2026-09-28 1, 2026-10-09 10
+  config key  2026-09-04 1, 2026-09-07 9, 2026-10-09 50
+  service     2026-08-28 4, 2026-09-23 28, 2026-10-03 48
+  event       2026-09-22 16
+config keys DSH removed, where they are set (bundles): {'own row or preset': 33, "DSH's row": 19}

@@ -1,0 +1,17 @@
+Finding 5: bundles per repository (repos > 10 stars)
+
+1,972 bundles in 1,055 repositories | mean 1.87
+bundles per repo: 1: 927 (87.9%, 927 bundles), 2: 54 (5.1%, 108 bundles), 3-5: 31 (2.9%, 115 bundles), 6-10: 15 (1.4%, 108 bundles), 11+: 28 (2.7%, 714 bundles)
+single bundle: 87.9% of repos (Claude Code marketplaces hosting a single plugin: 72.1%)
+repos with 2+ bundles: 128 (12.1%) hold 1,045 bundles (53.0%)
+top 10 repos hold 23.8% of bundles; largest: whyihaveyou/dsh-themes 152, brokep/grok-bots-for-deepseek-harness 90, oh-my-dsh/dsh-plugin-upgrade-skill 47, ningbainb/deepseek-harness-desktop 35, wecode-ai/Wegent 31, zhu1090093659/dsh-web 29, myYangyunfan/dsh_desktop 25, CAPTAIN1275/dsh-ui-web 22
+
+standalone     686 repos (65.0%) |   686 bundles (34.8%) | median stars 32
+monorepo        46 repos ( 4.4%) |   198 bundles (10.0%) | median stars 46
+collection      82 repos ( 7.8%) |   847 bundles (43.0%) | median stars 72
+side folder    241 repos (22.8%) |   241 bundles (12.2%) | median stars 73
+
+multi-bundle repos released together (same version): 42 (32.8%)
+multi-bundle repos with the same official peers: 49 (38.3%)
+median patch rows per bundle: single-bundle repos 1 | multi-bundle repos 1
+bundles with code: single 96.3% | multi 88.1%

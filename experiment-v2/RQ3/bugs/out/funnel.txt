@@ -1,0 +1,7 @@
+0 all discussions (2026-08-13 .. 2026-10-25): 10,798
+1 General / Q&A / Ideas: 8,950 (removed 1,848: Show Your Plugins! 1835, Polls 12, Announcements 1)
+2 closed or answered: 488 (removed 8,462 open and unanswered)
+3 closed as Resolved or answered: 419 (removed 69: OUTDATED 41, DUPLICATE 26, REOPENED 2)
+  by category: Q&A 233, General 145, Ideas 41
+  resolved only 238, answered only 160, both 21
+4 report a bug (Zhang et al.'s exclusion rules, LLM coders): 265 (removed 154: feature_request 46, question 26, intended_behavior 22, duplicate 20, misuse_or_user_config 18, off_topic 16, test 6)
