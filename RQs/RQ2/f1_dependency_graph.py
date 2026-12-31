@@ -32,7 +32,7 @@ INSTALLED = Path.home() / "dsh-sandbox/app/node_modules/@deepseek-ai"   # offici
 
 # ---------------------------------------------------------------- edges
 keep = {(r["repo"], r["path"]) for r in bundles()}
-man = [r for r in json.load(open(ROOT / "1_collection/output_sail/dsh_package_json_checked.json"))
+man = [r for r in json.load(open(ROOT / "data/manifests.json"))
        if r["population"] == "third_party" and (r["repo"], r["path"]) in keep]
 names = {r["name"] for r in man}
 

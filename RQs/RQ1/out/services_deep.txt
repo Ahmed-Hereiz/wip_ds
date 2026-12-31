@@ -1,0 +1,54 @@
+1 USE | bundles with code 1,711 in 986 repositories | DSH services 136 (host 105, client 31)
+  use any service: 1,340/1,711 (78.3%) | host only 482, client only 138, both 720, none 371
+  services used by >=1 bundle: 93/136 | host 69/105, client 24/31
+  top (bundles / repositories): slots [client] 771/562, tools [host] 563/451, locale [client] 434/327, webServer [host] 425/306, sessions [host] 366/295, connection [client] 260/184, systemPrompt [host] 252/211, agents [host] 225/195, llm [host] 215/191, remote [host] 190/151, skills [host] 140/129, settings [host] 120/110, commands [host] 98/89, credentials [host] 93/87, workspaces [host] 82/71, configForms [client] 78/55, workspaceRegistry [host] 77/63, subprocess [host] 69/59, agentDefaultModel [host] 61/57, sessionPersistence [host] 60/57
+  never used: accountController, authorization, chatFileMentions, claudeCodeMods, cordisInspect, cotTranslation, credentialsController, deepseekAccount, deepseekLlmApiExtensions, directoryPicker, feedbackUi, fileReferences, hmr, messageFeedback, officeToPdf, otel, pluginInventory, pluginManager, pluginMarket, pluginRegistryProbe, productAnalytics, productTelemetry, resources, sessionFeedback, sessionFileReferences, sessionReferenceResolver, sessionSkillCatalog, sessionTelemetry, settingsController, speechController, speechToText, spillStore, subagentModelSelection, terminalController, terminals, toolResultPruner, translator, userQuestionPanels, webApp, webTerminals, webhookRuntime, workspaceChanges, worktrees
+
+2 MEMBERS | public members of DSH services 864 | used by >=1 bundle 333/864 (38.5%)
+  host: 251/669 (37.5%)
+  client: 82/195 (42.1%)
+  per service (bundles calling a member | public members used | top members):
+    slots [client] 634 | 11/16 | inject 627, register 618, entries 26, subscribe 22, entriesOfSlot 17
+    tools [host] 481 | 7/9 | register 439, get 42, guard 37, schemas 34, restrict 29
+    locale [client] 371 | 8/8 | register 344, bind 226, subscribe 50, getLocale 29, getSnapshot 27
+    webServer [host] 322 | 9/11 | register 304, port 43, tapIndex 21, host 20, registerUpgrade 17
+    sessions [host] 204 | 18/22 | list 109, get 72, flush 43, binding 36, open 29
+    systemPrompt [host] 193 | 5/9 | section 169, context 32, getSectionOrder 11, assemble 10, variable 5
+    llm [host] 158 | 14/17 | registerAdapter 71, listProviders 55, resolveModelInfo 53, stream 53, listModels 46
+    agents [host] 135 | 9/14 | get 103, create 56, list 46, resume 36, roots 11
+    skills [host] 113 | 5/5 | registerProvider 58, register 46, get 12, list 11, snapshot 5
+    connection [client] 85 | 7/11 | rpc 36, requestRejection 24, fetch 19, authenticatedUrl 10, api 3
+    commands [host] 79 | 3/6 | register 69, list 10, execute 9
+    settings [host] 68 | 8/9 | describe 26, update 22, register 22, mutate 15, configure 13
+    configForms [client] 58 | 3/4 | get 55, whileServed 17, describe 7
+    credentials [host] 55 | 8/9 | resolve 43, set 34, unset 30, describe 18, deleteRecord 5
+    workspaces [host] 43 | 8/11 | list 28, create 12, archiveSession 6, delete 6, pickDirectory 6
+    agentPresets [host] 42 | 11/17 | composedPreset 18, mount 16, register 9, list 6, serviceFor 5
+    subprocess [host] 40 | 3/4 | spawn 36, resolveExecutable 12, spawnTerminal 1
+    workspaceRegistry [host] 39 | 11/14 | list 24, create 14, archivedSessionIds 10, get 10, resolveByPath 8
+    storageDomain [host] 32 | 2/3 | open 30, get 3
+    fs [host] 32 | 14/16 | resolve 28, stat 21, writeText 17, readText 16, readBytes 14
+    theme [client] 31 | 5/7 | getTheme 23, overrideTokens 12, setTheme 9, register 7, setFontSize 1
+    layout [client] 30 | 6/6 | selectPanel 16, toggleSidebar 12, panelInfo 5, openDetails 3, closeDetails 2
+    uiWorkspace [client] 30 | 7/12 | openSession 21, startSession 6, pickDirectory 4, connectWorkspace 3, archiveSession 1
+    sessionProjections [host] 30 | 5/10 | register 19, stateOf 13, snapshot 5, onChanged 1, hydrate 1
+    subagents [host] 30 | 8/16 | getProvider 15, start 9, registerProvider 7, startContinuable 7, interrupt 6
+  non-public members (_x, private, protected) used by 15 bundles: llm.emitAdaptersUpdated 2, tools.modeFor 2, webServer.exact 2, webServer.prefixes 2, webServer.upgrades 2, systemPrompt.layers 1, tools.view 1, tools.resolveExecution 1, locale.fallbackChain 1, locale.lookup 1
+  members not in the declared type used by 146 bundles: sessions.open 29, settings.register 22, settings.get 9, subagents.start 9, subagents.startContinuable 7, workspaces.pickDirectory 6, shell.run 6, sessionPersistence.locate 6, settings.installSection 4, credentials.get 4, sessionPersistence.inspect 4, sessions.openSubagent 3, sessions.clear 3, sessions.current 3, layout.openDetails 3
+
+3 HOW | bundles calling a member of a DSH service 1,213
+  register: 1,109/1,213 (91.4%) | top slots.inject 627, slots.register 618, tools.register 439, locale.register 344, webServer.register 304, locale.bind 226, systemPrompt.section 169, llm.registerAdapter 71, commands.register 69, skills.registerProvider 58
+  read: 568/1,213 (46.8%) | top sessions.list 109, agents.get 103, sessions.get 72, llm.listProviders 55, configForms.get 55, llm.resolveModelInfo 53, agents.list 46, llm.listModels 46, webServer.port 43, credentials.resolve 43
+  act: 535/1,213 (44.1%) | top agents.create 56, llm.stream 53, sessions.flush 43, agents.resume 36, subprocess.spawn 36, connection.rpc 36, credentials.set 34, systemPrompt.context 32, storageDomain.open 30, credentials.unset 30
+  subscribe: 95/1,213 (7.8%) | top locale.subscribe 50, slots.subscribe 22, configForms.whileServed 17, slots.onEntryError 5, sessionQuery.observeSession 5, jobs.onJobDone 1, sessionProjections.onChanged 1, appReady.onReady 1, fs.watch 1, clientModules.onGraphChanged 1
+  only register into DSH's services: 488/1,213 (40.2%)
+
+4 REMOTE | bundles whose browser code calls a host service through ctx.remote: 58 | session 10, credentials 10, commands 9, settings 7, pluginManager 3, pluginMarket 3, llm 3, pluginInventory 3, agentPresets 2, directoryPicker 2, fileReferences 2, skillhub 1, opsSettings 1, graphMemoryPro 1, messageFeedback 1
+
+5 OWN | bundles providing services of their own 246/1,711 (14.4%) in 183 repositories | service names 385
+  used by another bundle 62, by another repository 13: acpServer, auth, betterSidebar, browser, capability, costMeter, desktop, desktopActions, desktopPnpm, desktopProfiles, pet, settingsScope, workbench
+  provided by >1 repository: mcpManager 4, memory 4, betterSidebar 3, redteam 3, redteamMode 3, desktopProfiles 2, desktopPnpm 2, pet 2, research 2, browser 2, knowledge 2, tuiSlots 2, fileReview 2, advisor 2, codeartsAuth 2, accountPool 2, openaiCodexAuth 2
+  services per providing repository: 1: 120, 2-4: 46, >=5: 17
+  capability themes (repositories, from service names, keyword match, to be checked by hand; one repository can have several): memory and knowledge 13, agent teams and agent protocols 16, remote access and messaging 21, desktop, terminal and UI shells 24, accounts, auth and usage 21, MCP, skills and plugin management 17, files, git and editors 26
+
+6 DECLARE | bundles reading a DSH service they do not declare in inject: 281/1,711 (16.4%) | webServer 52, tools 47, agents 27, slots 26, systemPrompt 25, sessions 23, llm 22, connection 20, skills 18, attachments 18, settings 15, fs 13

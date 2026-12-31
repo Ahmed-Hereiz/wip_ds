@@ -46,7 +46,7 @@ ROOT = HERE.parents[1]
 OUT = HERE / "out"
 OUT.mkdir(exist_ok=True)
 IDS = set((HERE / "data" / "population_ids.txt").read_text().split())
-sys.path.insert(0, str(ROOT / "experiment" / "RQ3"))
+sys.path.insert(0, str(ROOT / "RQs" / "lib"))
 import code_scan  # noqa: E402
 CODE = (".ts", ".tsx", ".mts", ".cts", ".js", ".jsx", ".mjs", ".cjs", ".vue")
 BUILT = re.compile(r"(^|/)(dist|lib|build|out)/")

@@ -31,7 +31,7 @@ from pathlib import Path
 HERE = Path(__file__).resolve().parent
 ROOT = HERE.parents[1]
 sys.path.insert(0, str(HERE.parent))
-sys.path.insert(0, str(ROOT / "experiment" / "RQ4"))
+sys.path.insert(0, str(ROOT / "RQs" / "lib"))
 from common import population  # noqa: E402
 import rq4  # noqa: E402
 from rq4 import rq3  # noqa: E402

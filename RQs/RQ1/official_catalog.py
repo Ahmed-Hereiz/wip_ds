@@ -22,7 +22,7 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 from common import END  # noqa: E402
 
-sys.path.insert(0, str(Path(__file__).resolve().parents[2] / "experiment" / "RQ3"))
+sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "lib"))
 import rq3  # noqa: E402  (patch parser shared with v1/v2)
 
 REPO = "deepseek-ai/deepseek-harness"

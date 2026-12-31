@@ -1,0 +1,4 @@
+commit d02ea370ee15556a643207eeb21810c29ca8c437 (2026-10-22T17:11:35Z), DSH version 0.2.1-rc.3
+services 99: core 58, seam 35, service 5, bundle 1
+rows shipped (base + web-app) 187, off by default 23
+events 82: emit 60, waterfall 17, parallel 3, serial 2

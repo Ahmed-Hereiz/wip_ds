@@ -1,0 +1,7 @@
+anywhere-labs__dsh-desktop
+APUS-AI-Lab__APUS-Reflex-Agent
+fufankeji__deepseek-harness-studio
+Leostrange__DeepSeek-Harness-Desktop-RU
+mini-yifan__deepseek-harness-orb
+picoaide__picoaide-harness
+techflag__workdsh

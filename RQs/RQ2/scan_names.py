@@ -90,7 +90,7 @@ def official():
 
 
 def bundles():
-    sys.path.insert(0, str(ROOT / "experiment" / "RQ3"))
+    sys.path.insert(0, str(ROOT / "RQs" / "lib"))
     import code_scan
     ids = set((ROOT / "RQs" / "RQ1" / "data" / "population_ids.txt").read_text().split())
     allrows = list(csv.DictReader(open(ROOT / "data" / "bundles.csv", encoding="utf-8")))

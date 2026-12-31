@@ -19,7 +19,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(ROOT / "RQs"))
-sys.path.insert(0, str(ROOT / "experiment" / "RQ4"))
+sys.path.insert(0, str(ROOT / "RQs" / "lib"))
 from common import OUT, population, report  # noqa: E402
 import rq4  # noqa: E402
 from rq4 import rq3  # noqa: E402

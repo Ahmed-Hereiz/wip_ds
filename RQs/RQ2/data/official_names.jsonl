@@ -1,0 +1,306 @@
+{"package": "@deepseek-ai/cordis", "routes": []}
+{"package": "@deepseek-ai/cordis-plugin-group", "routes": []}
+{"package": "@deepseek-ai/cordis-plugin-include", "routes": []}
+{"package": "@deepseek-ai/cordis-plugin-loader", "routes": []}
+{"package": "@deepseek-ai/cordis-plugin-timer", "routes": []}
+{"package": "@deepseek-ai/cosmokit", "routes": []}
+{"package": "@deepseek-ai/dsh", "routes": []}
+{"package": "@deepseek-ai/dsh-acp", "routes": []}
+{"package": "@deepseek-ai/dsh-acp-app", "routes": []}
+{"package": "@deepseek-ai/dsh-agent", "routes": []}
+{"package": "@deepseek-ai/dsh-agent-default-model", "routes": []}
+{"package": "@deepseek-ai/dsh-agent-instructions", "routes": []}
+{"package": "@deepseek-ai/dsh-agent-loop", "routes": []}
+{"package": "@deepseek-ai/dsh-agent-preset", "routes": []}
+{"package": "@deepseek-ai/dsh-agent-preset-registry", "routes": []}
+{"package": "@deepseek-ai/dsh-agent-tool-presentation", "routes": []}
+{"package": "@deepseek-ai/dsh-anonymous-user-id", "routes": []}
+{"package": "@deepseek-ai/dsh-api-account-controller", "routes": []}
+{"package": "@deepseek-ai/dsh-api-gateway", "routes": ["/api/remote.mux"]}
+{"package": "@deepseek-ai/dsh-api-job-controller", "routes": []}
+{"package": "@deepseek-ai/dsh-api-remote-access", "routes": []}
+{"package": "@deepseek-ai/dsh-api-remotes", "routes": []}
+{"package": "@deepseek-ai/dsh-api-session-controller", "routes": []}
+{"package": "@deepseek-ai/dsh-api-settings-controller", "routes": []}
+{"package": "@deepseek-ai/dsh-api-terminal-controller", "routes": []}
+{"package": "@deepseek-ai/dsh-api-workspace-controller", "routes": []}
+{"package": "@deepseek-ai/dsh-api-workspace-files", "routes": []}
+{"package": "@deepseek-ai/dsh-app-boot", "routes": []}
+{"package": "@deepseek-ai/dsh-atomic-write", "routes": []}
+{"package": "@deepseek-ai/dsh-attachment", "routes": []}
+{"package": "@deepseek-ai/dsh-attachment-local", "routes": []}
+{"package": "@deepseek-ai/dsh-authorization", "routes": []}
+{"package": "@deepseek-ai/dsh-base", "routes": []}
+{"package": "@deepseek-ai/dsh-bash-local", "routes": []}
+{"package": "@deepseek-ai/dsh-bash-sandbox", "routes": []}
+{"package": "@deepseek-ai/dsh-brand", "routes": []}
+{"package": "@deepseek-ai/dsh-chunked-list", "routes": []}
+{"package": "@deepseek-ai/dsh-client-connection", "routes": ["/api", "/connect"]}
+{"package": "@deepseek-ai/dsh-client-file-upload", "routes": []}
+{"package": "@deepseek-ai/dsh-client-hmr", "routes": ["/plugins/events"]}
+{"package": "@deepseek-ai/dsh-client-locale", "slots": ["settings.general.item#language"], "routes": []}
+{"package": "@deepseek-ai/dsh-client-modules", "routes": ["/plugins"]}
+{"package": "@deepseek-ai/dsh-client-product-analytics", "routes": []}
+{"package": "@deepseek-ai/dsh-client-resources", "routes": []}
+{"package": "@deepseek-ai/dsh-client-shortcuts", "routes": []}
+{"package": "@deepseek-ai/dsh-client-ui-agent-preset", "slots": ["settings.section#agent-presets"], "routes": []}
+{"package": "@deepseek-ai/dsh-client-ui-approval", "slots": ["conversation.composer#"], "routes": []}
+{"package": "@deepseek-ai/dsh-client-ui-attachment", "slots": ["conversation.chat.message.images#", "conversation.chat.user.images#", "conversation.input.attachments#", "conversation.trajectory.images#", "tool.call.images#"], "routes": []}
+{"package": "@deepseek-ai/dsh-client-ui-brand-official", "slots": ["sidebar.brand.mark#", "sidebar.brand.name#"], "routes": []}
+{"package": "@deepseek-ai/dsh-client-ui-chat", "slots": ["conversation.approval.detail#", "conversation.chat.flow#chat", "conversation.chat.node#", "conversation.chat.reasoning.body#", "conversation.composer.dock#activity", "conversation.composer.dock#usage", "conversation.view#chat", "settings.general.item#performance-usage", "settings.general.item#transcript-view", "shell.overlay#chat.quota-notice"], "routes": []}
+{"package": "@deepseek-ai/dsh-client-ui-commands", "routes": []}
+{"package": "@deepseek-ai/dsh-client-ui-conversation", "slots": ["conversation.input.dock#queue", "conversation.input.dock#todo", "settings.general.item#composer-enter"], "routes": []}
+{"package": "@deepseek-ai/dsh-client-ui-cordis", "slots": ["sidebar.footer.action#cordis-panel", "tool.call.toolview#"], "routes": []}
+{"package": "@deepseek-ai/dsh-client-ui-deepseek-model-label-1017", "slots": ["conversation.input.model.label#"], "routes": []}
+{"package": "@deepseek-ai/dsh-client-ui-deliverables", "slots": ["conversation.chat.turnTail#@deepseek-ai/dsh-client-ui-deliverables", "sidebar.right.pane.tab#", "tool.call.toolview#"], "routes": []}
+{"package": "@deepseek-ai/dsh-client-ui-directory-picker-browse", "slots": ["conversation.hero.workspace.directoryFlow#", "sidebar.workspaces.directoryFlow#"], "routes": []}
+{"package": "@deepseek-ai/dsh-client-ui-directory-picker-native", "slots": ["conversation.hero.workspace.directoryFlow#", "sidebar.workspaces.directoryFlow#"], "routes": []}
+{"package": "@deepseek-ai/dsh-client-ui-goal", "slots": ["conversation.chat.node#goal", "conversation.input.dock#goal", "conversation.user.text.node#"], "routes": []}
+{"package": "@deepseek-ai/dsh-client-ui-input-trigger", "routes": []}
+{"package": "@deepseek-ai/dsh-client-ui-jobs", "slots": ["conversation.session.header.actions#job-list"], "routes": []}
+{"package": "@deepseek-ai/dsh-client-ui-layout", "slots": ["root#sidebar.left.toggle"], "routes": []}
+{"package": "@deepseek-ai/dsh-client-ui-message-feedback", "slots": ["conversation.chat.assistant-actions#feedback", "conversation.input.overlay#feedback-dialog"], "routes": []}
+{"package": "@deepseek-ai/dsh-client-ui-model-selection", "routes": []}
+{"package": "@deepseek-ai/dsh-client-ui-open-in-app", "slots": ["conversation.session.header.utilities#open-in-app", "deliverables.file.actions#open-in-app", "deliverables.review.file.actions#open-in-app", "sidebar.right.tab.document.actions#open-in-app", "sidebar.right.tab.document.unpreviewable#open-in-app", "sidebar.right.tab.files.actions#open-in-app"], "routes": []}
+{"package": "@deepseek-ai/dsh-client-ui-permission-presets", "slots": ["conversation.input.permission#", "settings.general.item#permission"], "routes": []}
+{"package": "@deepseek-ai/dsh-client-ui-plan", "slots": ["conversation.chat.turnTail#", "conversation.input.plan#", "conversation.plan-review.actions#", "sidebar.right.pane.tab#", "sidebar.right.pane.tab.title#"], "routes": []}
+{"package": "@deepseek-ai/dsh-client-ui-plugin-manager", "slots": ["main#", "shell.overlay#plugin-manager.refresh-toast", "sidebar.panellist#"], "routes": []}
+{"package": "@deepseek-ai/dsh-client-ui-plugin-market", "slots": ["plugins.tab#discover"], "routes": []}
+{"package": "@deepseek-ai/dsh-client-ui-reference", "slots": ["conversation.user.text.node#"], "routes": []}
+{"package": "@deepseek-ai/dsh-client-ui-renderer", "routes": []}
+{"package": "@deepseek-ai/dsh-client-ui-schedule", "slots": ["conversation.chat.turnTail#schedule-created", "conversation.session.header.utilities#schedule-catalog", "main#schedule-created", "shell.overlay#schedule.delete-toast", "sidebar.panellist#schedule-created", "sidebar.right.pane.tab#", "sidebar.right.pane.tab.title#", "sidebar.session.row.hover#schedule-tasks", "sidebar.session.row.leading#schedule-mark"], "routes": []}
+{"package": "@deepseek-ai/dsh-client-ui-secret-mask", "slots": ["conversation.user.text.node#"], "routes": []}
+{"package": "@deepseek-ai/dsh-client-ui-session", "routes": []}
+{"package": "@deepseek-ai/dsh-client-ui-settings", "routes": []}
+{"package": "@deepseek-ai/dsh-client-ui-settings-account", "slots": ["settings.launcher#account", "settings.models.sign-in#", "settings.section#account", "shell.overlay#account.platform-page", "shell.overlay#desktop-onboarding", "shell.quota-notice#account.platform-page"], "routes": []}
+{"package": "@deepseek-ai/dsh-client-ui-settings-agent-loop", "slots": ["plugins.item#agent-loop"], "routes": []}
+{"package": "@deepseek-ai/dsh-client-ui-settings-general", "slots": ["settings.action#open-document", "settings.close#general", "settings.general.item#current-version", "settings.general.item#developer-tools", "settings.header#open-document", "settings.section#general", "settings.trigger#open-document", "shell.overlay#host-release-change", "sidebar.settings#", "sidebar.toggle.badge#"], "routes": []}
+{"package": "@deepseek-ai/dsh-client-ui-settings-models", "slots": ["settings.onboarding#deepseek-official", "settings.onboarding#welcome-notice", "settings.section#models"], "routes": []}
+{"package": "@deepseek-ai/dsh-client-ui-settings-plugin-inventory", "slots": ["settings.plugins.tab#all"], "routes": []}
+{"package": "@deepseek-ai/dsh-client-ui-settings-plugins", "slots": ["settings.section#plugins"], "routes": []}
+{"package": "@deepseek-ai/dsh-client-ui-settings-session-log", "slots": ["settings.general.item#session-log-upload-toast", "shell.overlay#session-log-upload-toast"], "routes": []}
+{"package": "@deepseek-ai/dsh-client-ui-settings-shell", "slots": ["plugins.item#shell"], "routes": []}
+{"package": "@deepseek-ai/dsh-client-ui-settings-subagent", "slots": ["plugins.item#subagent"], "routes": []}
+{"package": "@deepseek-ai/dsh-client-ui-settings-web-search", "slots": ["plugins.item#web-search"], "routes": []}
+{"package": "@deepseek-ai/dsh-client-ui-shortcuts", "slots": ["settings.general.item#shortcuts", "shell.overlay#shortcuts"], "routes": []}
+{"package": "@deepseek-ai/dsh-client-ui-sidebar", "slots": ["shell.leading#", "sidebar#"], "routes": []}
+{"package": "@deepseek-ai/dsh-client-ui-sidebar-browser", "slots": ["sidebar.right.pane.tab.title#"], "routes": []}
+{"package": "@deepseek-ai/dsh-client-ui-sidebar-documentpreview", "slots": ["sidebar.right.pane.tab#", "sidebar.right.pane.tab.title#", "sidebar.right.tab.document#", "sidebar.right.tab.document.action#", "sidebar.right.tab.document.office.pdf#"], "routes": []}
+{"package": "@deepseek-ai/dsh-client-ui-sidebar-files", "slots": ["sidebar.right.pane.tab#", "sidebar.right.pane.tab.title#"], "routes": []}
+{"package": "@deepseek-ai/dsh-client-ui-sidebar-right", "slots": ["conversation.session.header.corner#", "rightbar#", "rightbar.session#", "sidebar.right.pane.tab#", "sidebar.right.pane.tab.title#"], "routes": []}
+{"package": "@deepseek-ai/dsh-client-ui-sidebar-terminal", "slots": ["sidebar.right.pane.tab#@deepseek-ai/dsh-client-ui-sidebar-terminal", "sidebar.right.pane.tab.title#@deepseek-ai/dsh-client-ui-sidebar-terminal", "sidebar.right.tab.guide.entry#"], "routes": []}
+{"package": "@deepseek-ai/dsh-client-ui-skill", "slots": ["conversation.user.text.node#", "tool.call.toolview#"], "routes": []}
+{"package": "@deepseek-ai/dsh-client-ui-subagent", "slots": ["conversation.composer#", "conversation.session.header.actions#subagent-catalog", "conversation.session.header.lineage#subagent-catalog", "sidebar.chat.conversation#", "sidebar.right.pane.tab#"], "routes": []}
+{"package": "@deepseek-ai/dsh-client-ui-theme", "slots": ["settings.general.item#appearance", "settings.general.item#font-size"], "routes": []}
+{"package": "@deepseek-ai/dsh-client-ui-tool", "slots": ["conversation.chat.node#", "tool.call.toolview#"], "routes": []}
+{"package": "@deepseek-ai/dsh-client-ui-trajectory", "slots": ["conversation.view#trajectory"], "routes": []}
+{"package": "@deepseek-ai/dsh-client-ui-user-questions", "slots": ["conversation.chat.node#", "conversation.composer#"], "routes": []}
+{"package": "@deepseek-ai/dsh-client-ui-workflow-run", "slots": ["conversation.chat.node#"], "routes": []}
+{"package": "@deepseek-ai/dsh-client-ui-workspace", "slots": ["conversation.hero.workspace#", "shell.overlay#workspace.row-toast", "shell.overlay#workspace.session-archive", "shell.overlay#workspace.session-rename", "sidebar.workspaces#", "sidebar.workspaces.session.menu.item#archive", "sidebar.workspaces.session.menu.item#fork", "sidebar.workspaces.session.menu.item#pin", "sidebar.workspaces.session.menu.item#rename", "sidebar.workspaces.session.menu.item#session-id", "sidebar.workspaces.session.row.action#archive", "sidebar.workspaces.session.row.action#pin", "workspace.toast#"], "routes": []}
+{"package": "@deepseek-ai/dsh-cmdline", "routes": []}
+{"package": "@deepseek-ai/dsh-command-compact", "commands": ["compact"], "routes": []}
+{"package": "@deepseek-ai/dsh-command-feedback", "commands": ["feedback"], "routes": []}
+{"package": "@deepseek-ai/dsh-command-goal", "commands": ["goal"], "routes": []}
+{"package": "@deepseek-ai/dsh-commands", "routes": []}
+{"package": "@deepseek-ai/dsh-compaction", "routes": []}
+{"package": "@deepseek-ai/dsh-compaction-basic", "routes": []}
+{"package": "@deepseek-ai/dsh-compaction-image-offload", "routes": []}
+{"package": "@deepseek-ai/dsh-compaction-tool-result-pruner", "routes": []}
+{"package": "@deepseek-ai/dsh-config-editor", "routes": []}
+{"package": "@deepseek-ai/dsh-cordis-client-runner", "routes": []}
+{"package": "@deepseek-ai/dsh-cordis-host-runner", "routes": []}
+{"package": "@deepseek-ai/dsh-credentials", "routes": []}
+{"package": "@deepseek-ai/dsh-credentials-local", "routes": []}
+{"package": "@deepseek-ai/dsh-deepseek-account", "routes": []}
+{"package": "@deepseek-ai/dsh-deepseek-account-platform", "routes": ["/oauth/callback"]}
+{"package": "@deepseek-ai/dsh-deepseek-llm-api-extensions", "routes": []}
+{"package": "@deepseek-ai/dsh-deque", "routes": []}
+{"package": "@deepseek-ai/dsh-experimental-agent-team", "routes": []}
+{"package": "@deepseek-ai/dsh-experimental-agent-team-profile", "routes": []}
+{"package": "@deepseek-ai/dsh-experimental-api-speech-to-text", "routes": []}
+{"package": "@deepseek-ai/dsh-experimental-auto-review", "routes": []}
+{"package": "@deepseek-ai/dsh-experimental-badge-skill-bundle", "routes": []}
+{"package": "@deepseek-ai/dsh-experimental-client-ui-agent-team", "slots": ["conversation.session.header.actions#agent-team"], "routes": []}
+{"package": "@deepseek-ai/dsh-experimental-client-ui-cot-translation", "slots": ["conversation.chat.reasoning.body#", "plugins.bundle.config#"], "routes": []}
+{"package": "@deepseek-ai/dsh-experimental-client-ui-voice-input", "slots": ["conversation.input.activity#", "plugins.bundle.activation#", "plugins.bundle.config#"], "routes": []}
+{"package": "@deepseek-ai/dsh-experimental-cot-translation-bundle", "routes": []}
+{"package": "@deepseek-ai/dsh-experimental-inspector", "slots": ["shell.bottom#"], "routes": ["/api/experimental-inspector/bootstrap", "/inspector/devtools"]}
+{"package": "@deepseek-ai/dsh-experimental-inspector-profile", "routes": []}
+{"package": "@deepseek-ai/dsh-experimental-plugin-market-bundle", "routes": []}
+{"package": "@deepseek-ai/dsh-experimental-ralph-bundle", "routes": []}
+{"package": "@deepseek-ai/dsh-experimental-session-inspector", "slots": ["sidebar.right.pane.tab#"], "routes": []}
+{"package": "@deepseek-ai/dsh-experimental-session-search", "routes": []}
+{"package": "@deepseek-ai/dsh-experimental-session-titles-bundle", "routes": []}
+{"package": "@deepseek-ai/dsh-experimental-speech-to-text", "routes": []}
+{"package": "@deepseek-ai/dsh-experimental-speech-to-text-sensevoice", "routes": []}
+{"package": "@deepseek-ai/dsh-experimental-terminal-bundle", "routes": []}
+{"package": "@deepseek-ai/dsh-experimental-tool-agent-team", "tools": ["interrupt_agent", "list_agents", "send_message", "spawn_teammate", "team_task_create", "team_task_get", "team_task_list", "team_task_update", "wait_agent"], "routes": []}
+{"package": "@deepseek-ai/dsh-experimental-tool-worktree", "tools": ["create_worktree"], "routes": []}
+{"package": "@deepseek-ai/dsh-experimental-translator", "routes": []}
+{"package": "@deepseek-ai/dsh-experimental-voice-input-bundle", "routes": []}
+{"package": "@deepseek-ai/dsh-experimental-worktree", "routes": []}
+{"package": "@deepseek-ai/dsh-file-reference", "routes": []}
+{"package": "@deepseek-ai/dsh-file-reference-local", "routes": []}
+{"package": "@deepseek-ai/dsh-fs", "routes": []}
+{"package": "@deepseek-ai/dsh-fs-local", "routes": []}
+{"package": "@deepseek-ai/dsh-fs-observation-policy", "routes": []}
+{"package": "@deepseek-ai/dsh-fs-sandbox", "routes": []}
+{"package": "@deepseek-ai/dsh-goal", "routes": []}
+{"package": "@deepseek-ai/dsh-goal-round-driver", "routes": []}
+{"package": "@deepseek-ai/dsh-harness-dev-context", "routes": []}
+{"package": "@deepseek-ai/dsh-headless", "routes": []}
+{"package": "@deepseek-ai/dsh-hmr", "routes": []}
+{"package": "@deepseek-ai/dsh-home-paths", "routes": []}
+{"package": "@deepseek-ai/dsh-host-directory-picker", "routes": []}
+{"package": "@deepseek-ai/dsh-host-directory-picker-auto", "routes": []}
+{"package": "@deepseek-ai/dsh-host-directory-picker-browse", "routes": []}
+{"package": "@deepseek-ai/dsh-host-directory-picker-native", "routes": []}
+{"package": "@deepseek-ai/dsh-host-frontend-static", "routes": []}
+{"package": "@deepseek-ai/dsh-host-open-in-app", "routes": ["/open-in-app/apps", "/open-in-app/icon", "/open-in-app/open"]}
+{"package": "@deepseek-ai/dsh-host-plugin-inventory", "routes": []}
+{"package": "@deepseek-ai/dsh-host-product-telemetry-otel", "routes": []}
+{"package": "@deepseek-ai/dsh-host-webserver", "routes": []}
+{"package": "@deepseek-ai/dsh-http-proxy", "routes": []}
+{"package": "@deepseek-ai/dsh-jobs", "routes": []}
+{"package": "@deepseek-ai/dsh-jobs-local", "routes": []}
+{"package": "@deepseek-ai/dsh-launch-environment", "routes": []}
+{"package": "@deepseek-ai/dsh-lazy-require", "routes": []}
+{"package": "@deepseek-ai/dsh-llm", "routes": []}
+{"package": "@deepseek-ai/dsh-llm-deepseek", "routes": []}
+{"package": "@deepseek-ai/dsh-llm-deepseek-account", "routes": []}
+{"package": "@deepseek-ai/dsh-llm-deepseek-api-key", "routes": []}
+{"package": "@deepseek-ai/dsh-llm-pi-ai", "routes": []}
+{"package": "@deepseek-ai/dsh-llm-retry", "routes": []}
+{"package": "@deepseek-ai/dsh-mcp-client", "routes": []}
+{"package": "@deepseek-ai/dsh-mcp-resources", "tools": ["list_mcp_resource_templates", "list_mcp_resources", "read_mcp_resource"], "routes": []}
+{"package": "@deepseek-ai/dsh-message-feedback", "routes": []}
+{"package": "@deepseek-ai/dsh-native-command", "routes": []}
+{"package": "@deepseek-ai/dsh-office-to-pdf", "routes": []}
+{"package": "@deepseek-ai/dsh-otel", "routes": []}
+{"package": "@deepseek-ai/dsh-output-retention", "routes": []}
+{"package": "@deepseek-ai/dsh-package-manifest", "routes": []}
+{"package": "@deepseek-ai/dsh-permission-presets", "routes": []}
+{"package": "@deepseek-ai/dsh-persona", "routes": []}
+{"package": "@deepseek-ai/dsh-plan-mode", "routes": []}
+{"package": "@deepseek-ai/dsh-plugin-manager", "routes": []}
+{"package": "@deepseek-ai/dsh-plugin-market", "routes": []}
+{"package": "@deepseek-ai/dsh-plugin-market-index", "routes": []}
+{"package": "@deepseek-ai/dsh-plugin-package-inventory-deepseek", "routes": []}
+{"package": "@deepseek-ai/dsh-ptc-runtime", "routes": []}
+{"package": "@deepseek-ai/dsh-ptc-runtime-node", "routes": []}
+{"package": "@deepseek-ai/dsh-pwsh-local", "routes": []}
+{"package": "@deepseek-ai/dsh-pwsh-sandbox", "routes": []}
+{"package": "@deepseek-ai/dsh-repeat-tool-reminder", "routes": []}
+{"package": "@deepseek-ai/dsh-sandbox", "routes": []}
+{"package": "@deepseek-ai/dsh-sandbox-local", "routes": []}
+{"package": "@deepseek-ai/dsh-sandbox-policy", "routes": []}
+{"package": "@deepseek-ai/dsh-sandbox-windows-acl", "routes": []}
+{"package": "@deepseek-ai/dsh-schedule", "routes": []}
+{"package": "@deepseek-ai/dsh-scope", "routes": []}
+{"package": "@deepseek-ai/dsh-sdk-app", "routes": []}
+{"package": "@deepseek-ai/dsh-sdk-jsonrpc-server", "routes": []}
+{"package": "@deepseek-ai/dsh-sdk-minimal", "routes": []}
+{"package": "@deepseek-ai/dsh-sdk-protocol", "routes": []}
+{"package": "@deepseek-ai/dsh-session", "routes": []}
+{"package": "@deepseek-ai/dsh-session-checkpoint-policy", "routes": []}
+{"package": "@deepseek-ai/dsh-session-format", "routes": []}
+{"package": "@deepseek-ai/dsh-session-format-catalog", "routes": []}
+{"package": "@deepseek-ai/dsh-session-format-v0-to-v1", "routes": []}
+{"package": "@deepseek-ai/dsh-session-format-v1-to-v2", "routes": []}
+{"package": "@deepseek-ai/dsh-session-format-v2-to-v3", "routes": []}
+{"package": "@deepseek-ai/dsh-session-format-v3-to-v4", "routes": []}
+{"package": "@deepseek-ai/dsh-session-log-deepseek", "routes": []}
+{"package": "@deepseek-ai/dsh-session-log-export", "commands": ["export"], "slots": ["conversation.session.header.utilities#session-log-download"], "routes": []}
+{"package": "@deepseek-ai/dsh-session-persistence", "routes": []}
+{"package": "@deepseek-ai/dsh-session-persistence-jsonl", "routes": []}
+{"package": "@deepseek-ai/dsh-session-projection", "routes": []}
+{"package": "@deepseek-ai/dsh-session-projection-cache", "routes": []}
+{"package": "@deepseek-ai/dsh-session-query", "routes": []}
+{"package": "@deepseek-ai/dsh-session-query-sqlite", "routes": []}
+{"package": "@deepseek-ai/dsh-session-reference", "routes": []}
+{"package": "@deepseek-ai/dsh-session-stats", "routes": []}
+{"package": "@deepseek-ai/dsh-session-telemetry", "routes": []}
+{"package": "@deepseek-ai/dsh-session-telemetry-otel", "routes": []}
+{"package": "@deepseek-ai/dsh-session-title", "routes": []}
+{"package": "@deepseek-ai/dsh-session-title-all-prompts-llm", "routes": []}
+{"package": "@deepseek-ai/dsh-session-title-first-prompt-llm", "routes": []}
+{"package": "@deepseek-ai/dsh-session-title-llm", "routes": []}
+{"package": "@deepseek-ai/dsh-session-turn-outline", "routes": []}
+{"package": "@deepseek-ai/dsh-settings", "routes": []}
+{"package": "@deepseek-ai/dsh-shell", "routes": []}
+{"package": "@deepseek-ai/dsh-shell-env", "routes": []}
+{"package": "@deepseek-ai/dsh-skill", "routes": []}
+{"package": "@deepseek-ai/dsh-skill-badge", "routes": []}
+{"package": "@deepseek-ai/dsh-skill-filesystem", "routes": []}
+{"package": "@deepseek-ai/dsh-skill-office", "routes": []}
+{"package": "@deepseek-ai/dsh-spill", "routes": []}
+{"package": "@deepseek-ai/dsh-spill-local", "routes": []}
+{"package": "@deepseek-ai/dsh-spill-policy", "routes": []}
+{"package": "@deepseek-ai/dsh-storage", "routes": []}
+{"package": "@deepseek-ai/dsh-storage-domain", "routes": []}
+{"package": "@deepseek-ai/dsh-storage-json", "routes": []}
+{"package": "@deepseek-ai/dsh-subagent", "routes": []}
+{"package": "@deepseek-ai/dsh-subagent-fork-in-process", "routes": []}
+{"package": "@deepseek-ai/dsh-subagent-spawn-in-process", "routes": []}
+{"package": "@deepseek-ai/dsh-subprocess", "routes": []}
+{"package": "@deepseek-ai/dsh-subprocess-local", "routes": []}
+{"package": "@deepseek-ai/dsh-system-prompt", "routes": []}
+{"package": "@deepseek-ai/dsh-terminal", "routes": []}
+{"package": "@deepseek-ai/dsh-terminal-bash", "routes": []}
+{"package": "@deepseek-ai/dsh-time-context", "routes": []}
+{"package": "@deepseek-ai/dsh-timeout", "routes": []}
+{"package": "@deepseek-ai/dsh-tmux-context", "routes": []}
+{"package": "@deepseek-ai/dsh-token-meter", "routes": []}
+{"package": "@deepseek-ai/dsh-tool-ask-user", "tools": ["ask_user_question"], "routes": []}
+{"package": "@deepseek-ai/dsh-tool-bash", "tools": ["bash"], "routes": []}
+{"package": "@deepseek-ai/dsh-tool-bash-persistent", "tools": ["bash"], "routes": []}
+{"package": "@deepseek-ai/dsh-tool-call-timeout-policy", "routes": []}
+{"package": "@deepseek-ai/dsh-tool-cordis", "tools": ["cordis_inspect_list", "cordis_inspect_query"], "routes": []}
+{"package": "@deepseek-ai/dsh-tool-fs", "tools": ["edit", "read", "read_image", "write"], "routes": []}
+{"package": "@deepseek-ai/dsh-tool-fs-search", "tools": ["glob", "grep"], "routes": []}
+{"package": "@deepseek-ai/dsh-tool-goal", "tools": ["create_goal", "get_goal", "update_goal"], "routes": []}
+{"package": "@deepseek-ai/dsh-tool-jobs", "tools": ["job_kill", "job_list", "job_output"], "routes": []}
+{"package": "@deepseek-ai/dsh-tool-present", "tools": ["present"], "routes": []}
+{"package": "@deepseek-ai/dsh-tool-pwsh", "tools": ["pwsh"], "routes": []}
+{"package": "@deepseek-ai/dsh-tool-pwsh-persistent", "tools": ["pwsh"], "routes": []}
+{"package": "@deepseek-ai/dsh-tool-ralph", "tools": ["ralph"], "routes": []}
+{"package": "@deepseek-ai/dsh-tool-schedule", "tools": ["schedule_create", "schedule_delete", "schedule_list", "schedule_update"], "routes": []}
+{"package": "@deepseek-ai/dsh-tool-session-query", "tools": ["session_event_read", "session_event_search", "session_event_trace", "session_search", "session_trace"], "routes": []}
+{"package": "@deepseek-ai/dsh-tool-skill", "tools": ["skill"], "routes": []}
+{"package": "@deepseek-ai/dsh-tool-str-replace-editor", "tools": ["str_replace_editor"], "routes": []}
+{"package": "@deepseek-ai/dsh-tool-subagent", "tools": ["list_subagent_models"], "routes": []}
+{"package": "@deepseek-ai/dsh-tool-subagent-control", "tools": ["interrupt_agent", "send_message"], "routes": []}
+{"package": "@deepseek-ai/dsh-tool-terminal", "tools": ["terminal_close", "terminal_list", "terminal_open", "terminal_read", "terminal_send", "terminal_signal"], "routes": []}
+{"package": "@deepseek-ai/dsh-tool-todo", "tools": ["todo_write"], "routes": []}
+{"package": "@deepseek-ai/dsh-tool-web", "tools": ["web_fetch", "web_search"], "routes": []}
+{"package": "@deepseek-ai/dsh-tool-workflow", "routes": []}
+{"package": "@deepseek-ai/dsh-tool-working-directory", "tools": ["working_directory"], "routes": []}
+{"package": "@deepseek-ai/dsh-tool-workspace-dependencies", "tools": ["load_workspace_dependencies"], "routes": []}
+{"package": "@deepseek-ai/dsh-tools", "routes": []}
+{"package": "@deepseek-ai/dsh-typert-loader", "routes": []}
+{"package": "@deepseek-ai/dsh-typert-protocol", "routes": []}
+{"package": "@deepseek-ai/dsh-typert-registry", "routes": []}
+{"package": "@deepseek-ai/dsh-user-approval", "routes": []}
+{"package": "@deepseek-ai/dsh-user-questions", "routes": []}
+{"package": "@deepseek-ai/dsh-util-code-language", "routes": []}
+{"package": "@deepseek-ai/dsh-util-crypto", "routes": []}
+{"package": "@deepseek-ai/dsh-util-time", "routes": []}
+{"package": "@deepseek-ai/dsh-util-values", "routes": []}
+{"package": "@deepseek-ai/dsh-util-workspace-path", "routes": []}
+{"package": "@deepseek-ai/dsh-web", "routes": []}
+{"package": "@deepseek-ai/dsh-web-app", "routes": []}
+{"package": "@deepseek-ai/dsh-web-deepseek-api", "routes": []}
+{"package": "@deepseek-ai/dsh-web-fetch-http", "routes": []}
+{"package": "@deepseek-ai/dsh-web-frontend", "routes": []}
+{"package": "@deepseek-ai/dsh-web-search-deepseek", "routes": []}
+{"package": "@deepseek-ai/dsh-win32-process", "routes": []}
+{"package": "@deepseek-ai/dsh-workflow", "routes": []}
+{"package": "@deepseek-ai/dsh-workflow-ptc", "routes": []}
+{"package": "@deepseek-ai/dsh-working-directory", "routes": []}
+{"package": "@deepseek-ai/dsh-workspace", "routes": []}
+{"package": "@deepseek-ai/dsh-workspace-changes", "routes": []}
+{"package": "@deepseek-ai/libreoffice-kit", "routes": []}
+{"package": "@deepseek-ai/libreoffice-kit-wasm", "routes": []}
+{"package": "@deepseek-ai/node-addon-system", "routes": []}
+{"package": "@deepseek-ai/node-addon-system-linux-x64", "routes": []}
+{"package": "@deepseek-ai/schemastery", "routes": []}

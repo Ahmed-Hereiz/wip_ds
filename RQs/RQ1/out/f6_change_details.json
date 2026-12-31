@@ -1,0 +1,5926 @@
+{
+ "nexu-io/open-design:packages/dsh-runtime": {
+  "name": "@open-design/dsh-runtime",
+  "own_plugins": [
+   "@open-design/dsh-runtime",
+   "@open-design/dsh-runtime/startup"
+  ],
+  "deepseek_parts": [],
+  "copies": [],
+  "settings": [
+   "system-prompt"
+  ],
+  "removed": [
+   "hmr"
+  ],
+  "enabled": [],
+  "owncopy": [],
+  "by_group": {
+   "core": {
+    "changed": [
+     "system-prompt"
+    ],
+    "dsh_rows": 6
+   },
+   "boot": {
+    "changed": [
+     "hmr"
+    ],
+    "dsh_rows": 4
+   }
+  }
+ },
+ "anywhere-labs/dsh-desktop:dsh-desktop-next": {
+  "name": "dsh-desktop-next",
+  "own_plugins": [
+   "dsh-desktop-next"
+  ],
+  "deepseek_parts": [
+   "computer-use",
+   "computer-use-cua-driver-native"
+  ],
+  "copies": [],
+  "settings": [],
+  "removed": [
+   "desktop-product-telemetry",
+   "product-analytics"
+  ],
+  "enabled": [],
+  "owncopy": [],
+  "by_group": {
+   "client": {
+    "changed": [
+     "product-analytics"
+    ],
+    "dsh_rows": 59
+   },
+   "host": {
+    "changed": [
+     "desktop-product-telemetry"
+    ],
+    "dsh_rows": 5
+   }
+  }
+ },
+ "anywhere-labs/dsh-desktop:dsh-plugin-desktop": {
+  "name": "dsh-plugin-desktop",
+  "own_plugins": [
+   "dsh-plugin-desktop",
+   "dsh-plugin-desktop/diagnostics",
+   "dsh-plugin-desktop/notifications",
+   "dsh-plugin-desktop/pnpm",
+   "dsh-plugin-desktop/profiles",
+   "dsh-plugin-desktop/terminal",
+   "dsh-plugin-desktop/updates"
+  ],
+  "deepseek_parts": [],
+  "copies": [],
+  "settings": [
+   "web-runtime"
+  ],
+  "removed": [],
+  "enabled": [],
+  "owncopy": [],
+  "by_group": {
+   "bundle": {
+    "changed": [
+     "web-runtime"
+    ],
+    "dsh_rows": 2
+   }
+  }
+ },
+ "anywhere-labs/dsh-desktop:dsh-plugin-desktop-beta": {
+  "name": "dsh-plugin-desktop-beta",
+  "own_plugins": [
+   "dsh-plugin-desktop-beta",
+   "dsh-plugin-desktop-beta/diagnostics",
+   "dsh-plugin-desktop-beta/notifications",
+   "dsh-plugin-desktop-beta/pnpm",
+   "dsh-plugin-desktop-beta/profiles",
+   "dsh-plugin-desktop-beta/terminal",
+   "dsh-plugin-desktop-beta/updates"
+  ],
+  "deepseek_parts": [],
+  "copies": [],
+  "settings": [
+   "web-runtime"
+  ],
+  "removed": [],
+  "enabled": [],
+  "owncopy": [],
+  "by_group": {
+   "bundle": {
+    "changed": [
+     "web-runtime"
+    ],
+    "dsh_rows": 2
+   }
+  }
+ },
+ "agentscope-ai/AgentTeams:plugins/teamharness/adapters/deepseek-harness": {
+  "name": "agentteams-teamharness-dsh",
+  "own_plugins": [
+   "agentteams-teamharness-dsh/context",
+   "agentteams-teamharness-dsh/live-probe",
+   "agentteams-teamharness-dsh/probe",
+   "agentteams-teamharness-dsh/runner"
+  ],
+  "deepseek_parts": [
+   "teamharness-mcp"
+  ],
+  "copies": [],
+  "settings": [
+   "agent-default-model",
+   "skill-filesystem"
+  ],
+  "removed": [],
+  "enabled": [],
+  "owncopy": [],
+  "by_group": {
+   "skill": {
+    "changed": [
+     "skill-filesystem"
+    ],
+    "dsh_rows": 3
+   },
+   "core": {
+    "changed": [
+     "agent-default-model"
+    ],
+    "dsh_rows": 6
+   }
+  }
+ },
+ "ccch1mneyyy/dsh-TUI:.": {
+  "name": "@deepseek-harness-tui/dsh-tui",
+  "own_plugins": [
+   "@deepseek-harness-tui/dsh-tui",
+   "@deepseek-harness-tui/dsh-tui/command-trees",
+   "@deepseek-harness-tui/dsh-tui/extensions",
+   "@deepseek-harness-tui/dsh-tui/oauth",
+   "@deepseek-harness-tui/dsh-tui/panels",
+   "@deepseek-harness-tui/dsh-tui/plugin-host",
+   "@deepseek-harness-tui/dsh-tui/scenes",
+   "@deepseek-harness-tui/dsh-tui/settings-sections",
+   "@deepseek-harness-tui/dsh-tui/working-activity",
+   "@deepseek-harness-tui/dsh-tui/workspaces"
+  ],
+  "deepseek_parts": [
+   "dsh-tui-agent-preset-registry",
+   "dsh-tui-agent-presets",
+   "dsh-tui-code-runtime",
+   "dsh-tui-cordis-host-runner",
+   "dsh-tui-storage",
+   "dsh-tui-storage-domain",
+   "dsh-tui-storage-json",
+   "dsh-tui-subagent-model-selection-settings",
+   "dsh-tui-webserver",
+   "dsh-tui-workspace"
+  ],
+  "copies": [],
+  "settings": [
+   "approval",
+   "llm-deepseek",
+   "sandbox-policy",
+   "session-persistence-jsonl"
+  ],
+  "removed": [],
+  "enabled": [],
+  "owncopy": [],
+  "by_group": {
+   "session": {
+    "changed": [
+     "session-persistence-jsonl"
+    ],
+    "dsh_rows": 12
+   },
+   "interaction": {
+    "changed": [
+     "approval"
+    ],
+    "dsh_rows": 4
+   },
+   "llm": {
+    "changed": [
+     "llm-deepseek"
+    ],
+    "dsh_rows": 8
+   },
+   "sandbox": {
+    "changed": [
+     "sandbox-policy"
+    ],
+    "dsh_rows": 2
+   }
+  }
+ },
+ "strukto-ai/mirage:typescript/packages/dsh": {
+  "name": "@struktoai/mirage-dsh",
+  "own_plugins": [
+   "@struktoai/mirage-dsh/fs",
+   "@struktoai/mirage-dsh/service",
+   "@struktoai/mirage-dsh/shell",
+   "@struktoai/mirage-dsh/spill-store",
+   "@struktoai/mirage-dsh/subprocess"
+  ],
+  "deepseek_parts": [],
+  "copies": [],
+  "settings": [],
+  "removed": [
+   "bash-sandbox",
+   "fs-sandbox",
+   "pwsh-sandbox",
+   "spill-local",
+   "subprocess"
+  ],
+  "enabled": [],
+  "owncopy": [],
+  "by_group": {
+   "shell": {
+    "changed": [
+     "bash-sandbox",
+     "pwsh-sandbox"
+    ],
+    "dsh_rows": 5
+   },
+   "fs": {
+    "changed": [
+     "fs-sandbox"
+    ],
+    "dsh_rows": 4
+   },
+   "subprocess": {
+    "changed": [
+     "subprocess"
+    ],
+    "dsh_rows": 1
+   },
+   "spill": {
+    "changed": [
+     "spill-local"
+    ],
+    "dsh_rows": 2
+   }
+  }
+ },
+ "dsh-tauri/deepseek-harness-desktop:packages/dsh-tauri": {
+  "name": "dsh-tauri",
+  "own_plugins": [
+   "dsh-tauri"
+  ],
+  "deepseek_parts": [],
+  "copies": [],
+  "settings": [],
+  "removed": [
+   "ui-sidebar-browser"
+  ],
+  "enabled": [],
+  "owncopy": [],
+  "by_group": {
+   "client": {
+    "changed": [
+     "ui-sidebar-browser"
+    ],
+    "dsh_rows": 59
+   }
+  }
+ },
+ "dsh-tauri/deepseek-harness-desktop:packages/dsh-tauri-model": {
+  "name": "dsh-tauri-model",
+  "own_plugins": [
+   "dsh-tauri-model"
+  ],
+  "deepseek_parts": [],
+  "copies": [],
+  "settings": [],
+  "removed": [
+   "ui-settings-models"
+  ],
+  "enabled": [],
+  "owncopy": [],
+  "by_group": {
+   "client": {
+    "changed": [
+     "ui-settings-models"
+    ],
+    "dsh_rows": 59
+   }
+  }
+ },
+ "dsh-tauri/deepseek-harness-desktop:packages/dsh-tauri-scheduler": {
+  "name": "dsh-tauri-scheduler",
+  "own_plugins": [
+   "dsh-tauri-scheduler"
+  ],
+  "deepseek_parts": [],
+  "copies": [],
+  "settings": [],
+  "removed": [
+   "schedule",
+   "ui-schedule"
+  ],
+  "enabled": [],
+  "owncopy": [],
+  "by_group": {
+   "schedule": {
+    "changed": [
+     "schedule"
+    ],
+    "dsh_rows": 1
+   },
+   "client": {
+    "changed": [
+     "ui-schedule"
+    ],
+    "dsh_rows": 59
+   }
+  }
+ },
+ "Fei2411/DeepSeek-Bot:app/engine": {
+  "name": "deepseek-bot-engine",
+  "own_plugins": [
+   "deepseek-bot-engine"
+  ],
+  "deepseek_parts": [],
+  "copies": [
+   "agent-preset-registry",
+   "api-remotes",
+   "directory-picker",
+   "file-upload",
+   "session-controller",
+   "session-stats",
+   "subagent-model-selection-settings",
+   "workspace"
+  ],
+  "settings": [
+   "connection",
+   "preset-standard",
+   "system-prompt",
+   "webserver"
+  ],
+  "removed": [],
+  "enabled": [],
+  "owncopy": [],
+  "by_group": {
+   "core": {
+    "changed": [
+     "system-prompt"
+    ],
+    "dsh_rows": 6
+   },
+   "preset": {
+    "changed": [
+     "preset-standard"
+    ],
+    "dsh_rows": 5
+   },
+   "client": {
+    "changed": [
+     "connection"
+    ],
+    "dsh_rows": 59
+   },
+   "host": {
+    "changed": [
+     "webserver"
+    ],
+    "dsh_rows": 5
+   }
+  }
+ },
+ "Fei2411/DeepSeek-Bot:ds-bot": {
+  "name": "ds-bot",
+  "own_plugins": [
+   "ds-bot",
+   "ds-bot/web-search"
+  ],
+  "deepseek_parts": [],
+  "copies": [],
+  "settings": [
+   "web"
+  ],
+  "removed": [],
+  "enabled": [],
+  "owncopy": [],
+  "by_group": {
+   "web": {
+    "changed": [
+     "web"
+    ],
+    "dsh_rows": 5
+   }
+  }
+ },
+ "ranxianglei/billion-context:.": {
+  "name": "billion-context",
+  "own_plugins": [
+   "billion-context",
+   "billion-context/dsh-compaction-gate"
+  ],
+  "deepseek_parts": [],
+  "copies": [],
+  "settings": [
+   "compaction-basic",
+   "llm-deepseek",
+   "llm-deepseek-account"
+  ],
+  "removed": [],
+  "enabled": [],
+  "owncopy": [],
+  "by_group": {
+   "llm": {
+    "changed": [
+     "llm-deepseek",
+     "llm-deepseek-account"
+    ],
+    "dsh_rows": 8
+   },
+   "compaction": {
+    "changed": [
+     "compaction-basic"
+    ],
+    "dsh_rows": 4
+   }
+  }
+ },
+ "nano-muse/nanoMuse:harness/dsh-nanomuse": {
+  "name": "dsh-nanomuse",
+  "own_plugins": [
+   "dsh-nanomuse",
+   "dsh-nanomuse/cloud",
+   "dsh-nanomuse/connectors",
+   "dsh-nanomuse/rooms",
+   "dsh-nanomuse/windows-pwsh-sandbox"
+  ],
+  "deepseek_parts": [
+   "preset-nanomuse"
+  ],
+  "copies": [],
+  "settings": [
+   "agent-preset-registry",
+   "system-prompt"
+  ],
+  "removed": [
+   "pwsh-sandbox",
+   "ui-brand-official",
+   "ui-settings-general",
+   "ui-sidebar"
+  ],
+  "enabled": [],
+  "owncopy": [],
+  "by_group": {
+   "client": {
+    "changed": [
+     "ui-brand-official",
+     "ui-settings-general",
+     "ui-sidebar"
+    ],
+    "dsh_rows": 59
+   },
+   "preset": {
+    "changed": [
+     "agent-preset-registry"
+    ],
+    "dsh_rows": 5
+   },
+   "shell": {
+    "changed": [
+     "pwsh-sandbox"
+    ],
+    "dsh_rows": 5
+   },
+   "core": {
+    "changed": [
+     "system-prompt"
+    ],
+    "dsh_rows": 6
+   }
+  }
+ },
+ "dream-num/univer-workspace:apps/agent": {
+  "name": "@univerjs/workspace-agent",
+  "own_plugins": [
+   "@univerjs/workspace-agent",
+   "@univerjs/workspace-agent/desktop-ready",
+   "@univerjs/workspace-agent/runtime-webserver"
+  ],
+  "deepseek_parts": [],
+  "copies": [],
+  "settings": [
+   "attachment-local",
+   "connection",
+   "credentials",
+   "session-persistence-jsonl",
+   "session-query-sqlite",
+   "settings",
+   "storage-json",
+   "web-runtime"
+  ],
+  "removed": [
+   "ui-permission",
+   "ui-reference",
+   "ui-settings-models",
+   "ui-settings-plugin-inventory",
+   "ui-settings-plugins",
+   "ui-sidebar",
+   "webserver"
+  ],
+  "enabled": [],
+  "owncopy": [],
+  "by_group": {
+   "client": {
+    "changed": [
+     "connection",
+     "ui-permission",
+     "ui-reference",
+     "ui-settings-models",
+     "ui-settings-plugin-inventory",
+     "ui-settings-plugins",
+     "ui-sidebar"
+    ],
+    "dsh_rows": 59
+   },
+   "session-query": {
+    "changed": [
+     "session-query-sqlite"
+    ],
+    "dsh_rows": 2
+   },
+   "attachment": {
+    "changed": [
+     "attachment-local"
+    ],
+    "dsh_rows": 1
+   },
+   "session": {
+    "changed": [
+     "session-persistence-jsonl"
+    ],
+    "dsh_rows": 12
+   },
+   "bundle": {
+    "changed": [
+     "web-runtime"
+    ],
+    "dsh_rows": 2
+   },
+   "storage": {
+    "changed": [
+     "storage-json"
+    ],
+    "dsh_rows": 3
+   },
+   "host": {
+    "changed": [
+     "webserver"
+    ],
+    "dsh_rows": 5
+   },
+   "credentials": {
+    "changed": [
+     "credentials"
+    ],
+    "dsh_rows": 3
+   },
+   "settings": {
+    "changed": [
+     "settings"
+    ],
+    "dsh_rows": 1
+   }
+  }
+ },
+ "DSH-APP/DSHA:app/src/main/assets/builtin-plugins/dsh-destructive-guard": {
+  "name": "dsh-destructive-guard",
+  "own_plugins": [
+   "dsh-destructive-guard"
+  ],
+  "deepseek_parts": [],
+  "copies": [],
+  "settings": [
+   "approval",
+   "permission"
+  ],
+  "removed": [],
+  "enabled": [],
+  "owncopy": [],
+  "by_group": {
+   "interaction": {
+    "changed": [
+     "approval",
+     "permission"
+    ],
+    "dsh_rows": 4
+   }
+  }
+ },
+ "Ephemeral-AI-Lab/layerfs:dsh/packages/dsh-layerfs": {
+  "name": "dsh-layerfs",
+  "own_plugins": [
+   "@dsh-layerfs/client",
+   "@dsh-layerfs/host"
+  ],
+  "deepseek_parts": [
+   "preset-layerfs-dsh-minimalist"
+  ],
+  "copies": [],
+  "settings": [
+   "agent-preset-registry"
+  ],
+  "removed": [],
+  "enabled": [],
+  "owncopy": [],
+  "by_group": {
+   "preset": {
+    "changed": [
+     "agent-preset-registry"
+    ],
+    "dsh_rows": 5
+   }
+  }
+ },
+ "mmparko/dsh-purge:.": {
+  "name": "dsh-purge",
+  "own_plugins": [
+   "dsh-purge",
+   "dsh-purge/redteam",
+   "dsh-purge/redteam/store",
+   "dsh-purge/redteam/ui"
+  ],
+  "deepseek_parts": [],
+  "copies": [],
+  "settings": [
+   "system-prompt"
+  ],
+  "removed": [],
+  "enabled": [],
+  "owncopy": [],
+  "by_group": {
+   "core": {
+    "changed": [
+     "system-prompt"
+    ],
+    "dsh_rows": 6
+   }
+  }
+ },
+ "flizzywine/dsh-tavern:.": {
+  "name": "dsh-profile-tavern",
+  "own_plugins": [
+   "./bin/plugin-package-guard.mjs",
+   "./tavern-plugin/lib/cordis-inspect.js",
+   "./tavern-plugin/lib/index.js",
+   "./tavern-plugin/packages/dsh-better-sidebar/lib/index.js",
+   "./tavern-plugin/packages/dsh-dream-skin/lib/index.js",
+   "./tavern-plugin/packages/dsh-tavern-remote/lib/index.js"
+  ],
+  "deepseek_parts": [
+   "preset-tavern",
+   "preset-tavern-background"
+  ],
+  "copies": [],
+  "settings": [
+   "agent-preset-registry",
+   "approval",
+   "bash-sandbox",
+   "permission",
+   "pwsh-sandbox",
+   "sandbox-policy",
+   "session-persistence-jsonl",
+   "storage-json"
+  ],
+  "removed": [
+   "ui-agent-preset"
+  ],
+  "enabled": [],
+  "owncopy": [],
+  "by_group": {
+   "shell": {
+    "changed": [
+     "bash-sandbox",
+     "pwsh-sandbox"
+    ],
+    "dsh_rows": 5
+   },
+   "interaction": {
+    "changed": [
+     "approval",
+     "permission"
+    ],
+    "dsh_rows": 4
+   },
+   "sandbox": {
+    "changed": [
+     "sandbox-policy"
+    ],
+    "dsh_rows": 2
+   },
+   "session": {
+    "changed": [
+     "session-persistence-jsonl"
+    ],
+    "dsh_rows": 12
+   },
+   "storage": {
+    "changed": [
+     "storage-json"
+    ],
+    "dsh_rows": 3
+   },
+   "client": {
+    "changed": [
+     "ui-agent-preset"
+    ],
+    "dsh_rows": 59
+   },
+   "preset": {
+    "changed": [
+     "agent-preset-registry"
+    ],
+    "dsh_rows": 5
+   }
+  }
+ },
+ "flizzywine/dsh-tavern:tavern-plugin": {
+  "name": "dsh-tavern-plugin",
+  "own_plugins": [
+   "dsh-tavern-plugin",
+   "dsh-tavern-plugin/cordis-inspect"
+  ],
+  "deepseek_parts": [
+   "preset-tavern",
+   "preset-tavern-background"
+  ],
+  "copies": [],
+  "settings": [
+   "agent-preset-registry",
+   "approval",
+   "bash-sandbox",
+   "permission",
+   "pwsh-sandbox",
+   "sandbox-policy",
+   "session-persistence-jsonl",
+   "storage-json"
+  ],
+  "removed": [
+   "ui-agent-preset"
+  ],
+  "enabled": [],
+  "owncopy": [],
+  "by_group": {
+   "shell": {
+    "changed": [
+     "bash-sandbox",
+     "pwsh-sandbox"
+    ],
+    "dsh_rows": 5
+   },
+   "interaction": {
+    "changed": [
+     "approval",
+     "permission"
+    ],
+    "dsh_rows": 4
+   },
+   "sandbox": {
+    "changed": [
+     "sandbox-policy"
+    ],
+    "dsh_rows": 2
+   },
+   "session": {
+    "changed": [
+     "session-persistence-jsonl"
+    ],
+    "dsh_rows": 12
+   },
+   "storage": {
+    "changed": [
+     "storage-json"
+    ],
+    "dsh_rows": 3
+   },
+   "client": {
+    "changed": [
+     "ui-agent-preset"
+    ],
+    "dsh_rows": 59
+   },
+   "preset": {
+    "changed": [
+     "agent-preset-registry"
+    ],
+    "dsh_rows": 5
+   }
+  }
+ },
+ "ysr666/dsh-vision-router:.": {
+  "name": "dsh-vision-router",
+  "own_plugins": [
+   "./presets/web-connection-ready/index.mjs",
+   "dsh-vision-router"
+  ],
+  "deepseek_parts": [],
+  "copies": [],
+  "settings": [
+   "attachment-local",
+   "connection"
+  ],
+  "removed": [],
+  "enabled": [],
+  "owncopy": [],
+  "by_group": {
+   "client": {
+    "changed": [
+     "connection"
+    ],
+    "dsh_rows": 59
+   },
+   "attachment": {
+    "changed": [
+     "attachment-local"
+    ],
+    "dsh_rows": 1
+   }
+  }
+ },
+ "qiz029/dscode:packages/tui": {
+  "name": "dsh-code",
+  "own_plugins": [
+   "dsh-code",
+   "dsh-code/host",
+   "dsh-code/session-query",
+   "dsh-code/startup"
+  ],
+  "deepseek_parts": [
+   "lsp",
+   "lsp-stdio",
+   "pty",
+   "terminal-bash",
+   "terminal-pwsh",
+   "time-context",
+   "tool-lsp",
+   "tool-session-query",
+   "tool-terminal"
+  ],
+  "copies": [
+   "authorization",
+   "connection",
+   "cordis-host-runner",
+   "file-reference-local",
+   "file-upload",
+   "schedule",
+   "session-reference",
+   "subagent-model-selection-settings",
+   "workspace"
+  ],
+  "settings": [
+   "agent-preset-registry",
+   "session-controller",
+   "webserver"
+  ],
+  "removed": [
+   "hmr",
+   "session-query-sqlite"
+  ],
+  "enabled": [
+   "skill-filesystem"
+  ],
+  "owncopy": [],
+  "by_group": {
+   "host": {
+    "changed": [
+     "webserver"
+    ],
+    "dsh_rows": 5
+   },
+   "session-query": {
+    "changed": [
+     "session-query-sqlite"
+    ],
+    "dsh_rows": 2
+   },
+   "preset": {
+    "changed": [
+     "agent-preset-registry"
+    ],
+    "dsh_rows": 5
+   },
+   "boot": {
+    "changed": [
+     "hmr"
+    ],
+    "dsh_rows": 4
+   },
+   "skill": {
+    "changed": [
+     "skill-filesystem"
+    ],
+    "dsh_rows": 3
+   },
+   "api": {
+    "changed": [
+     "session-controller"
+    ],
+    "dsh_rows": 10
+   }
+  }
+ },
+ "wecode-ai/Wegent:wework/harness-runtime/plugins/wework-user-context": {
+  "name": "@wework/dsh-user-context",
+  "own_plugins": [
+   "@wework/dsh-user-context"
+  ],
+  "deepseek_parts": [],
+  "copies": [],
+  "settings": [
+   "web"
+  ],
+  "removed": [],
+  "enabled": [],
+  "owncopy": [],
+  "by_group": {
+   "web": {
+    "changed": [
+     "web"
+    ],
+    "dsh_rows": 5
+   }
+  }
+ },
+ "wecode-ai/Wegent:wework/harness-runtime/plugins/wework-model-context": {
+  "name": "@wework/dsh-model-context",
+  "own_plugins": [
+   "@wework/dsh-model-context"
+  ],
+  "deepseek_parts": [],
+  "copies": [],
+  "settings": [
+   "web"
+  ],
+  "removed": [],
+  "enabled": [],
+  "owncopy": [],
+  "by_group": {
+   "web": {
+    "changed": [
+     "web"
+    ],
+    "dsh_rows": 5
+   }
+  }
+ },
+ "ningbainb/deepseek-harness-desktop:packages/dsh-web-ui-all": {
+  "name": "@linxin666/dsh-web-ui-all",
+  "own_plugins": [
+   "@linxin666/dsh-chat-recovery",
+   "@linxin666/dsh-client-ui-aionui-panel",
+   "@linxin666/dsh-client-ui-community-plugins",
+   "@linxin666/dsh-client-ui-git-graph",
+   "@linxin666/dsh-client-ui-mode-switcher",
+   "@linxin666/dsh-client-ui-model-preferences",
+   "@linxin666/dsh-client-ui-skin-center",
+   "@linxin666/dsh-client-ui-task-board",
+   "@linxin666/dsh-client-ui-web-ui-settings",
+   "@linxin666/dsh-desktop-launcher",
+   "@linxin666/dsh-liangshen",
+   "@linxin666/dsh-live-stats",
+   "@linxin666/dsh-particle-theme",
+   "@linxin666/dsh-pet",
+   "@linxin666/dsh-remote-web-ui",
+   "@linxin666/dsh-ssh",
+   "@linxin666/dsh-tool-describe-image",
+   "@linxin666/dsh-web-ui-all",
+   "@ningbainb/dsh-chat-artifacts",
+   "@ningbainb/dsh-memory",
+   "@ningbainb/dsh-personal-prompt",
+   "@ningbainb/dsh-user-scope"
+  ],
+  "deepseek_parts": [],
+  "copies": [],
+  "settings": [],
+  "removed": [],
+  "enabled": [],
+  "owncopy": [
+   "ui-plugin-manager"
+  ],
+  "by_group": {
+   "client": {
+    "changed": [
+     "ui-plugin-manager"
+    ],
+    "dsh_rows": 59
+   }
+  }
+ },
+ "liustack/modsearch:.": {
+  "name": "@liustack/modsearch",
+  "own_plugins": [
+   "@liustack/modsearch"
+  ],
+  "deepseek_parts": [],
+  "copies": [],
+  "settings": [
+   "web"
+  ],
+  "removed": [],
+  "enabled": [],
+  "owncopy": [],
+  "by_group": {
+   "web": {
+    "changed": [
+     "web"
+    ],
+    "dsh_rows": 5
+   }
+  }
+ },
+ "lencx/Minke:packages/harness-overlay": {
+  "name": "@lencx/minke-harness-overlay",
+  "own_plugins": [
+   "@lencx/minke-harness-overlay",
+   "@lencx/minke-harness-overlay/web-search"
+  ],
+  "deepseek_parts": [],
+  "copies": [],
+  "settings": [
+   "session-telemetry-otel"
+  ],
+  "removed": [],
+  "enabled": [],
+  "owncopy": [],
+  "by_group": {
+   "session": {
+    "changed": [
+     "session-telemetry-otel"
+    ],
+    "dsh_rows": 12
+   }
+  }
+ },
+ "anysearch-team/anysearch-dsh:.": {
+  "name": "@anysearch/anysearch-dsh",
+  "own_plugins": [
+   "@anysearch/anysearch-dsh"
+  ],
+  "deepseek_parts": [],
+  "copies": [],
+  "settings": [
+   "web"
+  ],
+  "removed": [],
+  "enabled": [],
+  "owncopy": [],
+  "by_group": {
+   "web": {
+    "changed": [
+     "web"
+    ],
+    "dsh_rows": 5
+   }
+  }
+ },
+ "saya-ch/dsh-mobile:.": {
+  "name": "dsh-mobile",
+  "own_plugins": [
+   "./packages/question-fixes/lib/index.mjs",
+   "dsh-mobile"
+  ],
+  "deepseek_parts": [
+   "directory-picker-mobile-host",
+   "directory-picker-mobile-surface"
+  ],
+  "copies": [],
+  "settings": [],
+  "removed": [
+   "directory-picker"
+  ],
+  "enabled": [],
+  "owncopy": [],
+  "by_group": {
+   "host": {
+    "changed": [
+     "directory-picker"
+    ],
+    "dsh_rows": 5
+   }
+  }
+ },
+ "ManfredCh/Lyapunov:packages/lyapunov-product-bundle": {
+  "name": "@lyapunov/product-bundle",
+  "own_plugins": [
+   "@lyapunov/shell/preferences",
+   "@lyapunov/workspace/preferences"
+  ],
+  "deepseek_parts": [],
+  "copies": [],
+  "settings": [],
+  "removed": [
+   "session-telemetry-otel",
+   "session-title-llm"
+  ],
+  "enabled": [],
+  "owncopy": [],
+  "by_group": {
+   "session": {
+    "changed": [
+     "session-telemetry-otel",
+     "session-title-llm"
+    ],
+    "dsh_rows": 12
+   }
+  }
+ },
+ "oxbshw/watch-skill:workspace/packages/watch/bundle": {
+  "name": "@deepwatch/dsh-bundle",
+  "own_plugins": [
+   "@deepwatch/dsh-client-brand",
+   "@deepwatch/dsh-client-evidence",
+   "@deepwatch/dsh-client-memory",
+   "@deepwatch/dsh-client-remotes",
+   "@deepwatch/dsh-client-settings",
+   "@deepwatch/dsh-core-bridge",
+   "@deepwatch/dsh-library",
+   "@deepwatch/dsh-live",
+   "@deepwatch/dsh-memory",
+   "@deepwatch/dsh-technology/budget",
+   "@deepwatch/dsh-technology/delegation",
+   "@deepwatch/dsh-technology/observation",
+   "@deepwatch/dsh-technology/provenance",
+   "@deepwatch/dsh-technology/routing",
+   "@deepwatch/dsh-tools",
+   "@deepwatch/dsh-workspace"
+  ],
+  "deepseek_parts": [],
+  "copies": [],
+  "settings": [
+   "agent-default-model"
+  ],
+  "removed": [
+   "llm-deepseek",
+   "ui-brand-official"
+  ],
+  "enabled": [],
+  "owncopy": [],
+  "by_group": {
+   "llm": {
+    "changed": [
+     "llm-deepseek"
+    ],
+    "dsh_rows": 8
+   },
+   "core": {
+    "changed": [
+     "agent-default-model"
+    ],
+    "dsh_rows": 6
+   },
+   "client": {
+    "changed": [
+     "ui-brand-official"
+    ],
+    "dsh_rows": 59
+   }
+  }
+ },
+ "xiaods/k8e:plugins/deepseek-harness/packages/dsh-k8e-sandbox-bundle": {
+  "name": "@k8e-sandbox/dsh-k8e-sandbox-bundle",
+  "own_plugins": [
+   "@k8e-sandbox/dsh-k8e-sandbox",
+   "@k8e-sandbox/dsh-k8e-sandbox-client-ui",
+   "@k8e-sandbox/dsh-k8e-sandbox-fs",
+   "@k8e-sandbox/dsh-k8e-sandbox-host-ui",
+   "@k8e-sandbox/dsh-k8e-sandbox-subprocess",
+   "@k8e-sandbox/dsh-k8e-sandbox-tool"
+  ],
+  "deepseek_parts": [],
+  "copies": [],
+  "settings": [],
+  "removed": [
+   "fs-sandbox",
+   "subprocess"
+  ],
+  "enabled": [],
+  "owncopy": [],
+  "by_group": {
+   "fs": {
+    "changed": [
+     "fs-sandbox"
+    ],
+    "dsh_rows": 4
+   },
+   "subprocess": {
+    "changed": [
+     "subprocess"
+    ],
+    "dsh_rows": 1
+   }
+  }
+ },
+ "S1N6H/pentest-harness:packages/bundle/base": {
+  "name": "@pentest-harness/dsh-base",
+  "own_plugins": [
+   "@pentest-harness/dsh-skill-badge",
+   "@pentest-harness/dsh-tool-ralph",
+   "@pentest-harness/dsh-tool-str-replace-editor",
+   "@pentest-harness/dsh-tool-subagent-report",
+   "@pentest-harness/dsh-workflow-worker-thread"
+  ],
+  "deepseek_parts": [],
+  "copies": [],
+  "settings": [],
+  "removed": [],
+  "enabled": [],
+  "owncopy": [
+   "agent",
+   "agent-default-model",
+   "agent-instructions",
+   "agent-loop",
+   "approval",
+   "attachment-local",
+   "bash-sandbox",
+   "command-compact",
+   "command-feedback",
+   "command-goal",
+   "commands",
+   "compaction-basic",
+   "credentials",
+   "fs-observation-policy",
+   "fs-sandbox",
+   "goal",
+   "goal-round-driver",
+   "hmr",
+   "jobs",
+   "llm",
+   "llm-deepseek",
+   "llm-pi-ai",
+   "llm-retry",
+   "permission",
+   "plan-mode",
+   "pwsh-sandbox",
+   "repeat-tool-reminder",
+   "sandbox",
+   "sandbox-policy",
+   "session",
+   "session-checkpoint-policy",
+   "session-persistence-jsonl",
+   "session-projection",
+   "session-query-sqlite",
+   "session-telemetry-otel",
+   "session-title",
+   "session-title-llm",
+   "settings",
+   "shell-env",
+   "skill",
+   "skill-filesystem",
+   "spill-local",
+   "spill-policy",
+   "subagent",
+   "subagent-fork-in-process",
+   "subagent-spawn-in-process",
+   "subprocess",
+   "system-prompt",
+   "timeout-policy",
+   "timer",
+   "token-meter",
+   "tool-bash",
+   "tool-fs",
+   "tool-fs-search",
+   "tool-goal",
+   "tool-jobs",
+   "tool-pwsh",
+   "tool-result-pruner",
+   "tool-skill",
+   "tool-subagent",
+   "tool-subagent-control",
+   "tool-subagent-fork",
+   "tool-subagent-list-agents",
+   "tool-todo",
+   "tool-web",
+   "tool-workflow",
+   "tools",
+   "typert",
+   "typert-gateway",
+   "typert-loader",
+   "user-questions",
+   "web",
+   "web-search-deepseek"
+  ],
+  "by_group": {
+   "subagent": {
+    "changed": [
+     "subagent",
+     "subagent-fork-in-process",
+     "subagent-spawn-in-process",
+     "tool-subagent",
+     "tool-subagent-control",
+     "tool-subagent-fork",
+     "tool-subagent-list-agents"
+    ],
+    "dsh_rows": 8
+   },
+   "session": {
+    "changed": [
+     "session-checkpoint-policy",
+     "session-persistence-jsonl",
+     "session-projection",
+     "session-telemetry-otel",
+     "session-title",
+     "session-title-llm"
+    ],
+    "dsh_rows": 12
+   },
+   "core": {
+    "changed": [
+     "agent",
+     "agent-default-model",
+     "agent-loop",
+     "session",
+     "system-prompt",
+     "tools"
+    ],
+    "dsh_rows": 6
+   },
+   "llm": {
+    "changed": [
+     "llm",
+     "llm-deepseek",
+     "llm-pi-ai",
+     "llm-retry",
+     "token-meter"
+    ],
+    "dsh_rows": 8
+   },
+   "shell": {
+    "changed": [
+     "bash-sandbox",
+     "pwsh-sandbox",
+     "shell-env",
+     "tool-bash",
+     "tool-pwsh"
+    ],
+    "dsh_rows": 5
+   },
+   "goal": {
+    "changed": [
+     "command-goal",
+     "goal",
+     "goal-round-driver",
+     "tool-goal"
+    ],
+    "dsh_rows": 4
+   },
+   "interaction": {
+    "changed": [
+     "approval",
+     "commands",
+     "permission",
+     "user-questions"
+    ],
+    "dsh_rows": 4
+   },
+   "fs": {
+    "changed": [
+     "fs-observation-policy",
+     "fs-sandbox",
+     "tool-fs",
+     "tool-fs-search"
+    ],
+    "dsh_rows": 4
+   },
+   "compaction": {
+    "changed": [
+     "command-compact",
+     "compaction-basic",
+     "tool-result-pruner"
+    ],
+    "dsh_rows": 4
+   },
+   "web": {
+    "changed": [
+     "tool-web",
+     "web",
+     "web-search-deepseek"
+    ],
+    "dsh_rows": 5
+   },
+   "skill": {
+    "changed": [
+     "skill",
+     "skill-filesystem",
+     "tool-skill"
+    ],
+    "dsh_rows": 3
+   },
+   "sandbox": {
+    "changed": [
+     "sandbox",
+     "sandbox-policy"
+    ],
+    "dsh_rows": 2
+   },
+   "guard": {
+    "changed": [
+     "repeat-tool-reminder",
+     "timeout-policy"
+    ],
+    "dsh_rows": 2
+   },
+   "jobs": {
+    "changed": [
+     "jobs",
+     "tool-jobs"
+    ],
+    "dsh_rows": 2
+   },
+   "spill": {
+    "changed": [
+     "spill-local",
+     "spill-policy"
+    ],
+    "dsh_rows": 2
+   },
+   "typert": {
+    "changed": [
+     "typert",
+     "typert-loader"
+    ],
+    "dsh_rows": 2
+   },
+   "subprocess": {
+    "changed": [
+     "subprocess"
+    ],
+    "dsh_rows": 1
+   },
+   "api": {
+    "changed": [
+     "typert-gateway"
+    ],
+    "dsh_rows": 10
+   },
+   "context": {
+    "changed": [
+     "agent-instructions"
+    ],
+    "dsh_rows": 4
+   },
+   "vendor/timer": {
+    "changed": [
+     "timer"
+    ],
+    "dsh_rows": 1
+   },
+   "boot": {
+    "changed": [
+     "hmr"
+    ],
+    "dsh_rows": 4
+   },
+   "plan": {
+    "changed": [
+     "plan-mode"
+    ],
+    "dsh_rows": 1
+   },
+   "attachment": {
+    "changed": [
+     "attachment-local"
+    ],
+    "dsh_rows": 1
+   },
+   "session-query": {
+    "changed": [
+     "session-query-sqlite"
+    ],
+    "dsh_rows": 2
+   },
+   "credentials": {
+    "changed": [
+     "credentials"
+    ],
+    "dsh_rows": 3
+   },
+   "todo": {
+    "changed": [
+     "tool-todo"
+    ],
+    "dsh_rows": 1
+   },
+   "feedback": {
+    "changed": [
+     "command-feedback"
+    ],
+    "dsh_rows": 2
+   },
+   "settings": {
+    "changed": [
+     "settings"
+    ],
+    "dsh_rows": 1
+   },
+   "workflow": {
+    "changed": [
+     "tool-workflow"
+    ],
+    "dsh_rows": 2
+   }
+  }
+ },
+ "S1N6H/pentest-harness:packages/bundle/web-app": {
+  "name": "@pentest-harness/dsh-web-app",
+  "own_plugins": [
+   "@pentest-harness/dsh-agent-presets",
+   "@pentest-harness/dsh-client-runtime",
+   "@pentest-harness/dsh-client-ui-workflow",
+   "@pentest-harness/dsh-code-runtime-worker-thread",
+   "@pentest-harness/dsh-host-apiproxy"
+  ],
+  "deepseek_parts": [],
+  "copies": [],
+  "settings": [
+   "system-prompt"
+  ],
+  "removed": [
+   "hmr"
+  ],
+  "enabled": [],
+  "owncopy": [
+   "api-remotes",
+   "client-hmr",
+   "connection",
+   "cordis-client-runner",
+   "cordis-host-runner",
+   "directory-picker",
+   "file-reference-local",
+   "locale",
+   "message-feedback",
+   "modules",
+   "plugin-inventory",
+   "session-log-download",
+   "session-projection-cache",
+   "session-reference",
+   "session-stats",
+   "storage",
+   "storage-domain",
+   "storage-json",
+   "ui-agent-preset",
+   "ui-attachment",
+   "ui-brand-official",
+   "ui-commands",
+   "ui-conversation",
+   "ui-cordis",
+   "ui-deliverables",
+   "ui-goal",
+   "ui-input-trigger",
+   "ui-jobs",
+   "ui-layout",
+   "ui-message-feedback",
+   "ui-model-selection",
+   "ui-permission",
+   "ui-plan",
+   "ui-reference",
+   "ui-renderer",
+   "ui-settings",
+   "ui-settings-general",
+   "ui-settings-models",
+   "ui-settings-plugin-inventory",
+   "ui-settings-plugins",
+   "ui-sidebar",
+   "ui-skill",
+   "ui-subagent",
+   "ui-theme",
+   "ui-tool",
+   "ui-trajectory",
+   "ui-user-questions",
+   "ui-workflow-run",
+   "ui-workspace",
+   "web-runtime",
+   "web-startup",
+   "webserver",
+   "workspace"
+  ],
+  "by_group": {
+   "client": {
+    "changed": [
+     "client-hmr",
+     "connection",
+     "locale",
+     "modules",
+     "ui-agent-preset",
+     "ui-attachment",
+     "ui-brand-official",
+     "ui-commands",
+     "ui-conversation",
+     "ui-deliverables",
+     "ui-goal",
+     "ui-input-trigger",
+     "ui-jobs",
+     "ui-layout",
+     "ui-message-feedback",
+     "ui-model-selection",
+     "ui-permission",
+     "ui-plan",
+     "ui-reference",
+     "ui-renderer",
+     "ui-settings",
+     "ui-settings-general",
+     "ui-settings-models",
+     "ui-settings-plugin-inventory",
+     "ui-settings-plugins",
+     "ui-sidebar",
+     "ui-skill",
+     "ui-subagent",
+     "ui-theme",
+     "ui-tool",
+     "ui-trajectory",
+     "ui-user-questions",
+     "ui-workflow-run",
+     "ui-workspace"
+    ],
+    "dsh_rows": 59
+   },
+   "host": {
+    "changed": [
+     "directory-picker",
+     "plugin-inventory",
+     "webserver"
+    ],
+    "dsh_rows": 5
+   },
+   "extensions": {
+    "changed": [
+     "cordis-client-runner",
+     "cordis-host-runner",
+     "ui-cordis"
+    ],
+    "dsh_rows": 4
+   },
+   "storage": {
+    "changed": [
+     "storage",
+     "storage-domain",
+     "storage-json"
+    ],
+    "dsh_rows": 3
+   },
+   "context": {
+    "changed": [
+     "file-reference-local",
+     "session-reference"
+    ],
+    "dsh_rows": 4
+   },
+   "session": {
+    "changed": [
+     "session-projection-cache",
+     "session-stats"
+    ],
+    "dsh_rows": 12
+   },
+   "bundle": {
+    "changed": [
+     "web-runtime",
+     "web-startup"
+    ],
+    "dsh_rows": 2
+   },
+   "boot": {
+    "changed": [
+     "hmr"
+    ],
+    "dsh_rows": 4
+   },
+   "api": {
+    "changed": [
+     "api-remotes"
+    ],
+    "dsh_rows": 10
+   },
+   "workspace": {
+    "changed": [
+     "workspace"
+    ],
+    "dsh_rows": 1
+   },
+   "session-query": {
+    "changed": [
+     "session-log-download"
+    ],
+    "dsh_rows": 2
+   },
+   "feedback": {
+    "changed": [
+     "message-feedback"
+    ],
+    "dsh_rows": 2
+   },
+   "core": {
+    "changed": [
+     "system-prompt"
+    ],
+    "dsh_rows": 6
+   }
+  }
+ },
+ "S1N6H/pentest-harness:packages/bundle/headless": {
+  "name": "@pentest-harness/dsh-headless",
+  "own_plugins": [
+   "@pentest-harness/dsh-code-runtime-worker-thread",
+   "@pentest-harness/dsh-headless",
+   "@pentest-harness/dsh-headless/startup"
+  ],
+  "deepseek_parts": [],
+  "copies": [],
+  "settings": [
+   "system-prompt"
+  ],
+  "removed": [
+   "hmr"
+  ],
+  "enabled": [],
+  "owncopy": [],
+  "by_group": {
+   "core": {
+    "changed": [
+     "system-prompt"
+    ],
+    "dsh_rows": 6
+   },
+   "boot": {
+    "changed": [
+     "hmr"
+    ],
+    "dsh_rows": 4
+   }
+  }
+ },
+ "huiliyi37/dsh-tianshu-tui:.": {
+  "name": "@huiliyi37/dsh-tianshu-tui",
+  "own_plugins": [
+   "@huiliyi37/dsh-lsp",
+   "@huiliyi37/dsh-lsp-local",
+   "@huiliyi37/dsh-tianshu-tui",
+   "@huiliyi37/dsh-tool-lsp"
+  ],
+  "deepseek_parts": [],
+  "copies": [
+   "agent-preset-registry",
+   "subagent-model-selection-settings"
+  ],
+  "settings": [
+   "preset-cordis",
+   "preset-minimal",
+   "preset-ptc",
+   "preset-standard"
+  ],
+  "removed": [],
+  "enabled": [],
+  "owncopy": [],
+  "by_group": {
+   "preset": {
+    "changed": [
+     "preset-cordis",
+     "preset-minimal",
+     "preset-ptc",
+     "preset-standard"
+    ],
+    "dsh_rows": 5
+   }
+  }
+ },
+ "c3cvld7aag/fujiang-dsh:.": {
+  "name": "fujiang-armor",
+  "own_plugins": [
+   "fujiang-armor"
+  ],
+  "deepseek_parts": [],
+  "copies": [],
+  "settings": [
+   "system-prompt"
+  ],
+  "removed": [],
+  "enabled": [],
+  "owncopy": [],
+  "by_group": {
+   "core": {
+    "changed": [
+     "system-prompt"
+    ],
+    "dsh_rows": 6
+   }
+  }
+ },
+ "zhu1090093659/dsh-trading:packages/base": {
+  "name": "@dshtrading/base",
+  "own_plugins": [
+   "@dshtrading/base",
+   "@dshtrading/base/market-tools",
+   "@dshtrading/base/presets",
+   "@dshtrading/connector-jin10",
+   "@dshtrading/connector-polymarket",
+   "@dshtrading/eventbus",
+   "@dshtrading/holdings/plugin",
+   "@dshtrading/indicators/plugin",
+   "@dshtrading/knowledge/plugin",
+   "@dshtrading/router",
+   "@dshtrading/strategies/plugin",
+   "@dshtrading/watchlist/plugin"
+  ],
+  "deepseek_parts": [
+   "skill-office",
+   "workspace-dependencies"
+  ],
+  "copies": [],
+  "settings": [
+   "agent-preset-registry"
+  ],
+  "removed": [],
+  "enabled": [],
+  "owncopy": [],
+  "by_group": {
+   "preset": {
+    "changed": [
+     "agent-preset-registry"
+    ],
+    "dsh_rows": 5
+   }
+  }
+ },
+ "Astro-Han/pawwork:packages/desktop-electron/resources/dsh/bundle": {
+  "name": "@pawwork/dsh-bundle",
+  "own_plugins": [
+   "./import-v1/index.mjs",
+   "@pawwork/dsh-automations",
+   "@pawwork/dsh-identity",
+   "@pawwork/dsh-mcp-oauth",
+   "@pawwork/dsh-product",
+   "@pawwork/dsh-product/web-ready",
+   "@pawwork/dsh-updater",
+   "@pawwork/dsh-web-search"
+  ],
+  "deepseek_parts": [
+   "directory-picker-browse-client",
+   "directory-picker-browse-host",
+   "skill-office",
+   "time-context",
+   "workspace-dependencies"
+  ],
+  "copies": [],
+  "settings": [
+   "session-query-sqlite",
+   "tool-web",
+   "web",
+   "web-runtime"
+  ],
+  "removed": [
+   "directory-picker",
+   "llm-deepseek",
+   "llm-deepseek-account",
+   "web-search-deepseek"
+  ],
+  "enabled": [
+   "tool-web"
+  ],
+  "owncopy": [],
+  "by_group": {
+   "web": {
+    "changed": [
+     "tool-web",
+     "web",
+     "web-search-deepseek"
+    ],
+    "dsh_rows": 5
+   },
+   "llm": {
+    "changed": [
+     "llm-deepseek",
+     "llm-deepseek-account"
+    ],
+    "dsh_rows": 8
+   },
+   "session-query": {
+    "changed": [
+     "session-query-sqlite"
+    ],
+    "dsh_rows": 2
+   },
+   "host": {
+    "changed": [
+     "directory-picker"
+    ],
+    "dsh_rows": 5
+   },
+   "bundle": {
+    "changed": [
+     "web-runtime"
+    ],
+    "dsh_rows": 2
+   }
+  }
+ },
+ "sandbaseai/sandbase-skills:.": {
+  "name": "@sandbaseai/dsh-skills",
+  "own_plugins": [],
+  "deepseek_parts": [],
+  "copies": [],
+  "settings": [
+   "skill-filesystem"
+  ],
+  "removed": [],
+  "enabled": [],
+  "owncopy": [],
+  "by_group": {
+   "skill": {
+    "changed": [
+     "skill-filesystem"
+    ],
+    "dsh_rows": 3
+   }
+  }
+ },
+ "MichengAI/dsh-codex-ui:packages/dsh-codex-suite": {
+  "name": "@michengai/dsh-codex-suite",
+  "own_plugins": [
+   "@michengai/dsh-agency-agents",
+   "@michengai/dsh-agency-agents/remote",
+   "@michengai/dsh-archive-manager",
+   "@michengai/dsh-archive-manager/projcache",
+   "@michengai/dsh-archive-manager/workspace",
+   "@michengai/dsh-automation",
+   "@michengai/dsh-codex-ui",
+   "@michengai/dsh-codex-ui/session-title",
+   "@michengai/dsh-im-connect",
+   "@michengai/dsh-skills-manager"
+  ],
+  "deepseek_parts": [],
+  "copies": [],
+  "settings": [],
+  "removed": [
+   "session-projection-cache",
+   "ui-workspace",
+   "workspace"
+  ],
+  "enabled": [],
+  "owncopy": [],
+  "by_group": {
+   "session": {
+    "changed": [
+     "session-projection-cache"
+    ],
+    "dsh_rows": 12
+   },
+   "workspace": {
+    "changed": [
+     "workspace"
+    ],
+    "dsh_rows": 1
+   },
+   "client": {
+    "changed": [
+     "ui-workspace"
+    ],
+    "dsh_rows": 59
+   }
+  }
+ },
+ "Hilbert-beinghappy/seektty:optional/creator": {
+  "name": "seektty-creator",
+  "own_plugins": [],
+  "deepseek_parts": [],
+  "copies": [
+   "cordis-inspect-providers"
+  ],
+  "settings": [
+   "preset-cordis"
+  ],
+  "removed": [],
+  "enabled": [],
+  "owncopy": [],
+  "by_group": {
+   "preset": {
+    "changed": [
+     "preset-cordis"
+    ],
+    "dsh_rows": 5
+   }
+  }
+ },
+ "Hilbert-beinghappy/seektty:.": {
+  "name": "seektty",
+  "own_plugins": [
+   "seektty",
+   "seektty/marketplace-provider",
+   "seektty/settings/appearance",
+   "seektty/settings/behavior",
+   "seektty/settings/composer-history",
+   "seektty/settings/marketplace",
+   "seektty/settings/welcome",
+   "seektty/startup"
+  ],
+  "deepseek_parts": [],
+  "copies": [
+   "agent-preset-registry",
+   "api-remotes",
+   "cordis-host-runner",
+   "directory-picker",
+   "file-reference-local",
+   "file-upload",
+   "job-controller",
+   "locale",
+   "message-feedback",
+   "plugin-inventory",
+   "ptc-runtime",
+   "session-controller",
+   "session-reference",
+   "session-stats",
+   "settings-controller",
+   "subagent-model-selection-settings",
+   "workspace",
+   "workspace-controller",
+   "workspace-files"
+  ],
+  "settings": [
+   "preset-minimal",
+   "preset-ptc",
+   "preset-standard",
+   "session-query-sqlite",
+   "system-prompt"
+  ],
+  "removed": [
+   "hmr"
+  ],
+  "enabled": [],
+  "owncopy": [
+   "connection"
+  ],
+  "by_group": {
+   "preset": {
+    "changed": [
+     "preset-minimal",
+     "preset-ptc",
+     "preset-standard"
+    ],
+    "dsh_rows": 5
+   },
+   "session-query": {
+    "changed": [
+     "session-query-sqlite"
+    ],
+    "dsh_rows": 2
+   },
+   "boot": {
+    "changed": [
+     "hmr"
+    ],
+    "dsh_rows": 4
+   },
+   "client": {
+    "changed": [
+     "connection"
+    ],
+    "dsh_rows": 59
+   },
+   "core": {
+    "changed": [
+     "system-prompt"
+    ],
+    "dsh_rows": 6
+   }
+  }
+ },
+ "a86582751/dsh-nexttavern:integrations/auth-webserver": {
+  "name": "@isund/dsh-auth-webserver",
+  "own_plugins": [
+   "@isund/dsh-auth-webserver"
+  ],
+  "deepseek_parts": [],
+  "copies": [],
+  "settings": [
+   "connection",
+   "typert-gateway",
+   "web-runtime"
+  ],
+  "removed": [
+   "client-hmr",
+   "webserver"
+  ],
+  "enabled": [],
+  "owncopy": [],
+  "by_group": {
+   "client": {
+    "changed": [
+     "client-hmr",
+     "connection"
+    ],
+    "dsh_rows": 59
+   },
+   "api": {
+    "changed": [
+     "typert-gateway"
+    ],
+    "dsh_rows": 10
+   },
+   "bundle": {
+    "changed": [
+     "web-runtime"
+    ],
+    "dsh_rows": 2
+   },
+   "host": {
+    "changed": [
+     "webserver"
+    ],
+    "dsh_rows": 5
+   }
+  }
+ },
+ "a86582751/dsh-nexttavern:.": {
+  "name": "dsh-nexttavern",
+  "own_plugins": [
+   "dsh-nexttavern"
+  ],
+  "deepseek_parts": [],
+  "copies": [],
+  "settings": [
+   "session-log-deepseek"
+  ],
+  "removed": [],
+  "enabled": [],
+  "owncopy": [],
+  "by_group": {
+   "session": {
+    "changed": [
+     "session-log-deepseek"
+    ],
+    "dsh_rows": 12
+   }
+  }
+ },
+ "KelaoHu/dsh-lowtide:packages/dsh-lowtide": {
+  "name": "dsh-lowtide",
+  "own_plugins": [
+   "dsh-lowtide"
+  ],
+  "deepseek_parts": [],
+  "copies": [],
+  "settings": [
+   "permission"
+  ],
+  "removed": [],
+  "enabled": [],
+  "owncopy": [],
+  "by_group": {
+   "interaction": {
+    "changed": [
+     "permission"
+    ],
+    "dsh_rows": 4
+   }
+  }
+ },
+ "volcengine/ark-cli:dsh-plugins/ark-plan-api": {
+  "name": "@volcengine/ark-plan-api",
+  "own_plugins": [
+   "@volcengine/ark-plan-api"
+  ],
+  "deepseek_parts": [],
+  "copies": [],
+  "settings": [
+   "llm-pi-ai"
+  ],
+  "removed": [],
+  "enabled": [],
+  "owncopy": [],
+  "by_group": {
+   "llm": {
+    "changed": [
+     "llm-pi-ai"
+    ],
+    "dsh_rows": 8
+   }
+  }
+ },
+ "sjh9714/dsh-win32:.": {
+  "name": "dsh-win32",
+  "own_plugins": [
+   "dsh-win32"
+  ],
+  "deepseek_parts": [],
+  "copies": [],
+  "settings": [],
+  "removed": [
+   "subprocess"
+  ],
+  "enabled": [],
+  "owncopy": [],
+  "by_group": {
+   "subprocess": {
+    "changed": [
+     "subprocess"
+    ],
+    "dsh_rows": 1
+   }
+  }
+ },
+ "Moresyl/dsh-studio:src-tauri/runtime-contract/dsh-studio-integration": {
+  "name": "@moresyl/dsh-studio-integration",
+  "own_plugins": [
+   "@moresyl/dsh-studio-integration"
+  ],
+  "deepseek_parts": [
+   "dsh-studio-directory-picker-browse-host",
+   "dsh-studio-directory-picker-browse-surface"
+  ],
+  "copies": [],
+  "settings": [],
+  "removed": [
+   "directory-picker"
+  ],
+  "enabled": [],
+  "owncopy": [],
+  "by_group": {
+   "host": {
+    "changed": [
+     "directory-picker"
+    ],
+    "dsh_rows": 5
+   }
+  }
+ },
+ "hancao97/hanai-investment-dsh:.": {
+  "name": "hanai-investment-dsh",
+  "own_plugins": [
+   "hanai-investment-dsh"
+  ],
+  "deepseek_parts": [],
+  "copies": [],
+  "settings": [],
+  "removed": [
+   "ui-settings-models"
+  ],
+  "enabled": [],
+  "owncopy": [],
+  "by_group": {
+   "client": {
+    "changed": [
+     "ui-settings-models"
+    ],
+    "dsh_rows": 59
+   }
+  }
+ },
+ "Tabbit-Browser/dsh-tabbit:.": {
+  "name": "dsh-tabbit",
+  "own_plugins": [
+   "dsh-tabbit",
+   "dsh-tabbit/installer",
+   "dsh-tabbit/mentions",
+   "dsh-tabbit/permissions",
+   "dsh-tabbit/tool-browser",
+   "dsh-tabbit/web-fetch"
+  ],
+  "deepseek_parts": [],
+  "copies": [],
+  "settings": [
+   "web"
+  ],
+  "removed": [],
+  "enabled": [],
+  "owncopy": [],
+  "by_group": {
+   "web": {
+    "changed": [
+     "web"
+    ],
+    "dsh_rows": 5
+   }
+  }
+ },
+ "Clarklevis1995/dsh-plugin-mobile-gateway:.": {
+  "name": "dsh-plugin-mobile-gateway",
+  "own_plugins": [
+   "dsh-plugin-mobile-gateway"
+  ],
+  "deepseek_parts": [],
+  "copies": [],
+  "settings": [
+   "session-query-sqlite"
+  ],
+  "removed": [],
+  "enabled": [],
+  "owncopy": [],
+  "by_group": {
+   "session-query": {
+    "changed": [
+     "session-query-sqlite"
+    ],
+    "dsh_rows": 2
+   }
+  }
+ },
+ "quantskills/QuantStudio:.": {
+  "name": "@quantskills/dsh-plugin",
+  "own_plugins": [],
+  "deepseek_parts": [
+   "agent-team",
+   "client-remotes-quantskills",
+   "panda-mcp",
+   "quantskills-host",
+   "quantskills-model-services",
+   "quantskills-session",
+   "tool-agent-team",
+   "ui-quantskills"
+  ],
+  "copies": [],
+  "settings": [
+   "system-prompt",
+   "web-runtime"
+  ],
+  "removed": [
+   "ui-settings-models"
+  ],
+  "enabled": [],
+  "owncopy": [],
+  "by_group": {
+   "bundle": {
+    "changed": [
+     "web-runtime"
+    ],
+    "dsh_rows": 2
+   },
+   "client": {
+    "changed": [
+     "ui-settings-models"
+    ],
+    "dsh_rows": 59
+   },
+   "core": {
+    "changed": [
+     "system-prompt"
+    ],
+    "dsh_rows": 6
+   }
+  }
+ },
+ "hongshuxifan321/dsh-mobile-app:server/plugin": {
+  "name": "dsh-plugin-mobile-remote",
+  "own_plugins": [
+   "dsh-plugin-mobile-remote"
+  ],
+  "deepseek_parts": [
+   "directory-picker-browse",
+   "ui-directory-picker-browse"
+  ],
+  "copies": [],
+  "settings": [
+   "web-runtime"
+  ],
+  "removed": [
+   "directory-picker"
+  ],
+  "enabled": [],
+  "owncopy": [],
+  "by_group": {
+   "bundle": {
+    "changed": [
+     "web-runtime"
+    ],
+    "dsh_rows": 2
+   },
+   "host": {
+    "changed": [
+     "directory-picker"
+    ],
+    "dsh_rows": 5
+   }
+  }
+ },
+ "youdotcom-oss/agent-skills:packages/dsh-plugin": {
+  "name": "@youdotcom-oss/dsh-plugin",
+  "own_plugins": [
+   "@youdotcom-oss/dsh-plugin"
+  ],
+  "deepseek_parts": [],
+  "copies": [],
+  "settings": [
+   "web"
+  ],
+  "removed": [],
+  "enabled": [],
+  "owncopy": [],
+  "by_group": {
+   "web": {
+    "changed": [
+     "web"
+    ],
+    "dsh_rows": 5
+   }
+  }
+ },
+ "Viy1204/recruiting-copilot:.": {
+  "name": "recruiting-copilot",
+  "own_plugins": [
+   "recruiting-copilot"
+  ],
+  "deepseek_parts": [],
+  "copies": [],
+  "settings": [
+   "skill-filesystem"
+  ],
+  "removed": [],
+  "enabled": [
+   "skill-filesystem"
+  ],
+  "owncopy": [],
+  "by_group": {
+   "skill": {
+    "changed": [
+     "skill-filesystem"
+    ],
+    "dsh_rows": 3
+   }
+  }
+ },
+ "PKUfudawei/dsh-capability-menu:.": {
+  "name": "@daweifu/capability-menu",
+  "own_plugins": [
+   "@daweifu/capability-menu",
+   "@daweifu/capability-menu/invoke",
+   "@daweifu/capability-menu/policy",
+   "@daweifu/capability-menu/registry",
+   "@daweifu/capability-menu/search"
+  ],
+  "deepseek_parts": [],
+  "copies": [],
+  "settings": [],
+  "removed": [],
+  "enabled": [
+   "skill-filesystem"
+  ],
+  "owncopy": [],
+  "by_group": {
+   "skill": {
+    "changed": [
+     "skill-filesystem"
+    ],
+    "dsh_rows": 3
+   }
+  }
+ },
+ "oil-oil/dsh-vision:.": {
+  "name": "@oil-oil/dsh-vision",
+  "own_plugins": [
+   "@oil-oil/dsh-vision"
+  ],
+  "deepseek_parts": [],
+  "copies": [],
+  "settings": [],
+  "removed": [
+   "llm-deepseek"
+  ],
+  "enabled": [],
+  "owncopy": [],
+  "by_group": {
+   "llm": {
+    "changed": [
+     "llm-deepseek"
+    ],
+    "dsh_rows": 8
+   }
+  }
+ },
+ "jimoto-no-llm/rustdsh:plugins/rdsh-no-feedback": {
+  "name": "rdsh-no-feedback",
+  "own_plugins": [],
+  "deepseek_parts": [],
+  "copies": [],
+  "settings": [],
+  "removed": [
+   "command-feedback",
+   "message-feedback",
+   "ui-message-feedback"
+  ],
+  "enabled": [],
+  "owncopy": [],
+  "by_group": {
+   "feedback": {
+    "changed": [
+     "command-feedback",
+     "message-feedback"
+    ],
+    "dsh_rows": 2
+   },
+   "client": {
+    "changed": [
+     "ui-message-feedback"
+    ],
+    "dsh_rows": 59
+   }
+  }
+ },
+ "kukucaiCndy/Corum-Harness:packages/desktop": {
+  "name": "corum-desktop",
+  "own_plugins": [
+   "@corum/corum-api-remotes",
+   "@corum/corum-artgen",
+   "@corum/corum-credentials-local",
+   "@corum/corum-git-core",
+   "@corum/corum-goal-round-driver",
+   "@corum/corum-memory",
+   "@corum/corum-memory/settings-registrar",
+   "@corum/corum-ollama",
+   "@corum/corum-orchestration",
+   "@corum/corum-platform",
+   "@corum/corum-sandbox-local",
+   "@corum/corum-session-archive",
+   "@corum/corum-session-queue-revert",
+   "@corum/corum-subagent",
+   "@corum/corum-subagent/fork",
+   "@corum/corum-subagent/isolated",
+   "@corum/corum-subagent/spawn",
+   "@corum/corum-todo-guard",
+   "@corum/corum-tool-subagent/settings-registrar",
+   "@corum/corum-ui-model-ask",
+   "@corum/corum-ui-model-selection",
+   "@corum/corum-ui-settings-models",
+   "@corum/corum-ui-settings-models/settings-registrar",
+   "@corum/corum-ui-settings-plugins",
+   "@corum/corum-update-checker",
+   "@corum/corum-web-search",
+   "corum-desktop"
+  ],
+  "deepseek_parts": [
+   "corum-directory-picker",
+   "corum-directory-picker-surface",
+   "storage-sqlite"
+  ],
+  "copies": [],
+  "settings": [
+   "agent-default-model",
+   "storage-domain",
+   "system-prompt",
+   "web",
+   "web-runtime",
+   "webserver"
+  ],
+  "removed": [
+   "api-remotes",
+   "credentials",
+   "directory-picker",
+   "goal-round-driver",
+   "sandbox",
+   "session-log-download",
+   "subagent",
+   "ui-model-selection",
+   "ui-open-in-app",
+   "ui-settings-models",
+   "ui-settings-plugins"
+  ],
+  "enabled": [],
+  "owncopy": [],
+  "by_group": {
+   "client": {
+    "changed": [
+     "ui-model-selection",
+     "ui-open-in-app",
+     "ui-settings-models",
+     "ui-settings-plugins"
+    ],
+    "dsh_rows": 59
+   },
+   "core": {
+    "changed": [
+     "agent-default-model",
+     "system-prompt"
+    ],
+    "dsh_rows": 6
+   },
+   "host": {
+    "changed": [
+     "directory-picker",
+     "webserver"
+    ],
+    "dsh_rows": 5
+   },
+   "sandbox": {
+    "changed": [
+     "sandbox"
+    ],
+    "dsh_rows": 2
+   },
+   "goal": {
+    "changed": [
+     "goal-round-driver"
+    ],
+    "dsh_rows": 4
+   },
+   "subagent": {
+    "changed": [
+     "subagent"
+    ],
+    "dsh_rows": 8
+   },
+   "session-query": {
+    "changed": [
+     "session-log-download"
+    ],
+    "dsh_rows": 2
+   },
+   "storage": {
+    "changed": [
+     "storage-domain"
+    ],
+    "dsh_rows": 3
+   },
+   "web": {
+    "changed": [
+     "web"
+    ],
+    "dsh_rows": 5
+   },
+   "bundle": {
+    "changed": [
+     "web-runtime"
+    ],
+    "dsh_rows": 2
+   },
+   "api": {
+    "changed": [
+     "api-remotes"
+    ],
+    "dsh_rows": 10
+   },
+   "credentials": {
+    "changed": [
+     "credentials"
+    ],
+    "dsh_rows": 3
+   }
+  }
+ },
+ "AcidGr/dsh-preset-mobile-use:.": {
+  "name": "dsh-preset-mobile-use",
+  "own_plugins": [
+   "dsh-preset-mobile-use"
+  ],
+  "deepseek_parts": [
+   "preset-mobile-use"
+  ],
+  "copies": [],
+  "settings": [
+   "agent-preset-registry"
+  ],
+  "removed": [],
+  "enabled": [],
+  "owncopy": [],
+  "by_group": {
+   "preset": {
+    "changed": [
+     "agent-preset-registry"
+    ],
+    "dsh_rows": 5
+   }
+  }
+ },
+ "sryimnoob123/dsh-starter:plugins/plugin-global-prompt": {
+  "name": "@dsh-desktop/plugin-global-prompt",
+  "own_plugins": [
+   "@dsh-desktop/plugin-global-prompt"
+  ],
+  "deepseek_parts": [],
+  "copies": [],
+  "settings": [],
+  "removed": [],
+  "enabled": [
+   "agent-instructions"
+  ],
+  "owncopy": [],
+  "by_group": {
+   "context": {
+    "changed": [
+     "agent-instructions"
+    ],
+    "dsh_rows": 4
+   }
+  }
+ },
+ "Yan-Zero/dsh-codex:.": {
+  "name": "dsh-codex",
+  "own_plugins": [
+   "dsh-codex",
+   "dsh-codex/tui"
+  ],
+  "deepseek_parts": [],
+  "copies": [],
+  "settings": [
+   "agent-default-model",
+   "web"
+  ],
+  "removed": [],
+  "enabled": [],
+  "owncopy": [],
+  "by_group": {
+   "core": {
+    "changed": [
+     "agent-default-model"
+    ],
+    "dsh_rows": 6
+   },
+   "web": {
+    "changed": [
+     "web"
+    ],
+    "dsh_rows": 5
+   }
+  }
+ },
+ "Axiaohungry/dsh-llm-workbuddy:.": {
+  "name": "@axiaohungry/dsh-llm-workbuddy",
+  "own_plugins": [
+   "@axiaohungry/dsh-llm-workbuddy"
+  ],
+  "deepseek_parts": [],
+  "copies": [],
+  "settings": [],
+  "removed": [
+   "llm-pi-ai"
+  ],
+  "enabled": [],
+  "owncopy": [],
+  "by_group": {
+   "llm": {
+    "changed": [
+     "llm-pi-ai"
+    ],
+    "dsh_rows": 8
+   }
+  }
+ },
+ "VideoVerses/Cuti-Harness:packages/bundle/video-agent": {
+  "name": "@cuti-ai/video-agent-bundle",
+  "own_plugins": [
+   "@cuti-ai/tool-video",
+   "@cuti-ai/video-runtime-http"
+  ],
+  "deepseek_parts": [],
+  "copies": [],
+  "settings": [
+   "agent-default-model",
+   "llm-pi-ai"
+  ],
+  "removed": [],
+  "enabled": [
+   "command-compact",
+   "compaction-basic",
+   "tool-result-pruner"
+  ],
+  "owncopy": [],
+  "by_group": {
+   "compaction": {
+    "changed": [
+     "command-compact",
+     "compaction-basic",
+     "tool-result-pruner"
+    ],
+    "dsh_rows": 4
+   },
+   "llm": {
+    "changed": [
+     "llm-pi-ai"
+    ],
+    "dsh_rows": 8
+   },
+   "core": {
+    "changed": [
+     "agent-default-model"
+    ],
+    "dsh_rows": 6
+   }
+  }
+ },
+ "multica-ai/dsh-multica-runtime:.": {
+  "name": "@multica-ai/dsh-runtime",
+  "own_plugins": [
+   "@multica-ai/dsh-runtime"
+  ],
+  "deepseek_parts": [],
+  "copies": [],
+  "settings": [
+   "session-persistence-jsonl",
+   "system-prompt"
+  ],
+  "removed": [
+   "hmr",
+   "session-telemetry-otel"
+  ],
+  "enabled": [],
+  "owncopy": [],
+  "by_group": {
+   "session": {
+    "changed": [
+     "session-persistence-jsonl",
+     "session-telemetry-otel"
+    ],
+    "dsh_rows": 12
+   },
+   "boot": {
+    "changed": [
+     "hmr"
+    ],
+    "dsh_rows": 4
+   },
+   "core": {
+    "changed": [
+     "system-prompt"
+    ],
+    "dsh_rows": 6
+   }
+  }
+ },
+ "Contexera/dsh-agent-team:.": {
+  "name": "@contexera/dsh-agent-team",
+  "own_plugins": [
+   "@contexera/dsh-agent-team",
+   "@contexera/dsh-agent-team/host",
+   "@contexera/dsh-agent-team/invariant",
+   "@contexera/dsh-agent-team/sqlite-backend",
+   "cordis:group"
+  ],
+  "deepseek_parts": [
+   "wowyuarm-agent-team-preset-registry",
+   "wowyuarm-agent-team-preset-team-member"
+  ],
+  "copies": [],
+  "settings": [
+   "storage-domain"
+  ],
+  "removed": [],
+  "enabled": [],
+  "owncopy": [],
+  "by_group": {
+   "storage": {
+    "changed": [
+     "storage-domain"
+    ],
+    "dsh_rows": 3
+   }
+  }
+ },
+ "eleckoi/ElecKoi:packages/client/features/dsh-client-roleplay": {
+  "name": "@eleckoi/dsh-client-roleplay",
+  "own_plugins": [
+   "@eleckoi/dsh-client-roleplay",
+   "@eleckoi/dsh-client-roleplay/host/tool-result-store.mjs"
+  ],
+  "deepseek_parts": [],
+  "copies": [],
+  "settings": [
+   "spill-policy"
+  ],
+  "removed": [
+   "spill-local"
+  ],
+  "enabled": [],
+  "owncopy": [],
+  "by_group": {
+   "spill": {
+    "changed": [
+     "spill-local",
+     "spill-policy"
+    ],
+    "dsh_rows": 2
+   }
+  }
+ },
+ "eleckoi/ElecKoi:packages/client/features/dsh-client-web-search": {
+  "name": "@eleckoi/dsh-client-web-search",
+  "own_plugins": [
+   "@eleckoi/dsh-client-web-search",
+   "@eleckoi/dsh-web-deepseek"
+  ],
+  "deepseek_parts": [],
+  "copies": [],
+  "settings": [
+   "tool-web"
+  ],
+  "removed": [],
+  "enabled": [],
+  "owncopy": [],
+  "by_group": {
+   "web": {
+    "changed": [
+     "tool-web"
+    ],
+    "dsh_rows": 5
+   }
+  }
+ },
+ "LX2000WASD/dsh-web-plugin-manager:.": {
+  "name": "dsh-web-plugin-manager",
+  "own_plugins": [],
+  "deepseek_parts": [],
+  "copies": [],
+  "settings": [],
+  "removed": [
+   "ui-settings-plugin-inventory"
+  ],
+  "enabled": [],
+  "owncopy": [
+   "plugin-manager"
+  ],
+  "by_group": {
+   "client": {
+    "changed": [
+     "ui-settings-plugin-inventory"
+    ],
+    "dsh_rows": 59
+   },
+   "boot": {
+    "changed": [
+     "plugin-manager"
+    ],
+    "dsh_rows": 4
+   }
+  }
+ },
+ "zexadev/dsh-tether:.": {
+  "name": "dsh-plugin-tether",
+  "own_plugins": [
+   "dsh-plugin-tether"
+  ],
+  "deepseek_parts": [
+   "directory-picker-browse",
+   "directory-picker-browse-client"
+  ],
+  "copies": [],
+  "settings": [],
+  "removed": [
+   "directory-picker"
+  ],
+  "enabled": [],
+  "owncopy": [],
+  "by_group": {
+   "host": {
+    "changed": [
+     "directory-picker"
+    ],
+    "dsh_rows": 5
+   }
+  }
+ },
+ "whyihaveyou/dsh-suite:packages/all": {
+  "name": "@dsh-suite/all",
+  "own_plugins": [
+   "@dsh-suite/plugin-deus",
+   "@dsh-suite/plugin-notify",
+   "@dsh-suite/plugin-session-export",
+   "@dsh-suite/plugin-team-board",
+   "@dsh-suite/preset-center",
+   "@dsh-suite/themes"
+  ],
+  "deepseek_parts": [],
+  "copies": [],
+  "settings": [],
+  "removed": [],
+  "enabled": [],
+  "owncopy": [
+   "plugin-manager"
+  ],
+  "by_group": {
+   "boot": {
+    "changed": [
+     "plugin-manager"
+    ],
+    "dsh_rows": 4
+   }
+  }
+ },
+ "GDWhisper/dsh-web-startup-auth:.": {
+  "name": "dsh-web-startup-auth",
+  "own_plugins": [
+   "dsh-web-startup-auth",
+   "dsh-web-startup-auth/auth",
+   "dsh-web-startup-auth/startup"
+  ],
+  "deepseek_parts": [],
+  "copies": [],
+  "settings": [],
+  "removed": [
+   "web-startup"
+  ],
+  "enabled": [],
+  "owncopy": [],
+  "by_group": {
+   "bundle": {
+    "changed": [
+     "web-startup"
+    ],
+    "dsh_rows": 2
+   }
+  }
+ },
+ "ScarecrowFu/dsh-laofu-workbench:lwb/dsh-bundle": {
+  "name": "@scitiger-ai/lwb-dsh-bundle",
+  "own_plugins": [
+   "@scitiger-ai/lwb-dsh-bundle"
+  ],
+  "deepseek_parts": [],
+  "copies": [],
+  "settings": [
+   "ui-theme",
+   "webserver"
+  ],
+  "removed": [
+   "ui-brand-official",
+   "ui-sidebar"
+  ],
+  "enabled": [],
+  "owncopy": [],
+  "by_group": {
+   "client": {
+    "changed": [
+     "ui-brand-official",
+     "ui-sidebar",
+     "ui-theme"
+    ],
+    "dsh_rows": 59
+   },
+   "host": {
+    "changed": [
+     "webserver"
+    ],
+    "dsh_rows": 5
+   }
+  }
+ },
+ "openguardrails/openguardrails:integrations/agent/dsh": {
+  "name": "@openguardrails/dsh",
+  "own_plugins": [
+   "@openguardrails/dsh"
+  ],
+  "deepseek_parts": [],
+  "copies": [],
+  "settings": [
+   "permission"
+  ],
+  "removed": [],
+  "enabled": [],
+  "owncopy": [],
+  "by_group": {
+   "interaction": {
+    "changed": [
+     "permission"
+    ],
+    "dsh_rows": 4
+   }
+  }
+ },
+ "Mr-remon219/search-boost:.": {
+  "name": "search-boost",
+  "own_plugins": [
+   "search-boost/dsh"
+  ],
+  "deepseek_parts": [],
+  "copies": [],
+  "settings": [
+   "web"
+  ],
+  "removed": [],
+  "enabled": [],
+  "owncopy": [],
+  "by_group": {
+   "web": {
+    "changed": [
+     "web"
+    ],
+    "dsh_rows": 5
+   }
+  }
+ },
+ "Nyasers/DSHana:packages/dsh/app": {
+  "name": "@dshana/dsh-app",
+  "own_plugins": [
+   "@dshana/dsh-provider",
+   "@dshana/dsh-session",
+   "@dshana/dsh-theme"
+  ],
+  "deepseek_parts": [
+   "preset-dshana",
+   "preset-dshana-ptc"
+  ],
+  "copies": [
+   "agent-preset-registry",
+   "api-remotes",
+   "client-hmr",
+   "connection",
+   "cordis-client-runner",
+   "cordis-host-runner",
+   "cordis-inspect-providers",
+   "directory-picker",
+   "file-reference-local",
+   "file-upload",
+   "harness-dev-context",
+   "job-controller",
+   "locale",
+   "modules",
+   "open-in-app",
+   "plugin-inventory",
+   "preset-minimal",
+   "resources",
+   "schedule",
+   "session-controller",
+   "session-reference",
+   "session-stats",
+   "session-turn-outline",
+   "settings-controller",
+   "shortcuts",
+   "subagent-model-selection-settings",
+   "terminal-controller",
+   "ui-agent-preset",
+   "ui-approval",
+   "ui-attachment",
+   "ui-brand-official",
+   "ui-chat",
+   "ui-commands",
+   "ui-conversation",
+   "ui-cordis",
+   "ui-deliverables",
+   "ui-goal",
+   "ui-input-trigger",
+   "ui-jobs",
+   "ui-layout",
+   "ui-model-selection",
+   "ui-open-in-app",
+   "ui-permission",
+   "ui-plan",
+   "ui-plugin-manager",
+   "ui-reference",
+   "ui-renderer",
+   "ui-schedule",
+   "ui-secret-mask",
+   "ui-session",
+   "ui-settings",
+   "ui-settings-agent-loop",
+   "ui-settings-general",
+   "ui-settings-plugin-inventory",
+   "ui-settings-plugins",
+   "ui-settings-shell",
+   "ui-settings-subagent",
+   "ui-settings-web-search",
+   "ui-shortcuts",
+   "ui-sidebar",
+   "ui-sidebar-browser",
+   "ui-sidebar-documentpreview",
+   "ui-sidebar-files",
+   "ui-sidebar-right",
+   "ui-sidebar-terminal",
+   "ui-skill",
+   "ui-subagent",
+   "ui-theme",
+   "ui-tool",
+   "ui-trajectory",
+   "ui-user-questions",
+   "ui-workflow-run",
+   "ui-workspace",
+   "webserver",
+   "workspace",
+   "workspace-changes",
+   "workspace-controller",
+   "workspace-files"
+  ],
+  "settings": [
+   "preset-cordis",
+   "preset-ptc",
+   "preset-standard",
+   "system-prompt"
+  ],
+  "removed": [],
+  "enabled": [],
+  "owncopy": [
+   "web-runtime",
+   "web-startup"
+  ],
+  "by_group": {
+   "preset": {
+    "changed": [
+     "preset-cordis",
+     "preset-ptc",
+     "preset-standard"
+    ],
+    "dsh_rows": 5
+   },
+   "bundle": {
+    "changed": [
+     "web-runtime",
+     "web-startup"
+    ],
+    "dsh_rows": 2
+   },
+   "core": {
+    "changed": [
+     "system-prompt"
+    ],
+    "dsh_rows": 6
+   }
+  }
+ },
+ "Ephemeral-AI-Lab/dsh-plugins:plugins/coding-plan/codex": {
+  "name": "dsh-codex-coding-plan",
+  "own_plugins": [
+   "dsh-codex-coding-plan"
+  ],
+  "deepseek_parts": [],
+  "copies": [],
+  "settings": [
+   "llm-pi-ai"
+  ],
+  "removed": [],
+  "enabled": [],
+  "owncopy": [],
+  "by_group": {
+   "llm": {
+    "changed": [
+     "llm-pi-ai"
+    ],
+    "dsh_rows": 8
+   }
+  }
+ },
+ "Ephemeral-AI-Lab/dsh-plugins:plugins/coding-plan": {
+  "name": "dsh-coding-plan",
+  "own_plugins": [
+   "dsh-coding-plan/codex",
+   "dsh-coding-plan/grok"
+  ],
+  "deepseek_parts": [],
+  "copies": [],
+  "settings": [
+   "llm-pi-ai"
+  ],
+  "removed": [],
+  "enabled": [],
+  "owncopy": [],
+  "by_group": {
+   "llm": {
+    "changed": [
+     "llm-pi-ai"
+    ],
+    "dsh_rows": 8
+   }
+  }
+ },
+ "Ephemeral-AI-Lab/dsh-plugins:plugins/coding-plan/grok": {
+  "name": "dsh-grok-coding-plan",
+  "own_plugins": [
+   "dsh-grok-coding-plan"
+  ],
+  "deepseek_parts": [],
+  "copies": [],
+  "settings": [
+   "llm-pi-ai"
+  ],
+  "removed": [],
+  "enabled": [],
+  "owncopy": [],
+  "by_group": {
+   "llm": {
+    "changed": [
+     "llm-pi-ai"
+    ],
+    "dsh_rows": 8
+   }
+  }
+ },
+ "Ephemeral-AI-Lab/dsh-plugins:plugins/mock": {
+  "name": "dsh-mock",
+  "own_plugins": [
+   "dsh-mock"
+  ],
+  "deepseek_parts": [
+   "directory-picker-browse",
+   "ui-directory-picker-browse"
+  ],
+  "copies": [],
+  "settings": [],
+  "removed": [
+   "directory-picker"
+  ],
+  "enabled": [],
+  "owncopy": [],
+  "by_group": {
+   "host": {
+    "changed": [
+     "directory-picker"
+    ],
+    "dsh_rows": 5
+   }
+  }
+ },
+ "Ephemeral-AI-Lab/dsh-plugins:plugins/sessions": {
+  "name": "dsh-sessions",
+  "own_plugins": [
+   "dsh-sessions"
+  ],
+  "deepseek_parts": [],
+  "copies": [],
+  "settings": [
+   "session-persistence-jsonl"
+  ],
+  "removed": [],
+  "enabled": [],
+  "owncopy": [],
+  "by_group": {
+   "session": {
+    "changed": [
+     "session-persistence-jsonl"
+    ],
+    "dsh_rows": 12
+   }
+  }
+ },
+ "FNOSP/fnos-dsh:plugins/dsh-codex-auth-plugin": {
+  "name": "@tnnevol/dsh-codex-auth",
+  "own_plugins": [
+   "@tnnevol/dsh-codex-auth"
+  ],
+  "deepseek_parts": [],
+  "copies": [],
+  "settings": [
+   "llm-pi-ai"
+  ],
+  "removed": [],
+  "enabled": [],
+  "owncopy": [],
+  "by_group": {
+   "llm": {
+    "changed": [
+     "llm-pi-ai"
+    ],
+    "dsh_rows": 8
+   }
+  }
+ },
+ "FNOSP/fnos-dsh:plugins/dsh-failover-search-plugin": {
+  "name": "@tnnevol/dsh-failover-search",
+  "own_plugins": [
+   "@tnnevol/dsh-failover-search"
+  ],
+  "deepseek_parts": [],
+  "copies": [],
+  "settings": [
+   "web"
+  ],
+  "removed": [],
+  "enabled": [],
+  "owncopy": [],
+  "by_group": {
+   "web": {
+    "changed": [
+     "web"
+    ],
+    "dsh_rows": 5
+   }
+  }
+ },
+ "JUANWANG-BUAA/dsh-full-remote:.": {
+  "name": "dsh-full-remote",
+  "own_plugins": [
+   "dsh-full-remote"
+  ],
+  "deepseek_parts": [],
+  "copies": [],
+  "settings": [],
+  "removed": [
+   "directory-picker"
+  ],
+  "enabled": [],
+  "owncopy": [],
+  "by_group": {
+   "host": {
+    "changed": [
+     "directory-picker"
+    ],
+    "dsh_rows": 5
+   }
+  }
+ },
+ "openma-ai/deepseek-harness-acp:.": {
+  "name": "@openma/deepseek-harness-acp",
+  "own_plugins": [
+   "@openma/deepseek-harness-acp/plugin",
+   "@openma/deepseek-harness-acp/stdio"
+  ],
+  "deepseek_parts": [],
+  "copies": [
+   "cordis-host-runner"
+  ],
+  "settings": [],
+  "removed": [
+   "hmr"
+  ],
+  "enabled": [],
+  "owncopy": [],
+  "by_group": {
+   "boot": {
+    "changed": [
+     "hmr"
+    ],
+    "dsh_rows": 4
+   }
+  }
+ },
+ "xgone/dsh-remote:.": {
+  "name": "@xgone/dsh-remote",
+  "own_plugins": [
+   "@xgone/dsh-remote"
+  ],
+  "deepseek_parts": [
+   "directory-picker-browse",
+   "directory-picker-browse-ui"
+  ],
+  "copies": [],
+  "settings": [],
+  "removed": [
+   "directory-picker"
+  ],
+  "enabled": [],
+  "owncopy": [],
+  "by_group": {
+   "host": {
+    "changed": [
+     "directory-picker"
+    ],
+    "dsh_rows": 5
+   }
+  }
+ },
+ "left0ver/dsh-file-review:.": {
+  "name": "dsh-file-review",
+  "own_plugins": [
+   "dsh-file-review"
+  ],
+  "deepseek_parts": [],
+  "copies": [],
+  "settings": [],
+  "removed": [
+   "ui-deliverables"
+  ],
+  "enabled": [],
+  "owncopy": [],
+  "by_group": {
+   "client": {
+    "changed": [
+     "ui-deliverables"
+    ],
+    "dsh_rows": 59
+   }
+  }
+ },
+ "upstash/box:packages/dsh-box": {
+  "name": "@upstash/dsh-box",
+  "own_plugins": [
+   "@upstash/dsh-box",
+   "@upstash/dsh-box/subprocess"
+  ],
+  "deepseek_parts": [],
+  "copies": [],
+  "settings": [],
+  "removed": [
+   "subprocess"
+  ],
+  "enabled": [],
+  "owncopy": [],
+  "by_group": {
+   "subprocess": {
+    "changed": [
+     "subprocess"
+    ],
+    "dsh_rows": 1
+   }
+  }
+ },
+ "A3Boy/dsh-web-tools:.": {
+  "name": "dsh-web-tools",
+  "own_plugins": [
+   "dsh-web-tools"
+  ],
+  "deepseek_parts": [],
+  "copies": [],
+  "settings": [
+   "tool-web",
+   "web"
+  ],
+  "removed": [],
+  "enabled": [
+   "tool-web"
+  ],
+  "owncopy": [],
+  "by_group": {
+   "web": {
+    "changed": [
+     "tool-web",
+     "web"
+    ],
+    "dsh_rows": 5
+   }
+  }
+ },
+ "dsh-tui/dsh-tui:.": {
+  "name": "@dsh-tui/dsh-tui",
+  "own_plugins": [
+   "@dsh-tui/dsh-tui",
+   "@dsh-tui/dsh-tui/prompt",
+   "@dsh-tui/dsh-tui/startup"
+  ],
+  "deepseek_parts": [
+   "tmux-context",
+   "tool-ask-user"
+  ],
+  "copies": [
+   "session-projection-cache",
+   "session-reference",
+   "storage",
+   "storage-domain",
+   "storage-json"
+  ],
+  "settings": [
+   "agent-loop",
+   "llm-deepseek",
+   "system-prompt"
+  ],
+  "removed": [],
+  "enabled": [],
+  "owncopy": [],
+  "by_group": {
+   "core": {
+    "changed": [
+     "agent-loop",
+     "system-prompt"
+    ],
+    "dsh_rows": 6
+   },
+   "llm": {
+    "changed": [
+     "llm-deepseek"
+    ],
+    "dsh_rows": 8
+   }
+  }
+ },
+ "AcidGr/dsh-web-lan-access:.": {
+  "name": "dsh-web-lan-access",
+  "own_plugins": [
+   "dsh-web-lan-access",
+   "dsh-web-lan-access/webserver"
+  ],
+  "deepseek_parts": [],
+  "copies": [],
+  "settings": [
+   "connection"
+  ],
+  "removed": [
+   "webserver"
+  ],
+  "enabled": [],
+  "owncopy": [],
+  "by_group": {
+   "client": {
+    "changed": [
+     "connection"
+    ],
+    "dsh_rows": 59
+   },
+   "host": {
+    "changed": [
+     "webserver"
+    ],
+    "dsh_rows": 5
+   }
+  }
+ },
+ "MochiNek0/dsh-web-search-free:.": {
+  "name": "dsh-web-search-free",
+  "own_plugins": [
+   "dsh-web-search-free"
+  ],
+  "deepseek_parts": [],
+  "copies": [],
+  "settings": [
+   "web"
+  ],
+  "removed": [],
+  "enabled": [],
+  "owncopy": [],
+  "by_group": {
+   "web": {
+    "changed": [
+     "web"
+    ],
+    "dsh_rows": 5
+   }
+  }
+ },
+ "gulagala001/oh-my-dsh:.": {
+  "name": "oh-my-dsh",
+  "own_plugins": [
+   "oh-my-dsh",
+   "oh-my-dsh/deepseek-workbench",
+   "oh-my-dsh/extensions",
+   "oh-my-dsh/host/bash-sandbox",
+   "oh-my-dsh/host/jobs-local",
+   "oh-my-dsh/host/pwsh-sandbox",
+   "oh-my-dsh/host/ui-chat",
+   "oh-my-dsh/host/ui-conversation",
+   "oh-my-dsh/host/workflow-spawn",
+   "oh-my-dsh/opencu",
+   "oh-my-dsh/rewind",
+   "oh-my-dsh/workflow"
+  ],
+  "deepseek_parts": [
+   "preset-oh-my-dsh",
+   "preset-omd-ptc"
+  ],
+  "copies": [],
+  "settings": [
+   "agent-preset-registry",
+   "approval",
+   "sandbox-policy",
+   "system-prompt"
+  ],
+  "removed": [
+   "bash-sandbox",
+   "fs-observation-policy",
+   "jobs",
+   "pwsh-sandbox",
+   "ui-chat",
+   "ui-conversation"
+  ],
+  "enabled": [],
+  "owncopy": [],
+  "by_group": {
+   "client": {
+    "changed": [
+     "ui-chat",
+     "ui-conversation"
+    ],
+    "dsh_rows": 59
+   },
+   "shell": {
+    "changed": [
+     "bash-sandbox",
+     "pwsh-sandbox"
+    ],
+    "dsh_rows": 5
+   },
+   "jobs": {
+    "changed": [
+     "jobs"
+    ],
+    "dsh_rows": 2
+   },
+   "sandbox": {
+    "changed": [
+     "sandbox-policy"
+    ],
+    "dsh_rows": 2
+   },
+   "preset": {
+    "changed": [
+     "agent-preset-registry"
+    ],
+    "dsh_rows": 5
+   },
+   "interaction": {
+    "changed": [
+     "approval"
+    ],
+    "dsh_rows": 4
+   },
+   "fs": {
+    "changed": [
+     "fs-observation-policy"
+    ],
+    "dsh_rows": 4
+   },
+   "core": {
+    "changed": [
+     "system-prompt"
+    ],
+    "dsh_rows": 6
+   }
+  }
+ },
+ "Justinuse1/pojia-breaker:plugins/pojia-pilot": {
+  "name": "pojia-pilot",
+  "own_plugins": [
+   "pojia-pilot"
+  ],
+  "deepseek_parts": [],
+  "copies": [],
+  "settings": [
+   "system-prompt"
+  ],
+  "removed": [],
+  "enabled": [],
+  "owncopy": [],
+  "by_group": {
+   "core": {
+    "changed": [
+     "system-prompt"
+    ],
+    "dsh_rows": 6
+   }
+  }
+ },
+ "ZhangFengshun/dsh-remote-ssh:.": {
+  "name": "@zhangfengshun/dsh-remote-ssh",
+  "own_plugins": [
+   "@zhangfengshun/dsh-remote-ssh"
+  ],
+  "deepseek_parts": [],
+  "copies": [],
+  "settings": [
+   "terminal-controller"
+  ],
+  "removed": [],
+  "enabled": [],
+  "owncopy": [],
+  "by_group": {
+   "api": {
+    "changed": [
+     "terminal-controller"
+    ],
+    "dsh_rows": 10
+   }
+  }
+ },
+ "Cerbur/clutch-dsh:packages/clutch-dsh-title": {
+  "name": "@cerbur/clutch-dsh-title",
+  "own_plugins": [
+   "@cerbur/clutch-dsh-title"
+  ],
+  "deepseek_parts": [],
+  "copies": [],
+  "settings": [],
+  "removed": [
+   "session-title-llm"
+  ],
+  "enabled": [],
+  "owncopy": [],
+  "by_group": {
+   "session": {
+    "changed": [
+     "session-title-llm"
+    ],
+    "dsh_rows": 12
+   }
+  }
+ },
+ "aqiu817/dsh-llm-agentrouter:.": {
+  "name": "dsh-llm-agentrouter",
+  "own_plugins": [
+   "dsh-llm-agentrouter"
+  ],
+  "deepseek_parts": [],
+  "copies": [],
+  "settings": [
+   "llm-pi-ai"
+  ],
+  "removed": [],
+  "enabled": [],
+  "owncopy": [],
+  "by_group": {
+   "llm": {
+    "changed": [
+     "llm-pi-ai"
+    ],
+    "dsh_rows": 8
+   }
+  }
+ },
+ "luowang-ui/dsh-purge-plus:.": {
+  "name": "dsh-purge-plus",
+  "own_plugins": [
+   "dsh-purge-plus",
+   "dsh-purge-plus/presets-plugin",
+   "dsh-purge-plus/redteam",
+   "dsh-purge-plus/redteam/store",
+   "dsh-purge-plus/redteam/ui"
+  ],
+  "deepseek_parts": [],
+  "copies": [],
+  "settings": [
+   "system-prompt"
+  ],
+  "removed": [],
+  "enabled": [],
+  "owncopy": [],
+  "by_group": {
+   "core": {
+    "changed": [
+     "system-prompt"
+    ],
+    "dsh_rows": 6
+   }
+  }
+ },
+ "agi-fans/oh-my-dsh:apps/omdsh": {
+  "name": "@agi-fans/oh-my-dsh",
+  "own_plugins": [
+   "@agi-fans/dsh-tui",
+   "@agi-fans/dsh-tui/approval-rules",
+   "@agi-fans/dsh-tui/btw",
+   "@agi-fans/dsh-tui/command-advisor",
+   "@agi-fans/dsh-tui/command-auth",
+   "@agi-fans/dsh-tui/command-btw",
+   "@agi-fans/dsh-tui/command-diff",
+   "@agi-fans/dsh-tui/command-export",
+   "@agi-fans/dsh-tui/command-files",
+   "@agi-fans/dsh-tui/command-integrations",
+   "@agi-fans/dsh-tui/command-jobs",
+   "@agi-fans/dsh-tui/command-loop",
+   "@agi-fans/dsh-tui/command-model",
+   "@agi-fans/dsh-tui/command-plugins",
+   "@agi-fans/dsh-tui/command-rate",
+   "@agi-fans/dsh-tui/command-schedule",
+   "@agi-fans/dsh-tui/command-session",
+   "@agi-fans/dsh-tui/command-session-configuration",
+   "@agi-fans/dsh-tui/command-steer",
+   "@agi-fans/dsh-tui/command-terminal",
+   "@agi-fans/dsh-tui/command-trajectory",
+   "@agi-fans/dsh-tui/command-worktree",
+   "@agi-fans/dsh-tui/file-recovery-local",
+   "@agi-fans/dsh-tui/hook-settings",
+   "@agi-fans/dsh-tui/human-interaction",
+   "@agi-fans/dsh-tui/runner",
+   "@agi-fans/dsh-tui/session-runtime",
+   "@agi-fans/dsh-tui/startup-notices",
+   "@agi-fans/dsh-tui/tool-presentation",
+   "@agi-fans/oh-my-dsh/advisor",
+   "@agi-fans/oh-my-dsh/agent-behavior",
+   "@agi-fans/oh-my-dsh/credential-migration"
+  ],
+  "deepseek_parts": [
+   "attachments",
+   "bash",
+   "compaction",
+   "file-reference",
+   "fs",
+   "preset-btw",
+   "preset-code",
+   "pwsh",
+   "session-checkpoint",
+   "session-persistence",
+   "session-query",
+   "subagent-acp",
+   "subagent-control",
+   "subagent-fork",
+   "subagent-list",
+   "subagent-spawn",
+   "terminal",
+   "terminal-bash",
+   "tool-ask-user",
+   "tool-present",
+   "tool-ralph",
+   "tool-schedule",
+   "tool-session-query",
+   "tool-str-replace-editor",
+   "tool-subagent-isolated",
+   "tool-terminal",
+   "web-server"
+  ],
+  "copies": [
+   "agent",
+   "agent-instructions",
+   "agent-loop",
+   "agent-preset-registry",
+   "authorization",
+   "command-compact",
+   "command-goal",
+   "commands",
+   "config-editor",
+   "cordis-host-runner",
+   "deepseek-account",
+   "fs-observation-policy",
+   "goal",
+   "goal-round-driver",
+   "hmr",
+   "image-offload",
+   "jobs",
+   "llm",
+   "llm-pi-ai",
+   "llm-retry",
+   "mcp-resources",
+   "message-feedback",
+   "plugin-inventory",
+   "plugin-manager",
+   "repeat-tool-reminder",
+   "sandbox",
+   "session",
+   "session-projection",
+   "session-projection-cache",
+   "session-reference",
+   "session-stats",
+   "settings",
+   "skill",
+   "spill-local",
+   "storage",
+   "storage-domain",
+   "subagent",
+   "subagent-model-selection-settings",
+   "subprocess",
+   "timeout-policy",
+   "timer",
+   "token-meter",
+   "tool-bash",
+   "tool-fs",
+   "tool-fs-search",
+   "tool-goal",
+   "tool-jobs",
+   "tool-pwsh",
+   "tool-result-pruner",
+   "tool-skill",
+   "tool-subagent",
+   "tool-subagent-fork",
+   "tool-todo",
+   "tool-working-directory",
+   "user-questions",
+   "web-deepseek-api",
+   "web-fetch-http",
+   "workflow-ptc",
+   "working-directory",
+   "workspace",
+   "workspace-changes"
+  ],
+  "settings": [
+   "agent-default-model",
+   "approval",
+   "credentials",
+   "llm-deepseek",
+   "llm-deepseek-account",
+   "permission",
+   "plan-mode",
+   "preset-cordis",
+   "preset-minimal",
+   "preset-standard",
+   "ptc-runtime",
+   "sandbox-policy",
+   "schedule",
+   "session-title",
+   "session-title-llm",
+   "shell-env",
+   "skill-filesystem",
+   "spill-policy",
+   "storage-json",
+   "system-prompt",
+   "tool-web",
+   "tool-workflow",
+   "tools",
+   "web",
+   "web-search-deepseek"
+  ],
+  "removed": [],
+  "enabled": [],
+  "owncopy": [
+   "session-controller"
+  ],
+  "by_group": {
+   "web": {
+    "changed": [
+     "tool-web",
+     "web",
+     "web-search-deepseek"
+    ],
+    "dsh_rows": 5
+   },
+   "core": {
+    "changed": [
+     "agent-default-model",
+     "system-prompt",
+     "tools"
+    ],
+    "dsh_rows": 6
+   },
+   "preset": {
+    "changed": [
+     "preset-cordis",
+     "preset-minimal",
+     "preset-standard"
+    ],
+    "dsh_rows": 5
+   },
+   "interaction": {
+    "changed": [
+     "approval",
+     "permission"
+    ],
+    "dsh_rows": 4
+   },
+   "session": {
+    "changed": [
+     "session-title",
+     "session-title-llm"
+    ],
+    "dsh_rows": 12
+   },
+   "llm": {
+    "changed": [
+     "llm-deepseek",
+     "llm-deepseek-account"
+    ],
+    "dsh_rows": 8
+   },
+   "storage": {
+    "changed": [
+     "storage-json"
+    ],
+    "dsh_rows": 3
+   },
+   "api": {
+    "changed": [
+     "session-controller"
+    ],
+    "dsh_rows": 10
+   },
+   "schedule": {
+    "changed": [
+     "schedule"
+    ],
+    "dsh_rows": 1
+   },
+   "ptc-runtime": {
+    "changed": [
+     "ptc-runtime"
+    ],
+    "dsh_rows": 1
+   },
+   "sandbox": {
+    "changed": [
+     "sandbox-policy"
+    ],
+    "dsh_rows": 2
+   },
+   "shell": {
+    "changed": [
+     "shell-env"
+    ],
+    "dsh_rows": 5
+   },
+   "spill": {
+    "changed": [
+     "spill-policy"
+    ],
+    "dsh_rows": 2
+   },
+   "credentials": {
+    "changed": [
+     "credentials"
+    ],
+    "dsh_rows": 3
+   },
+   "workflow": {
+    "changed": [
+     "tool-workflow"
+    ],
+    "dsh_rows": 2
+   },
+   "plan": {
+    "changed": [
+     "plan-mode"
+    ],
+    "dsh_rows": 1
+   },
+   "skill": {
+    "changed": [
+     "skill-filesystem"
+    ],
+    "dsh_rows": 3
+   }
+  }
+ },
+ "AskTheWay/dsh-jev-interceptor:.": {
+  "name": "dsh-jev-interceptor",
+  "own_plugins": [
+   "dsh-jev-interceptor",
+   "dsh-jev-interceptor/session-reference"
+  ],
+  "deepseek_parts": [],
+  "copies": [],
+  "settings": [],
+  "removed": [
+   "session-reference"
+  ],
+  "enabled": [],
+  "owncopy": [],
+  "by_group": {
+   "context": {
+    "changed": [
+     "session-reference"
+    ],
+    "dsh_rows": 4
+   }
+  }
+ },
+ "baianquanzu/dsh-pentest:.": {
+  "name": "@howmp/dsh-pentest",
+  "own_plugins": [
+   "@howmp/dsh-pentest/browser",
+   "@howmp/dsh-pentest/browser-electron",
+   "@howmp/dsh-pentest/burp-mcp",
+   "@howmp/dsh-pentest/file-upload",
+   "@howmp/dsh-pentest/preset-root",
+   "@howmp/dsh-pentest/storage-sqlite",
+   "@howmp/dsh-pentest/tool-browser",
+   "@howmp/dsh-pentest/ui-pentest"
+  ],
+  "deepseek_parts": [],
+  "copies": [],
+  "settings": [
+   "storage-domain"
+  ],
+  "removed": [],
+  "enabled": [],
+  "owncopy": [],
+  "by_group": {
+   "storage": {
+    "changed": [
+     "storage-domain"
+    ],
+    "dsh_rows": 3
+   }
+  }
+ },
+ "jo32/DeepDeck:plugins/desktop-chrome": {
+  "name": "@deepdeck/dsh-client-ui-desktop-chrome",
+  "own_plugins": [
+   "@deepdeck/dsh-app-conversations",
+   "@deepdeck/dsh-app-market-desktop-bridge",
+   "@deepdeck/dsh-browser",
+   "@deepdeck/dsh-bun-plugin-builder",
+   "@deepdeck/dsh-client-ui-agent-preset-sections",
+   "@deepdeck/dsh-client-ui-desktop-chrome",
+   "@deepdeck/dsh-client-ui-home-hero",
+   "@deepdeck/dsh-computer-use",
+   "@deepdeck/dsh-first-run",
+   "@deepdeck/dsh-provider-aware-web",
+   "cordis:group",
+   "dsh-codex-connect"
+  ],
+  "deepseek_parts": [
+   "deepdeck-computer-use-mcp"
+  ],
+  "copies": [],
+  "settings": [],
+  "removed": [
+   "ui-layout",
+   "ui-settings-general",
+   "ui-sidebar",
+   "web"
+  ],
+  "enabled": [],
+  "owncopy": [],
+  "by_group": {
+   "client": {
+    "changed": [
+     "ui-layout",
+     "ui-settings-general",
+     "ui-sidebar"
+    ],
+    "dsh_rows": 59
+   },
+   "web": {
+    "changed": [
+     "web"
+    ],
+    "dsh_rows": 5
+   }
+  }
+ },
+ "jo32/DeepDeck:plugins/provider-aware-web": {
+  "name": "@deepdeck/dsh-provider-aware-web",
+  "own_plugins": [
+   "@deepdeck/dsh-provider-aware-web"
+  ],
+  "deepseek_parts": [],
+  "copies": [],
+  "settings": [],
+  "removed": [
+   "web"
+  ],
+  "enabled": [],
+  "owncopy": [],
+  "by_group": {
+   "web": {
+    "changed": [
+     "web"
+    ],
+    "dsh_rows": 5
+   }
+  }
+ },
+ "taichuy/deepseek-harness-auth:.": {
+  "name": "deepseek-harness-auth",
+  "own_plugins": [
+   "deepseek-harness-auth",
+   "deepseek-harness-auth/center",
+   "deepseek-harness-auth/password"
+  ],
+  "deepseek_parts": [
+   "directory-picker-browse",
+   "ui-directory-picker-browse"
+  ],
+  "copies": [],
+  "settings": [
+   "web-runtime",
+   "webserver"
+  ],
+  "removed": [
+   "directory-picker"
+  ],
+  "enabled": [],
+  "owncopy": [],
+  "by_group": {
+   "host": {
+    "changed": [
+     "directory-picker",
+     "webserver"
+    ],
+    "dsh_rows": 5
+   },
+   "bundle": {
+    "changed": [
+     "web-runtime"
+    ],
+    "dsh_rows": 2
+   }
+  }
+ },
+ "maxwell-feng/dsh-tinyfish-search:.": {
+  "name": "dsh-tinyfish-search",
+  "own_plugins": [
+   "dsh-tinyfish-search"
+  ],
+  "deepseek_parts": [],
+  "copies": [],
+  "settings": [
+   "tool-web",
+   "web"
+  ],
+  "removed": [],
+  "enabled": [
+   "tool-web"
+  ],
+  "owncopy": [],
+  "by_group": {
+   "web": {
+    "changed": [
+     "tool-web",
+     "web"
+    ],
+    "dsh_rows": 5
+   }
+  }
+ },
+ "lninghaha/dsh-coding-subscription-oauth:.": {
+  "name": "dsh-coding-subscription-oauth",
+  "own_plugins": [
+   "dsh-coding-subscription-oauth"
+  ],
+  "deepseek_parts": [],
+  "copies": [],
+  "settings": [
+   "agent-default-model"
+  ],
+  "removed": [],
+  "enabled": [],
+  "owncopy": [],
+  "by_group": {
+   "core": {
+    "changed": [
+     "agent-default-model"
+    ],
+    "dsh_rows": 6
+   }
+  }
+ },
+ "aa2246740/dsh-slidestudio:packages/dsh-slides-bundle": {
+  "name": "@open-slidestudio/dsh-slides-bundle",
+  "own_plugins": [
+   "@open-slidestudio/dsh-slides-client",
+   "@open-slidestudio/dsh-slides-host",
+   "@open-slidestudio/oss-oauth-login"
+  ],
+  "deepseek_parts": [
+   "preset-slides",
+   "slides-ask-user"
+  ],
+  "copies": [],
+  "settings": [
+   "agent-default-model",
+   "agent-preset-registry",
+   "llm-pi-ai",
+   "system-prompt"
+  ],
+  "removed": [
+   "directory-picker",
+   "session-log-download",
+   "session-telemetry-otel",
+   "ui-agent-preset",
+   "ui-approval",
+   "ui-attachment",
+   "ui-brand-official",
+   "ui-chat",
+   "ui-commands",
+   "ui-conversation",
+   "ui-cordis",
+   "ui-deliverables",
+   "ui-goal",
+   "ui-input-trigger",
+   "ui-jobs",
+   "ui-layout",
+   "ui-message-feedback",
+   "ui-model-selection",
+   "ui-open-in-app",
+   "ui-permission",
+   "ui-plan",
+   "ui-plugin-manager",
+   "ui-reference",
+   "ui-schedule",
+   "ui-settings-account",
+   "ui-settings-agent-loop",
+   "ui-settings-general",
+   "ui-settings-models",
+   "ui-settings-plugin-inventory",
+   "ui-settings-plugins",
+   "ui-settings-shell",
+   "ui-settings-subagent",
+   "ui-settings-web-search",
+   "ui-sidebar",
+   "ui-sidebar-browser",
+   "ui-sidebar-documentpreview",
+   "ui-sidebar-files",
+   "ui-sidebar-right",
+   "ui-sidebar-terminal",
+   "ui-skill",
+   "ui-subagent",
+   "ui-tool",
+   "ui-trajectory",
+   "ui-user-questions",
+   "ui-workflow-run",
+   "ui-workspace"
+  ],
+  "enabled": [],
+  "owncopy": [],
+  "by_group": {
+   "client": {
+    "changed": [
+     "ui-agent-preset",
+     "ui-approval",
+     "ui-attachment",
+     "ui-brand-official",
+     "ui-chat",
+     "ui-commands",
+     "ui-conversation",
+     "ui-deliverables",
+     "ui-goal",
+     "ui-input-trigger",
+     "ui-jobs",
+     "ui-layout",
+     "ui-message-feedback",
+     "ui-model-selection",
+     "ui-open-in-app",
+     "ui-permission",
+     "ui-plan",
+     "ui-plugin-manager",
+     "ui-reference",
+     "ui-schedule",
+     "ui-settings-account",
+     "ui-settings-agent-loop",
+     "ui-settings-general",
+     "ui-settings-models",
+     "ui-settings-plugin-inventory",
+     "ui-settings-plugins",
+     "ui-settings-shell",
+     "ui-settings-subagent",
+     "ui-settings-web-search",
+     "ui-sidebar",
+     "ui-sidebar-browser",
+     "ui-sidebar-documentpreview",
+     "ui-sidebar-files",
+     "ui-sidebar-right",
+     "ui-sidebar-terminal",
+     "ui-skill",
+     "ui-subagent",
+     "ui-tool",
+     "ui-trajectory",
+     "ui-user-questions",
+     "ui-workflow-run",
+     "ui-workspace"
+    ],
+    "dsh_rows": 59
+   },
+   "core": {
+    "changed": [
+     "agent-default-model",
+     "system-prompt"
+    ],
+    "dsh_rows": 6
+   },
+   "llm": {
+    "changed": [
+     "llm-pi-ai"
+    ],
+    "dsh_rows": 8
+   },
+   "host": {
+    "changed": [
+     "directory-picker"
+    ],
+    "dsh_rows": 5
+   },
+   "preset": {
+    "changed": [
+     "agent-preset-registry"
+    ],
+    "dsh_rows": 5
+   },
+   "extensions": {
+    "changed": [
+     "ui-cordis"
+    ],
+    "dsh_rows": 4
+   },
+   "session-query": {
+    "changed": [
+     "session-log-download"
+    ],
+    "dsh_rows": 2
+   },
+   "session": {
+    "changed": [
+     "session-telemetry-otel"
+    ],
+    "dsh_rows": 12
+   }
+  }
+ },
+ "tomowang/dsh-tui:.": {
+  "name": "@tomowang/dsh-tui",
+  "own_plugins": [
+   "@tomowang/dsh-tui",
+   "@tomowang/dsh-tui/startup"
+  ],
+  "deepseek_parts": [],
+  "copies": [
+   "agent-preset-registry",
+   "cordis-host-runner",
+   "cordis-inspect-providers",
+   "preset-cordis",
+   "preset-minimal",
+   "preset-ptc",
+   "preset-standard",
+   "session-stats",
+   "subagent-model-selection-settings"
+  ],
+  "settings": [],
+  "removed": [
+   "hmr"
+  ],
+  "enabled": [],
+  "owncopy": [],
+  "by_group": {
+   "boot": {
+    "changed": [
+     "hmr"
+    ],
+    "dsh_rows": 4
+   }
+  }
+ },
+ "riesbri/dshline:packages/dshline": {
+  "name": "@dshline/dshline",
+  "own_plugins": [
+   "@dshline/dshline",
+   "@dshline/dshline/startup"
+  ],
+  "deepseek_parts": [],
+  "copies": [
+   "agent-preset-registry",
+   "authorization",
+   "session-stats",
+   "session-turn-outline",
+   "subagent-model-selection-settings",
+   "workspace-changes"
+  ],
+  "settings": [
+   "preset-minimal",
+   "preset-standard"
+  ],
+  "removed": [],
+  "enabled": [],
+  "owncopy": [],
+  "by_group": {
+   "preset": {
+    "changed": [
+     "preset-minimal",
+     "preset-standard"
+    ],
+    "dsh_rows": 5
+   }
+  }
+ },
+ "LKQ667/metamath-harness:plugins/dsh-provider-qoder": {
+  "name": "dsh-provider-qoder",
+  "own_plugins": [
+   "dsh-provider-qoder"
+  ],
+  "deepseek_parts": [],
+  "copies": [],
+  "settings": [
+   "web"
+  ],
+  "removed": [],
+  "enabled": [],
+  "owncopy": [],
+  "by_group": {
+   "web": {
+    "changed": [
+     "web"
+    ],
+    "dsh_rows": 5
+   }
+  }
+ },
+ "wloops/dsh-git-worktree:.": {
+  "name": "dsh-git-worktree",
+  "own_plugins": [
+   "dsh-git-worktree"
+  ],
+  "deepseek_parts": [],
+  "copies": [],
+  "settings": [],
+  "removed": [
+   "ui-workspace"
+  ],
+  "enabled": [],
+  "owncopy": [],
+  "by_group": {
+   "client": {
+    "changed": [
+     "ui-workspace"
+    ],
+    "dsh_rows": 59
+   }
+  }
+ },
+ "JunNanLYS/dsh-layered-memory:bench/harness/dsh-bench-runner": {
+  "name": "dsh-bench-runner",
+  "own_plugins": [
+   "dsh-bench-runner"
+  ],
+  "deepseek_parts": [],
+  "copies": [],
+  "settings": [],
+  "removed": [
+   "hmr"
+  ],
+  "enabled": [],
+  "owncopy": [],
+  "by_group": {
+   "boot": {
+    "changed": [
+     "hmr"
+    ],
+    "dsh_rows": 4
+   }
+  }
+ },
+ "Lzh3070/dsh-file-review-tab:.": {
+  "name": "dsh-file-review-tab",
+  "own_plugins": [
+   "dsh-file-review-tab"
+  ],
+  "deepseek_parts": [],
+  "copies": [],
+  "settings": [],
+  "removed": [
+   "ui-deliverables"
+  ],
+  "enabled": [],
+  "owncopy": [],
+  "by_group": {
+   "client": {
+    "changed": [
+     "ui-deliverables"
+    ],
+    "dsh_rows": 59
+   }
+  }
+ },
+ "Yunado/dsh-qwen38-local-qol:.": {
+  "name": "dsh-qwen38-local-qol",
+  "own_plugins": [
+   "dsh-qwen38-local-qol"
+  ],
+  "deepseek_parts": [
+   "preset-qwen38"
+  ],
+  "copies": [],
+  "settings": [
+   "agent-preset-registry"
+  ],
+  "removed": [],
+  "enabled": [],
+  "owncopy": [],
+  "by_group": {
+   "preset": {
+    "changed": [
+     "agent-preset-registry"
+    ],
+    "dsh_rows": 5
+   }
+  }
+ },
+ "Chael-Chael/dsh-reference-anything:.": {
+  "name": "dsh-reference-anything",
+  "own_plugins": [
+   "dsh-reference-anything",
+   "dsh-reference-anything/chat-import-runtime",
+   "dsh-reference-anything/cloud-drive",
+   "dsh-reference-anything/file",
+   "dsh-reference-anything/local-agent",
+   "dsh-reference-anything/openlist",
+   "dsh-reference-anything/reference",
+   "dsh-reference-anything/tool",
+   "dsh-reference-anything/web",
+   "dsh-reference-anything/web-chat"
+  ],
+  "deepseek_parts": [],
+  "copies": [],
+  "settings": [],
+  "removed": [
+   "ui-reference"
+  ],
+  "enabled": [],
+  "owncopy": [],
+  "by_group": {
+   "client": {
+    "changed": [
+     "ui-reference"
+    ],
+    "dsh_rows": 59
+   }
+  }
+ },
+ "Karbo123/DSH-EvoResearch:packages/evoresearch-app": {
+  "name": "@evoresearch/dsh-app",
+  "own_plugins": [
+   "@evoresearch/dsh-app",
+   "@evoresearch/dsh-app/runtime"
+  ],
+  "deepseek_parts": [
+   "agent-presets"
+  ],
+  "copies": [
+   "api-remotes",
+   "cordis-client-runner",
+   "cordis-host-runner",
+   "file-reference-local",
+   "file-upload",
+   "locale",
+   "message-feedback",
+   "modules",
+   "open-in-app",
+   "plugin-inventory",
+   "session-controller",
+   "session-reference",
+   "session-turn-outline",
+   "settings-controller",
+   "subagent-model-selection-settings",
+   "ui-conversation",
+   "ui-renderer",
+   "ui-session",
+   "ui-settings",
+   "ui-theme",
+   "ui-workspace",
+   "web-startup",
+   "workspace",
+   "workspace-controller"
+  ],
+  "settings": [
+   "connection",
+   "session-query-sqlite",
+   "system-prompt",
+   "webserver"
+  ],
+  "removed": [
+   "hmr"
+  ],
+  "enabled": [],
+  "owncopy": [
+   "directory-picker"
+  ],
+  "by_group": {
+   "host": {
+    "changed": [
+     "directory-picker",
+     "webserver"
+    ],
+    "dsh_rows": 5
+   },
+   "session-query": {
+    "changed": [
+     "session-query-sqlite"
+    ],
+    "dsh_rows": 2
+   },
+   "boot": {
+    "changed": [
+     "hmr"
+    ],
+    "dsh_rows": 4
+   },
+   "client": {
+    "changed": [
+     "connection"
+    ],
+    "dsh_rows": 59
+   },
+   "core": {
+    "changed": [
+     "system-prompt"
+    ],
+    "dsh_rows": 6
+   }
+  }
+ },
+ "picoaide/picoaide-harness:packages/host/enterprise": {
+  "name": "@picoaide/dsh-enterprise",
+  "own_plugins": [
+   "@picoaide/dsh-enterprise",
+   "@picoaide/dsh-enterprise/auth-gate",
+   "@picoaide/dsh-enterprise/bootstrap",
+   "@picoaide/dsh-enterprise/channel-sync",
+   "@picoaide/dsh-enterprise/error-reporting",
+   "@picoaide/dsh-enterprise/gateway-llm",
+   "@picoaide/dsh-enterprise/gateway-model",
+   "@picoaide/dsh-enterprise/session-service"
+  ],
+  "deepseek_parts": [
+   "pico-skill-filesystem",
+   "pico-tool-skill"
+  ],
+  "copies": [],
+  "settings": [
+   "web-search-deepseek"
+  ],
+  "removed": [
+   "llm-deepseek",
+   "ui-settings-models"
+  ],
+  "enabled": [],
+  "owncopy": [],
+  "by_group": {
+   "client": {
+    "changed": [
+     "ui-settings-models"
+    ],
+    "dsh_rows": 59
+   },
+   "web": {
+    "changed": [
+     "web-search-deepseek"
+    ],
+    "dsh_rows": 5
+   },
+   "llm": {
+    "changed": [
+     "llm-deepseek"
+    ],
+    "dsh_rows": 8
+   }
+  }
+ },
+ "teloa-ai/teloa:packages/bundle": {
+  "name": "@teloa/bundle",
+  "own_plugins": [
+   "@teloa/client-ui-workbench",
+   "@teloa/harness-dsh",
+   "@teloa/harness-dsh/attachment-guard",
+   "@teloa/harness-dsh/credentials",
+   "@teloa/harness-dsh/native-working-directory",
+   "@teloa/harness-dsh/plugin-manager",
+   "@teloa/harness-dsh/product-telemetry",
+   "@teloa/harness-dsh/session-model-scope",
+   "@teloa/harness-dsh/tool-resource-provenance",
+   "@teloa/harness-dsh/work-behavior",
+   "@teloa/realtime-voice",
+   "dsh-context"
+  ],
+  "deepseek_parts": [
+   "preset-ptc-persistent",
+   "preset-ptc-python",
+   "teloa-agent-preset",
+   "teloa-reference-mcp"
+  ],
+  "copies": [],
+  "settings": [
+   "agent-preset-registry",
+   "approval",
+   "desktop-product-telemetry",
+   "preset-cordis",
+   "preset-ptc",
+   "preset-standard",
+   "product-analytics",
+   "sandbox-policy",
+   "session-log-deepseek",
+   "session-query-sqlite",
+   "session-telemetry-otel",
+   "system-prompt",
+   "tools",
+   "web-deepseek-api",
+   "web-fetch-http",
+   "web-search-deepseek"
+  ],
+  "removed": [
+   "attachment-local",
+   "client-hmr",
+   "credentials",
+   "desktop-product-telemetry",
+   "hmr",
+   "plugin-manager",
+   "session-log-deepseek",
+   "ui-layout",
+   "ui-schedule",
+   "ui-settings-general",
+   "ui-settings-plugins",
+   "ui-sidebar",
+   "working-directory"
+  ],
+  "enabled": [],
+  "owncopy": [],
+  "by_group": {
+   "client": {
+    "changed": [
+     "client-hmr",
+     "product-analytics",
+     "ui-layout",
+     "ui-schedule",
+     "ui-settings-general",
+     "ui-settings-plugins",
+     "ui-sidebar"
+    ],
+    "dsh_rows": 59
+   },
+   "preset": {
+    "changed": [
+     "agent-preset-registry",
+     "preset-cordis",
+     "preset-ptc",
+     "preset-standard"
+    ],
+    "dsh_rows": 5
+   },
+   "session": {
+    "changed": [
+     "session-log-deepseek",
+     "session-telemetry-otel",
+     "working-directory"
+    ],
+    "dsh_rows": 12
+   },
+   "web": {
+    "changed": [
+     "web-deepseek-api",
+     "web-fetch-http",
+     "web-search-deepseek"
+    ],
+    "dsh_rows": 5
+   },
+   "boot": {
+    "changed": [
+     "hmr",
+     "plugin-manager"
+    ],
+    "dsh_rows": 4
+   },
+   "core": {
+    "changed": [
+     "system-prompt",
+     "tools"
+    ],
+    "dsh_rows": 6
+   },
+   "attachment": {
+    "changed": [
+     "attachment-local"
+    ],
+    "dsh_rows": 1
+   },
+   "host": {
+    "changed": [
+     "desktop-product-telemetry"
+    ],
+    "dsh_rows": 5
+   },
+   "session-query": {
+    "changed": [
+     "session-query-sqlite"
+    ],
+    "dsh_rows": 2
+   },
+   "sandbox": {
+    "changed": [
+     "sandbox-policy"
+    ],
+    "dsh_rows": 2
+   },
+   "credentials": {
+    "changed": [
+     "credentials"
+    ],
+    "dsh_rows": 3
+   },
+   "interaction": {
+    "changed": [
+     "approval"
+    ],
+    "dsh_rows": 4
+   }
+  }
+ },
+ "XMoon/dsh-pi-tui:.": {
+  "name": "@xmoon76/dsh-pi-tui",
+  "own_plugins": [
+   "@xmoon76/dsh-pi-tui",
+   "@xmoon76/dsh-pi-tui/builtins",
+   "@xmoon76/dsh-pi-tui/extensions",
+   "@xmoon76/dsh-pi-tui/performance-host",
+   "@xmoon76/dsh-pi-tui/startup"
+  ],
+  "deepseek_parts": [],
+  "copies": [
+   "agent-preset-registry",
+   "cordis-host-runner",
+   "file-reference-local",
+   "job-controller",
+   "preset-cordis",
+   "preset-minimal",
+   "preset-ptc",
+   "preset-standard",
+   "subagent-model-selection-settings",
+   "workspace"
+  ],
+  "settings": [
+   "webserver"
+  ],
+  "removed": [],
+  "enabled": [],
+  "owncopy": [],
+  "by_group": {
+   "host": {
+    "changed": [
+     "webserver"
+    ],
+    "dsh_rows": 5
+   }
+  }
+ },
+ "openeuler-mirror/agent-insight:scripts/agent-trace-collectors/deepseek-harness": {
+  "name": "agent-insight-deepseek-harness-observability",
+  "own_plugins": [
+   "agent-insight-deepseek-harness-observability"
+  ],
+  "deepseek_parts": [],
+  "copies": [],
+  "settings": [
+   "session-telemetry-otel"
+  ],
+  "removed": [],
+  "enabled": [],
+  "owncopy": [],
+  "by_group": {
+   "session": {
+    "changed": [
+     "session-telemetry-otel"
+    ],
+    "dsh_rows": 12
+   }
+  }
+ },
+ "suntianc/dsh-codex-auth:.": {
+  "name": "dsh-codex-auth",
+  "own_plugins": [
+   "dsh-codex-auth",
+   "dsh-codex-auth/image",
+   "dsh-codex-auth/search"
+  ],
+  "deepseek_parts": [],
+  "copies": [],
+  "settings": [
+   "web"
+  ],
+  "removed": [],
+  "enabled": [],
+  "owncopy": [],
+  "by_group": {
+   "web": {
+    "changed": [
+     "web"
+    ],
+    "dsh_rows": 5
+   }
+  }
+ },
+ "HuanLinOTO/dsh-plugin-yet-another-subagent:.": {
+  "name": "@huanlin/dsh-plugin-yet-another-subagent",
+  "own_plugins": [
+   "@huanlin/dsh-plugin-yet-another-subagent"
+  ],
+  "deepseek_parts": [],
+  "copies": [],
+  "settings": [
+   "preset-cordis",
+   "preset-ptc",
+   "preset-standard"
+  ],
+  "removed": [],
+  "enabled": [],
+  "owncopy": [],
+  "by_group": {
+   "preset": {
+    "changed": [
+     "preset-cordis",
+     "preset-ptc",
+     "preset-standard"
+    ],
+    "dsh_rows": 5
+   }
+  }
+ },
+ "icodesign/orbis:packages/orbis-remote-dsh": {
+  "name": "@orbisapp/remote-dsh",
+  "own_plugins": [
+   "@orbisapp/remote-dsh"
+  ],
+  "deepseek_parts": [
+   "directory-picker-browse",
+   "ui-directory-picker-browse"
+  ],
+  "copies": [],
+  "settings": [],
+  "removed": [
+   "directory-picker"
+  ],
+  "enabled": [],
+  "owncopy": [],
+  "by_group": {
+   "host": {
+    "changed": [
+     "directory-picker"
+    ],
+    "dsh_rows": 5
+   }
+  }
+ },
+ "timeance/dsh-approve-for-me:.": {
+  "name": "dsh-approve-for-me",
+  "own_plugins": [
+   "dsh-approve-for-me"
+  ],
+  "deepseek_parts": [],
+  "copies": [],
+  "settings": [
+   "permission"
+  ],
+  "removed": [],
+  "enabled": [],
+  "owncopy": [],
+  "by_group": {
+   "interaction": {
+    "changed": [
+     "permission"
+    ],
+    "dsh_rows": 4
+   }
+  }
+ },
+ "xbzbing/dsh-auth-gateway:.": {
+  "name": "dsh-auth-gateway",
+  "own_plugins": [
+   "dsh-auth-gateway"
+  ],
+  "deepseek_parts": [],
+  "copies": [],
+  "settings": [
+   "web-runtime",
+   "webserver"
+  ],
+  "removed": [],
+  "enabled": [],
+  "owncopy": [],
+  "by_group": {
+   "bundle": {
+    "changed": [
+     "web-runtime"
+    ],
+    "dsh_rows": 2
+   },
+   "host": {
+    "changed": [
+     "webserver"
+    ],
+    "dsh_rows": 5
+   }
+  }
+ },
+ "Kaalia0912/dsh-whale-musume-persona:.": {
+  "name": "dsh-whale-musume-persona",
+  "own_plugins": [],
+  "deepseek_parts": [],
+  "copies": [],
+  "settings": [
+   "system-prompt"
+  ],
+  "removed": [],
+  "enabled": [],
+  "owncopy": [],
+  "by_group": {
+   "core": {
+    "changed": [
+     "system-prompt"
+    ],
+    "dsh_rows": 6
+   }
+  }
+ },
+ "Bees-bot/bees-desktop:dsh-runtime/plugin": {
+  "name": "@bees/dsh-plugin",
+  "own_plugins": [
+   "@bees/dsh-custom-ai",
+   "@bees/dsh-plugin",
+   "@bees/dsh-subscriptions"
+  ],
+  "deepseek_parts": [
+   "agent-team",
+   "tool-agent-team",
+   "ui-agent-team"
+  ],
+  "copies": [],
+  "settings": [
+   "agent-default-model",
+   "preset-standard",
+   "sandbox-policy",
+   "session-query-sqlite",
+   "spill-policy",
+   "tool-subagent",
+   "tool-subagent-fork",
+   "tool-web",
+   "ui-chat",
+   "web-fetch-http",
+   "web-runtime"
+  ],
+  "removed": [
+   "llm-deepseek",
+   "schedule",
+   "ui-schedule",
+   "ui-settings-models"
+  ],
+  "enabled": [
+   "tool-subagent",
+   "tool-subagent-control",
+   "tool-subagent-fork"
+  ],
+  "owncopy": [],
+  "by_group": {
+   "client": {
+    "changed": [
+     "ui-chat",
+     "ui-schedule",
+     "ui-settings-models"
+    ],
+    "dsh_rows": 59
+   },
+   "subagent": {
+    "changed": [
+     "tool-subagent",
+     "tool-subagent-control",
+     "tool-subagent-fork"
+    ],
+    "dsh_rows": 8
+   },
+   "web": {
+    "changed": [
+     "tool-web",
+     "web-fetch-http"
+    ],
+    "dsh_rows": 5
+   },
+   "schedule": {
+    "changed": [
+     "schedule"
+    ],
+    "dsh_rows": 1
+   },
+   "session-query": {
+    "changed": [
+     "session-query-sqlite"
+    ],
+    "dsh_rows": 2
+   },
+   "preset": {
+    "changed": [
+     "preset-standard"
+    ],
+    "dsh_rows": 5
+   },
+   "sandbox": {
+    "changed": [
+     "sandbox-policy"
+    ],
+    "dsh_rows": 2
+   },
+   "bundle": {
+    "changed": [
+     "web-runtime"
+    ],
+    "dsh_rows": 2
+   },
+   "llm": {
+    "changed": [
+     "llm-deepseek"
+    ],
+    "dsh_rows": 8
+   },
+   "spill": {
+    "changed": [
+     "spill-policy"
+    ],
+    "dsh_rows": 2
+   },
+   "core": {
+    "changed": [
+     "agent-default-model"
+    ],
+    "dsh_rows": 6
+   }
+  }
+ },
+ "firecrawl/dsh-firecrawl:.": {
+  "name": "@firecrawl/dsh-firecrawl",
+  "own_plugins": [
+   "@firecrawl/dsh-firecrawl",
+   "@firecrawl/dsh-firecrawl/fetch"
+  ],
+  "deepseek_parts": [],
+  "copies": [],
+  "settings": [
+   "tool-web",
+   "web"
+  ],
+  "removed": [],
+  "enabled": [],
+  "owncopy": [],
+  "by_group": {
+   "web": {
+    "changed": [
+     "tool-web",
+     "web"
+    ],
+    "dsh_rows": 5
+   }
+  }
+ },
+ "vizuh/sabi:packages/adapters/deepseek-harness": {
+  "name": "@vizuh/sabi-deepseek-harness",
+  "own_plugins": [],
+  "deepseek_parts": [],
+  "copies": [],
+  "settings": [
+   "llm-pi-ai"
+  ],
+  "removed": [],
+  "enabled": [],
+  "owncopy": [],
+  "by_group": {
+   "llm": {
+    "changed": [
+     "llm-pi-ai"
+    ],
+    "dsh_rows": 8
+   }
+  }
+ },
+ "QIANLING-0831/dsh-memory-plus:packages/dsh-memory-bundle": {
+  "name": "dsh-memory-bundle",
+  "own_plugins": [
+   "dsh-compaction-locator",
+   "dsh-memory-bundle",
+   "dsh-memory-core",
+   "dsh-memory-index",
+   "dsh-memory-skills",
+   "dsh-memory-tool",
+   "dsh-session-query-sqlite-cjk",
+   "dsh-tool-result-dedup"
+  ],
+  "deepseek_parts": [],
+  "copies": [],
+  "settings": [],
+  "removed": [
+   "session-query-sqlite"
+  ],
+  "enabled": [],
+  "owncopy": [],
+  "by_group": {
+   "session-query": {
+    "changed": [
+     "session-query-sqlite"
+    ],
+    "dsh_rows": 2
+   }
+  }
+ },
+ "zhangle1/AiAgent:plugins/aiagent-remote": {
+  "name": "@aiagent/deepseek-plugin-remote",
+  "own_plugins": [
+   "@aiagent/deepseek-plugin-remote"
+  ],
+  "deepseek_parts": [],
+  "copies": [],
+  "settings": [
+   "agent-default-model",
+   "llm-deepseek"
+  ],
+  "removed": [],
+  "enabled": [],
+  "owncopy": [],
+  "by_group": {
+   "llm": {
+    "changed": [
+     "llm-deepseek"
+    ],
+    "dsh_rows": 8
+   },
+   "core": {
+    "changed": [
+     "agent-default-model"
+    ],
+    "dsh_rows": 6
+   }
+  }
+ },
+ "HuanLinOTO/dsh-plugin-ya-workspace-sidebar:.": {
+  "name": "@huanlin/dsh-plugin-ya-workspace-sidebar",
+  "own_plugins": [
+   "@huanlin/dsh-plugin-ya-workspace-sidebar"
+  ],
+  "deepseek_parts": [],
+  "copies": [],
+  "settings": [],
+  "removed": [
+   "ui-workspace"
+  ],
+  "enabled": [],
+  "owncopy": [],
+  "by_group": {
+   "client": {
+    "changed": [
+     "ui-workspace"
+    ],
+    "dsh_rows": 59
+   }
+  }
+ },
+ "MrWeiCodes/dsh-permgate:.": {
+  "name": "@mrweicodes/dsh-permgate",
+  "own_plugins": [
+   "@mrweicodes/dsh-permgate"
+  ],
+  "deepseek_parts": [],
+  "copies": [],
+  "settings": [
+   "permission"
+  ],
+  "removed": [],
+  "enabled": [],
+  "owncopy": [],
+  "by_group": {
+   "interaction": {
+    "changed": [
+     "permission"
+    ],
+    "dsh_rows": 4
+   }
+  }
+ },
+ "cuddly-guacamole/dsh-auto-approval-llm:.": {
+  "name": "@quill507/dsh-auto-approval-llm",
+  "own_plugins": [
+   "@quill507/dsh-auto-approval-llm"
+  ],
+  "deepseek_parts": [],
+  "copies": [],
+  "settings": [
+   "permission"
+  ],
+  "removed": [],
+  "enabled": [],
+  "owncopy": [],
+  "by_group": {
+   "interaction": {
+    "changed": [
+     "permission"
+    ],
+    "dsh_rows": 4
+   }
+  }
+ },
+ "WNJXYK/dsh-codex-oauth:.": {
+  "name": "@wnjxyk/dsh-codex-oauth",
+  "own_plugins": [
+   "@wnjxyk/dsh-codex-oauth",
+   "@wnjxyk/dsh-codex-oauth/image-tool",
+   "@wnjxyk/dsh-codex-oauth/web-search"
+  ],
+  "deepseek_parts": [],
+  "copies": [],
+  "settings": [
+   "llm-pi-ai"
+  ],
+  "removed": [],
+  "enabled": [],
+  "owncopy": [],
+  "by_group": {
+   "llm": {
+    "changed": [
+     "llm-pi-ai"
+    ],
+    "dsh_rows": 8
+   }
+  }
+ },
+ "fan56/dsh-tui-pi:.": {
+  "name": "@aiwayds/dsh-tui-pi",
+  "own_plugins": [
+   "@aiwayds/dsh-profile-switch",
+   "@aiwayds/dsh-tui-pi",
+   "@aiwayds/dsh-tui-pi/projcache"
+  ],
+  "deepseek_parts": [
+   "tool-ask-user"
+  ],
+  "copies": [],
+  "settings": [
+   "session-query-sqlite"
+  ],
+  "removed": [
+   "session-projection-cache"
+  ],
+  "enabled": [],
+  "owncopy": [],
+  "by_group": {
+   "session": {
+    "changed": [
+     "session-projection-cache"
+    ],
+    "dsh_rows": 12
+   },
+   "session-query": {
+    "changed": [
+     "session-query-sqlite"
+    ],
+    "dsh_rows": 2
+   }
+  }
+ },
+ "yoza10635/dsh-argp:.": {
+  "name": "dsh-argp",
+  "own_plugins": [
+   "dsh-argp"
+  ],
+  "deepseek_parts": [],
+  "copies": [],
+  "settings": [
+   "preset-cordis",
+   "preset-ptc",
+   "preset-standard"
+  ],
+  "removed": [],
+  "enabled": [],
+  "owncopy": [],
+  "by_group": {
+   "preset": {
+    "changed": [
+     "preset-cordis",
+     "preset-ptc",
+     "preset-standard"
+    ],
+    "dsh_rows": 5
+   }
+  }
+ },
+ "yoke233/dsh-openai-codex-auth:.": {
+  "name": "dsh-openai-codex-auth",
+  "own_plugins": [
+   "dsh-openai-codex-auth"
+  ],
+  "deepseek_parts": [],
+  "copies": [],
+  "settings": [
+   "llm-pi-ai"
+  ],
+  "removed": [],
+  "enabled": [],
+  "owncopy": [],
+  "by_group": {
+   "llm": {
+    "changed": [
+     "llm-pi-ai"
+    ],
+    "dsh_rows": 8
+   }
+  }
+ },
+ "UynajGI/dsh-ssh:.": {
+  "name": "dsh-ssh",
+  "own_plugins": [
+   "dsh-ssh",
+   "dsh-ssh/picker",
+   "dsh-ssh/web"
+  ],
+  "deepseek_parts": [],
+  "copies": [],
+  "settings": [],
+  "removed": [
+   "directory-picker"
+  ],
+  "enabled": [],
+  "owncopy": [],
+  "by_group": {
+   "host": {
+    "changed": [
+     "directory-picker"
+    ],
+    "dsh_rows": 5
+   }
+  }
+ },
+ "eee1723/dsh-houdini:.": {
+  "name": "dsh-houdini",
+  "own_plugins": [
+   "dsh-houdini"
+  ],
+  "deepseek_parts": [
+   "preset-houdini"
+  ],
+  "copies": [],
+  "settings": [
+   "agent-preset-registry"
+  ],
+  "removed": [
+   "preset-cordis",
+   "preset-minimal",
+   "preset-ptc",
+   "preset-standard"
+  ],
+  "enabled": [],
+  "owncopy": [],
+  "by_group": {
+   "preset": {
+    "changed": [
+     "agent-preset-registry",
+     "preset-cordis",
+     "preset-minimal",
+     "preset-ptc",
+     "preset-standard"
+    ],
+    "dsh_rows": 5
+   }
+  }
+ },
+ "jwoo1982217-eng/dsh-phone:phone-account": {
+  "name": "dsh-phone-account",
+  "own_plugins": [
+   "dsh-phone-account"
+  ],
+  "deepseek_parts": [],
+  "copies": [],
+  "settings": [],
+  "removed": [
+   "llm-deepseek-account"
+  ],
+  "enabled": [],
+  "owncopy": [],
+  "by_group": {
+   "llm": {
+    "changed": [
+     "llm-deepseek-account"
+    ],
+    "dsh_rows": 8
+   }
+  }
+ },
+ "Yan-Zero/dsh-remote-ssh:.": {
+  "name": "dsh-remote-ssh",
+  "own_plugins": [
+   "cordis:group",
+   "dsh-remote-ssh",
+   "dsh-remote-ssh/agent-policy",
+   "dsh-remote-ssh/local-bridge",
+   "dsh-remote-ssh/manager",
+   "dsh-remote-ssh/router-fs",
+   "dsh-remote-ssh/router-subprocess",
+   "dsh-remote-ssh/search",
+   "dsh-remote-ssh/shell-transparent",
+   "dsh-remote-ssh/spill",
+   "dsh-remote-ssh/tui",
+   "dsh-remote-ssh/tui-backend",
+   "dsh-remote-ssh/web"
+  ],
+  "deepseek_parts": [
+   "local-fs",
+   "local-spill",
+   "local-subprocess",
+   "remote-ssh-bash-tool",
+   "remote-ssh-directory-browser",
+   "remote-ssh-pwsh-tool"
+  ],
+  "copies": [],
+  "settings": [
+   "approval",
+   "sandbox-policy"
+  ],
+  "removed": [
+   "bash-sandbox",
+   "directory-picker",
+   "fs-sandbox",
+   "pwsh-sandbox",
+   "spill-local",
+   "subprocess"
+  ],
+  "enabled": [],
+  "owncopy": [],
+  "by_group": {
+   "shell": {
+    "changed": [
+     "bash-sandbox",
+     "pwsh-sandbox"
+    ],
+    "dsh_rows": 5
+   },
+   "host": {
+    "changed": [
+     "directory-picker"
+    ],
+    "dsh_rows": 5
+   },
+   "subprocess": {
+    "changed": [
+     "subprocess"
+    ],
+    "dsh_rows": 1
+   },
+   "sandbox": {
+    "changed": [
+     "sandbox-policy"
+    ],
+    "dsh_rows": 2
+   },
+   "fs": {
+    "changed": [
+     "fs-sandbox"
+    ],
+    "dsh_rows": 4
+   },
+   "spill": {
+    "changed": [
+     "spill-local"
+    ],
+    "dsh_rows": 2
+   },
+   "interaction": {
+    "changed": [
+     "approval"
+    ],
+    "dsh_rows": 4
+   }
+  }
+ },
+ "flyhero/antumi:packages/dsh-runtime": {
+  "name": "@antumi/dsh-runtime",
+  "own_plugins": [
+   "@antumi/dsh-runtime",
+   "@antumi/dsh-runtime/filesystem",
+   "@antumi/dsh-runtime/powershell",
+   "@antumi/dsh-runtime/shell"
+  ],
+  "deepseek_parts": [
+   "acp-app-startup",
+   "tool-ask-user"
+  ],
+  "copies": [],
+  "settings": [
+   "permission"
+  ],
+  "removed": [
+   "bash-sandbox",
+   "fs-sandbox",
+   "hmr",
+   "pwsh-sandbox",
+   "session-title-llm"
+  ],
+  "enabled": [],
+  "owncopy": [],
+  "by_group": {
+   "shell": {
+    "changed": [
+     "bash-sandbox",
+     "pwsh-sandbox"
+    ],
+    "dsh_rows": 5
+   },
+   "fs": {
+    "changed": [
+     "fs-sandbox"
+    ],
+    "dsh_rows": 4
+   },
+   "session": {
+    "changed": [
+     "session-title-llm"
+    ],
+    "dsh_rows": 12
+   },
+   "boot": {
+    "changed": [
+     "hmr"
+    ],
+    "dsh_rows": 4
+   },
+   "interaction": {
+    "changed": [
+     "permission"
+    ],
+    "dsh_rows": 4
+   }
+  }
+ },
+ "cyber-ai-agent/dsh-cyber:packages/harness-bundle": {
+  "name": "@dsh-cyber/harness-bundle",
+  "own_plugins": [
+   "@dsh-cyber/harness-bundle"
+  ],
+  "deepseek_parts": [],
+  "copies": [],
+  "settings": [
+   "approval",
+   "compaction-basic",
+   "permission",
+   "sandbox-policy",
+   "skill-filesystem",
+   "system-prompt",
+   "tool-result-pruner"
+  ],
+  "removed": [
+   "hmr",
+   "plugin-package-inventory-deepseek",
+   "session-log-deepseek",
+   "session-telemetry-otel",
+   "session-title-llm"
+  ],
+  "enabled": [
+   "tool-bash",
+   "tool-fs",
+   "tool-fs-search",
+   "tool-pwsh",
+   "tool-workflow"
+  ],
+  "owncopy": [],
+  "by_group": {
+   "session": {
+    "changed": [
+     "session-log-deepseek",
+     "session-telemetry-otel",
+     "session-title-llm"
+    ],
+    "dsh_rows": 12
+   },
+   "compaction": {
+    "changed": [
+     "compaction-basic",
+     "tool-result-pruner"
+    ],
+    "dsh_rows": 4
+   },
+   "interaction": {
+    "changed": [
+     "approval",
+     "permission"
+    ],
+    "dsh_rows": 4
+   },
+   "fs": {
+    "changed": [
+     "tool-fs",
+     "tool-fs-search"
+    ],
+    "dsh_rows": 4
+   },
+   "shell": {
+    "changed": [
+     "tool-bash",
+     "tool-pwsh"
+    ],
+    "dsh_rows": 5
+   },
+   "llm": {
+    "changed": [
+     "plugin-package-inventory-deepseek"
+    ],
+    "dsh_rows": 8
+   },
+   "skill": {
+    "changed": [
+     "skill-filesystem"
+    ],
+    "dsh_rows": 3
+   },
+   "sandbox": {
+    "changed": [
+     "sandbox-policy"
+    ],
+    "dsh_rows": 2
+   },
+   "boot": {
+    "changed": [
+     "hmr"
+    ],
+    "dsh_rows": 4
+   },
+   "workflow": {
+    "changed": [
+     "tool-workflow"
+    ],
+    "dsh_rows": 2
+   },
+   "core": {
+    "changed": [
+     "system-prompt"
+    ],
+    "dsh_rows": 6
+   }
+  }
+ },
+ "JerryLiu369/agent-web-search:integrations/dsh": {
+  "name": "dsh-agent-web-search",
+  "own_plugins": [
+   "dsh-agent-web-search"
+  ],
+  "deepseek_parts": [],
+  "copies": [],
+  "settings": [
+   "tool-web",
+   "web"
+  ],
+  "removed": [
+   "web-search-deepseek"
+  ],
+  "enabled": [],
+  "owncopy": [],
+  "by_group": {
+   "web": {
+    "changed": [
+     "tool-web",
+     "web",
+     "web-search-deepseek"
+    ],
+    "dsh_rows": 5
+   }
+  }
+ },
+ "Huanuyn1/Galcode:packages/dsh-galcode": {
+  "name": "dsh-galcode",
+  "own_plugins": [],
+  "deepseek_parts": [
+   "mcp-galcode",
+   "preset-galcode"
+  ],
+  "copies": [],
+  "settings": [
+   "agent-default-model"
+  ],
+  "removed": [],
+  "enabled": [],
+  "owncopy": [],
+  "by_group": {
+   "core": {
+    "changed": [
+     "agent-default-model"
+    ],
+    "dsh_rows": 6
+   }
+  }
+ }
+}

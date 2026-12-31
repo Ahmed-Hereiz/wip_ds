@@ -23,7 +23,7 @@ with contextlib.redirect_stdout(io.StringIO()):
 F = layers.facts()
 code_n = sum(x["has_code"] for x in F.values())
 use = C.Counter(s for x in F.values() for s in x["use"])
-D = HERE.parents[1] / "human-checks" / "service_replacements"
+D = HERE / "data" / "service_replacements"
 R = [e for f in sorted(D.glob("out_*.json")) for e in json.load(open(f)) if e["purpose"] != "other"]
 PURPOSE = [("different_backend", "other\nbackend"), ("extend_behavior", "DSH's\n+ more"),
            ("different_algorithm", "other\nlogic"), ("different_surface", "another\nsurface"),

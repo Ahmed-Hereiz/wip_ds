@@ -128,7 +128,7 @@ for line in open(DATA / "patches.jsonl"):
     d = json.loads(line)
     if d["html_url"] in B:
         patch[d["html_url"]] = summarize([parse(f.get("text", "")) for f in d.get("files", []) if f.get("status") == "ok"])
-manifest = {r["html_url"]: r["manifest"] for r in json.load(open(ROOT / "1_collection/output_sail/dsh_package_json_checked.json"))
+manifest = {r["html_url"]: r["manifest"] for r in json.load(open(ROOT / "data/manifests.json"))
             if r["html_url"] in B}
 
 

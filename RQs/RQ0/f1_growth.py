@@ -68,7 +68,7 @@ bundle_dates = [when(r["repo_created_at"]) for r in B if r["repo_created_at"]]
 repo_dates = [when(d) for d in {r["repo"]: r["repo_created_at"] for r in B if r["repo_created_at"]}.values()]
 
 # ---------------------------------------------------------------- (d) discussions
-disc = [json.loads(l) for l in open(ROOT / "experiment" / "discussions" / "out" / "discussions.jsonl")]
+disc = [json.loads(l) for l in open(Path(__file__).resolve().parent / "data" / "discussions.jsonl")]
 disc_dates = [when(d["createdAt"]) for d in disc]
 issue_dates = [when(i["createdAt"]) for l in open(Path(__file__).resolve().parent / "data" / "issues.jsonl")
                for i in json.loads(l)["issues"]]

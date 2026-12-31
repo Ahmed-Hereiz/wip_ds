@@ -1,0 +1,230 @@
+package,class,service,how
+@deepseek-ai/dsh-api-account-controller,AccountController,accountController,direct
+@deepseek-ai/dsh-api-account-controller,default,accountController,direct (alias)
+@deepseek-ai/dsh-agent-loop,AgentLoop,agentLoop,direct
+@deepseek-ai/dsh-agent-loop,default,agentLoop,direct (alias)
+@deepseek-ai/dsh-agent-preset-registry,AgentPresetRegistry,agentPresets,direct
+@deepseek-ai/dsh-agent-preset-registry,default,agentPresets,direct (alias)
+@deepseek-ai/dsh-experimental-agent-team,TeamService,agentTeams,direct
+@deepseek-ai/dsh-experimental-agent-team,default,agentTeams,direct (alias)
+@deepseek-ai/dsh-agent,AgentRegistry,agents,direct
+@deepseek-ai/dsh-agent,default,agents,direct (alias)
+@deepseek-ai/dsh-user-approval,ApprovalService,approval,direct
+@deepseek-ai/dsh-user-approval,default,approval,direct (alias)
+@deepseek-ai/dsh-attachment,AttachmentStore,attachments,direct
+@deepseek-ai/dsh-attachment-local,LocalAttachmentStore,attachments,inherited
+@deepseek-ai/dsh-attachment,default,attachments,direct (alias)
+@deepseek-ai/dsh-attachment-local,default,attachments,inherited (alias)
+@deepseek-ai/dsh-authorization,AuthorizationService,authorization,direct
+@deepseek-ai/dsh-authorization,default,authorization,direct (alias)
+@deepseek-ai/dsh-client-modules,ClientModuleRegistry,clientModules,direct
+@deepseek-ai/dsh-client-modules,default,clientModules,direct (alias)
+@deepseek-ai/dsh-client-ui-commands,CommandUiRuntime,commandUi,direct
+@deepseek-ai/dsh-commands,CommandRuntime,commands,direct
+@deepseek-ai/dsh-commands,default,commands,direct (alias)
+@deepseek-ai/dsh-compaction-basic,BasicCompactionEngine,compaction,inherited
+@deepseek-ai/dsh-compaction,CompactionEngine,compaction,direct
+@deepseek-ai/dsh-compaction,default,compaction,direct (alias)
+@deepseek-ai/dsh-compaction-basic,default,compaction,inherited (alias)
+@deepseek-ai/dsh-client-ui-settings,ConfigForms,configForms,direct
+@deepseek-ai/dsh-client-connection,HostConnectionService,connection,direct
+@deepseek-ai/dsh-client-ui-conversation,ConversationController,conversation,direct
+@deepseek-ai/dsh-cordis-host-runner,CordisInspectRegistryService,cordisInspect,direct
+@deepseek-ai/dsh-experimental-client-ui-cot-translation,CotTranslationController,cotTranslation,direct
+@deepseek-ai/dsh-experimental-client-ui-cot-translation,default,cotTranslation,direct (alias)
+@deepseek-ai/dsh-credentials,CredentialProvider,credentials,direct
+@deepseek-ai/dsh-credentials-local,LocalCredentialProvider,credentials,inherited
+@deepseek-ai/dsh-credentials,default,credentials,direct (alias)
+@deepseek-ai/dsh-credentials-local,default,credentials,inherited (alias)
+@deepseek-ai/dsh-api-settings-controller,CredentialsController,credentialsController,direct
+@deepseek-ai/dsh-deepseek-account,DeepSeekAccount,deepseekAccount,direct
+@deepseek-ai/dsh-deepseek-account-platform,PlatformAccount,deepseekAccount,inherited
+@deepseek-ai/dsh-deepseek-account,default,deepseekAccount,direct (alias)
+@deepseek-ai/dsh-deepseek-account-platform,default,deepseekAccount,inherited (alias)
+@deepseek-ai/dsh-deepseek-llm-api-extensions,DeepSeekLlmApiExtensionRegistry,deepseekLlmApiExtensions,direct
+@deepseek-ai/dsh-deepseek-llm-api-extensions,default,deepseekLlmApiExtensions,direct (alias)
+@deepseek-ai/dsh-host-directory-picker-browse,BrowseDirectoryPicker,directoryPicker,inherited
+@deepseek-ai/dsh-host-directory-picker,DirectoryPicker,directoryPicker,direct
+@deepseek-ai/dsh-host-directory-picker-native,NativeDirectoryPicker,directoryPicker,inherited
+@deepseek-ai/dsh-host-directory-picker,default,directoryPicker,direct (alias)
+@deepseek-ai/dsh-host-directory-picker-browse,default,directoryPicker,inherited (alias)
+@deepseek-ai/dsh-host-directory-picker-native,default,directoryPicker,inherited (alias)
+@deepseek-ai/dsh-api-workspace-controller,DirectoryPickerController,directoryPickerController,direct
+@deepseek-ai/dsh-cordis-host-runner,DynamicCordisRunnerService,dynamicCordisRunner,direct
+@deepseek-ai/dsh-cordis-host-runner,default,dynamicCordisRunner,direct (alias)
+@deepseek-ai/dsh-file-reference,FileReferenceService,fileReferences,direct
+@deepseek-ai/dsh-file-reference-local,LocalFileReferenceService,fileReferences,inherited
+@deepseek-ai/dsh-file-reference,default,fileReferences,direct (alias)
+@deepseek-ai/dsh-file-reference-local,default,fileReferences,inherited (alias)
+@deepseek-ai/dsh-client-file-upload,FileUploadRuntime,fileUpload,direct
+@deepseek-ai/dsh-client-file-upload,FileUploads,fileUploads,direct
+@deepseek-ai/dsh-client-file-upload,default,fileUploads,direct (alias)
+@deepseek-ai/dsh-fs,FileSystem,fs,direct
+@deepseek-ai/dsh-fs-local,LocalFileSystem,fs,inherited
+@deepseek-ai/dsh-fs-sandbox,SandboxedFileSystem,fs,inherited
+@deepseek-ai/dsh-fs,default,fs,direct (alias)
+@deepseek-ai/dsh-fs-local,default,fs,inherited (alias)
+@deepseek-ai/dsh-fs-sandbox,default,fs,inherited (alias)
+@deepseek-ai/dsh-goal,GoalService,goals,direct
+@deepseek-ai/dsh-goal,default,goals,direct (alias)
+@deepseek-ai/dsh-hmr,Hmr,hmr,direct
+@deepseek-ai/dsh-hmr,default,hmr,direct (alias)
+@deepseek-ai/dsh-client-ui-input-trigger,InputTriggerService,inputTriggers,direct
+@deepseek-ai/dsh-api-job-controller,JobController,jobController,direct
+@deepseek-ai/dsh-api-job-controller,default,jobController,direct (alias)
+@deepseek-ai/dsh-api-job-controller,ClientJobs,jobs,direct
+@deepseek-ai/dsh-jobs,JobRegistry,jobs,direct
+@deepseek-ai/dsh-jobs-local,LocalJobRegistry,jobs,inherited
+@deepseek-ai/dsh-jobs,default,jobs,direct (alias)
+@deepseek-ai/dsh-jobs-local,default,jobs,inherited (alias)
+@deepseek-ai/dsh-llm,LlmRuntime,llm,direct
+@deepseek-ai/dsh-llm,default,llm,direct (alias)
+@deepseek-ai/dsh-mcp-resources,McpResourceRuntime,mcpResources,direct
+@deepseek-ai/dsh-mcp-resources,default,mcpResources,direct (alias)
+@deepseek-ai/dsh-message-feedback,MessageFeedbackService,messageFeedback,direct
+@deepseek-ai/dsh-message-feedback,default,messageFeedback,direct (alias)
+@deepseek-ai/dsh-client-ui-model-selection,ModelDirectoryResolver,modelDirectories,direct
+@deepseek-ai/dsh-office-to-pdf,OfficeToPdf,officeToPdf,direct
+@deepseek-ai/dsh-office-to-pdf,default,officeToPdf,direct (alias)
+@deepseek-ai/dsh-otel,OTel,otel,direct
+@deepseek-ai/dsh-otel,default,otel,direct (alias)
+@deepseek-ai/dsh-permission-presets,PermissionPresetService,permissionPresets,direct
+@deepseek-ai/dsh-permission-presets,default,permissionPresets,direct (alias)
+@deepseek-ai/dsh-plan-mode,PlanModeController,planMode,direct
+@deepseek-ai/dsh-plan-mode,default,planMode,direct (alias)
+@deepseek-ai/dsh-host-plugin-inventory,PluginInventoryGateway,pluginInventory,direct
+@deepseek-ai/dsh-host-plugin-inventory,default,pluginInventory,direct (alias)
+@deepseek-ai/dsh-plugin-manager,PluginManager,pluginManager,direct
+@deepseek-ai/dsh-plugin-manager,default,pluginManager,direct (alias)
+@deepseek-ai/dsh-plugin-market,PluginMarket,pluginMarket,direct
+@deepseek-ai/dsh-plugin-market,default,pluginMarket,direct (alias)
+@deepseek-ai/dsh-app-boot,PluginPackages,pluginPackages,direct
+@deepseek-ai/dsh-client-ui-plugin-manager,PluginRegistryProbe,pluginRegistryProbe,direct
+@deepseek-ai/dsh-client-ui-plugin-manager,default,pluginRegistryProbe,direct (alias)
+@deepseek-ai/dsh-client-product-analytics,DesktopAnalytics,productAnalytics,direct
+@deepseek-ai/dsh-client-product-analytics,ProductAnalytics,productAnalytics,direct
+@deepseek-ai/dsh-client-product-analytics,default,productAnalytics,direct (alias)
+@deepseek-ai/dsh-host-product-telemetry-otel,ProductTelemetry,productTelemetry,direct
+@deepseek-ai/dsh-host-product-telemetry-otel,default,productTelemetry,direct (alias)
+@deepseek-ai/dsh-ptc-runtime-node,NodePtcRuntime,ptcRuntime,inherited
+@deepseek-ai/dsh-ptc-runtime,PtcRuntime,ptcRuntime,direct
+@deepseek-ai/dsh-ptc-runtime,default,ptcRuntime,direct (alias)
+@deepseek-ai/dsh-ptc-runtime-node,default,ptcRuntime,inherited (alias)
+@deepseek-ai/dsh-api-gateway,ClientRemoteService,remote,direct
+@deepseek-ai/dsh-api-remote-access,ClientRemoteAccessService,remoteAccess,direct
+@deepseek-ai/dsh-api-remote-access,RemoteAccessService,remoteAccess,direct
+@deepseek-ai/dsh-api-remote-access,default,remoteAccess,direct (alias)
+@deepseek-ai/dsh-sandbox-local,LocalSandboxProvider,sandbox,inherited
+@deepseek-ai/dsh-sandbox,SandboxProvider,sandbox,direct
+@deepseek-ai/dsh-sandbox,default,sandbox,direct (alias)
+@deepseek-ai/dsh-sandbox-local,default,sandbox,inherited (alias)
+@deepseek-ai/dsh-sandbox-policy,SandboxPolicyService,sandboxPolicy,direct
+@deepseek-ai/dsh-sandbox-policy,default,sandboxPolicy,direct (alias)
+@deepseek-ai/dsh-schedule,ScheduleService,schedule,direct
+@deepseek-ai/dsh-schedule,default,schedule,direct (alias)
+@deepseek-ai/dsh-api-session-controller,SessionController,sessionController,direct
+@deepseek-ai/dsh-api-session-controller,default,sessionController,direct (alias)
+@deepseek-ai/dsh-command-feedback,SessionFeedbackService,sessionFeedback,direct
+@deepseek-ai/dsh-api-session-controller,SessionFileReferences,sessionFileReferences,direct
+@deepseek-ai/dsh-session-persistence-jsonl,JsonlSessionPersistence,sessionPersistence,inherited
+@deepseek-ai/dsh-session-persistence,SessionPersistence,sessionPersistence,direct
+@deepseek-ai/dsh-session-persistence,default,sessionPersistence,direct (alias)
+@deepseek-ai/dsh-session-projection-cache,SessionProjectionCache,sessionProjectionCache,direct
+@deepseek-ai/dsh-session-projection-cache,default,sessionProjectionCache,direct (alias)
+@deepseek-ai/dsh-session-projection,SessionProjectionRegistry,sessionProjections,direct
+@deepseek-ai/dsh-session-projection,default,sessionProjections,direct (alias)
+@deepseek-ai/dsh-session-query,SessionQueryEngine,sessionQuery,direct
+@deepseek-ai/dsh-session-query-sqlite,SqliteSessionQueryEngine,sessionQuery,inherited
+@deepseek-ai/dsh-session-query,default,sessionQuery,direct (alias)
+@deepseek-ai/dsh-session-query-sqlite,default,sessionQuery,inherited (alias)
+@deepseek-ai/dsh-session-reference,SessionReferenceResolver,sessionReferenceResolver,direct
+@deepseek-ai/dsh-session-reference,default,sessionReferenceResolver,direct (alias)
+@deepseek-ai/dsh-api-session-controller,SessionSkillCatalog,sessionSkillCatalog,direct
+@deepseek-ai/dsh-session-telemetry-otel,OpenTelemetrySessionBackend,sessionTelemetry,inherited
+@deepseek-ai/dsh-session-telemetry,SessionTelemetryBackend,sessionTelemetry,direct
+@deepseek-ai/dsh-session-telemetry-otel,default,sessionTelemetry,inherited (alias)
+@deepseek-ai/dsh-session-title,SessionTitleService,sessionTitle,direct
+@deepseek-ai/dsh-session-title,default,sessionTitle,direct (alias)
+@deepseek-ai/dsh-session,SessionStore,sessions,direct
+@deepseek-ai/dsh-session,default,sessions,direct (alias)
+@deepseek-ai/dsh-api-settings-controller,SettingsController,settingsController,direct
+@deepseek-ai/dsh-api-settings-controller,default,settingsController,direct (alias)
+@deepseek-ai/dsh-client-ui-settings,SettingsSchemaService,settingsSchema,direct
+@deepseek-ai/dsh-bash-local,LocalBashExecutor,shell,inherited
+@deepseek-ai/dsh-pwsh-local,PwshLocalExecutor,shell,inherited
+@deepseek-ai/dsh-bash-sandbox,SandboxBashExecutor,shell,inherited
+@deepseek-ai/dsh-pwsh-sandbox,SandboxPwshExecutor,shell,inherited
+@deepseek-ai/dsh-shell,ShellExecutor,shell,direct
+@deepseek-ai/dsh-bash-local,default,shell,inherited (alias)
+@deepseek-ai/dsh-bash-sandbox,default,shell,inherited (alias)
+@deepseek-ai/dsh-pwsh-local,default,shell,inherited (alias)
+@deepseek-ai/dsh-pwsh-sandbox,default,shell,inherited (alias)
+@deepseek-ai/dsh-shell,default,shell,direct (alias)
+@deepseek-ai/dsh-shell-env,ShellEnvRegistry,shellEnv,direct
+@deepseek-ai/dsh-client-shortcuts,ShortcutsService,shortcuts,direct
+@deepseek-ai/dsh-skill,SkillRegistry,skills,direct
+@deepseek-ai/dsh-skill,default,skills,direct (alias)
+@deepseek-ai/dsh-client-ui-renderer,SlotRegistry,slots,direct
+@deepseek-ai/dsh-experimental-api-speech-to-text,SpeechController,speechController,direct
+@deepseek-ai/dsh-experimental-api-speech-to-text,default,speechController,direct (alias)
+@deepseek-ai/dsh-experimental-speech-to-text,SpeechToText,speechToText,direct
+@deepseek-ai/dsh-experimental-speech-to-text,default,speechToText,direct (alias)
+@deepseek-ai/dsh-spill-local,LocalSpillStore,spillStore,inherited
+@deepseek-ai/dsh-spill,SpillStore,spillStore,direct
+@deepseek-ai/dsh-spill,default,spillStore,direct (alias)
+@deepseek-ai/dsh-spill-local,default,spillStore,inherited (alias)
+@deepseek-ai/dsh-storage,Storage,storage,direct
+@deepseek-ai/dsh-storage,default,storage,direct (alias)
+@deepseek-ai/dsh-tool-subagent,SubagentModelSelectionConfig,subagentModelSelection,direct
+@deepseek-ai/dsh-tool-subagent,default,subagentModelSelection,direct (alias)
+@deepseek-ai/dsh-subagent,SubagentRuntime,subagents,direct
+@deepseek-ai/dsh-subagent,default,subagents,direct (alias)
+@deepseek-ai/dsh-subprocess-local,LocalSubprocessRuntime,subprocess,inherited
+@deepseek-ai/dsh-subprocess,SubprocessRuntime,subprocess,direct
+@deepseek-ai/dsh-subprocess,default,subprocess,direct (alias)
+@deepseek-ai/dsh-subprocess-local,default,subprocess,inherited (alias)
+@deepseek-ai/dsh-system-prompt,SystemPrompt,systemPrompt,direct
+@deepseek-ai/dsh-system-prompt,default,systemPrompt,direct (alias)
+@deepseek-ai/dsh-api-terminal-controller,TerminalController,terminalController,direct
+@deepseek-ai/dsh-api-terminal-controller,default,terminalController,direct (alias)
+@deepseek-ai/dsh-terminal,TerminalSessionService,terminals,direct
+@deepseek-ai/dsh-terminal,default,terminals,direct (alias)
+@deepseek-ai/dsh-cordis-client-runner,ClientTimerService,timer,direct
+@deepseek-ai/cordis-plugin-timer,TimerService,timer,direct
+@deepseek-ai/cordis-plugin-timer,default,timer,direct (alias)
+@deepseek-ai/dsh-token-meter,TokenMeter,tokenMeter,direct
+@deepseek-ai/dsh-token-meter,default,tokenMeter,direct (alias)
+@deepseek-ai/dsh-compaction-tool-result-pruner,ToolResultPruner,toolResultPruner,direct
+@deepseek-ai/dsh-compaction-tool-result-pruner,default,toolResultPruner,direct (alias)
+@deepseek-ai/dsh-tools,ToolRuntime,tools,direct
+@deepseek-ai/dsh-tools,default,tools,direct (alias)
+@deepseek-ai/dsh-experimental-translator,Translator,translator,direct
+@deepseek-ai/dsh-experimental-translator,default,translator,direct (alias)
+@deepseek-ai/dsh-typert-registry,TypertRegistry,typert,direct
+@deepseek-ai/dsh-typert-registry,default,typert,direct (alias)
+@deepseek-ai/dsh-api-gateway,TypertGatewayService,typertGateway,direct
+@deepseek-ai/dsh-api-gateway,default,typertGateway,direct (alias)
+@deepseek-ai/dsh-client-ui-conversation,UiConversation,uiConversation,direct
+@deepseek-ai/dsh-client-ui-session,UiSession,uiSession,direct
+@deepseek-ai/dsh-client-ui-workspace,UiWorkspaceService,uiWorkspace,direct
+@deepseek-ai/dsh-user-questions,UserQuestionService,userQuestions,direct
+@deepseek-ai/dsh-user-questions,default,userQuestions,direct (alias)
+@deepseek-ai/dsh-web,WebRuntime,web,direct
+@deepseek-ai/dsh-web,default,web,direct (alias)
+@deepseek-ai/dsh-host-webserver,WebServer,webServer,direct
+@deepseek-ai/dsh-host-webserver,default,webServer,direct (alias)
+@deepseek-ai/dsh-api-terminal-controller,ClientTerminals,webTerminals,direct
+@deepseek-ai/dsh-workflow-ptc,PtcWorkflowEngine,workflowEngine,inherited
+@deepseek-ai/dsh-workflow,WorkflowEngine,workflowEngine,direct
+@deepseek-ai/dsh-workflow,default,workflowEngine,direct (alias)
+@deepseek-ai/dsh-workflow-ptc,default,workflowEngine,inherited (alias)
+@deepseek-ai/dsh-working-directory,WorkingDirectoryService,workingDirectory,direct
+@deepseek-ai/dsh-working-directory,default,workingDirectory,direct (alias)
+@deepseek-ai/dsh-api-workspace-files,WorkspaceFiles,workspaceFiles,direct
+@deepseek-ai/dsh-api-workspace-files,default,workspaceFiles,direct (alias)
+@deepseek-ai/dsh-workspace,WorkspaceRegistry,workspaceRegistry,direct
+@deepseek-ai/dsh-workspace,default,workspaceRegistry,direct (alias)
+@deepseek-ai/dsh-api-workspace-controller,WorkspaceController,workspaces,direct
+@deepseek-ai/dsh-api-workspace-controller,default,workspaces,direct (alias)
+@deepseek-ai/dsh-experimental-worktree,WorktreeService,worktrees,direct
+@deepseek-ai/dsh-experimental-worktree,default,worktrees,direct (alias)

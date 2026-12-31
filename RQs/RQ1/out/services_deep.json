@@ -1,0 +1,8023 @@
+{
+ "use": {
+  "agents": 225,
+  "agentDefaultModel": 61,
+  "sessionPersistence": 60,
+  "llm": 215,
+  "cmdlineArgs": 14,
+  "sessions": 366,
+  "systemPrompt": 252,
+  "subprocess": 69,
+  "locale": 434,
+  "slots": 771,
+  "tools": 563,
+  "webServer": 425,
+  "storageDomain": 40,
+  "inspector": 3,
+  "profileContext": 13,
+  "layout": 58,
+  "remote": 190,
+  "configForms": 78,
+  "jobs": 34,
+  "workspaces": 82,
+  "theme": 48,
+  "settings": 120,
+  "connection": 260,
+  "appReady": 4,
+  "appExit": 15,
+  "uiRenderer": 2,
+  "skills": 140,
+  "shell": 15,
+  "sandboxPolicy": 30,
+  "credentials": 93,
+  "sandbox": 6,
+  "uiConversation": 29,
+  "sessionController": 34,
+  "workingDirectory": 8,
+  "commands": 98,
+  "sidebarRight": 19,
+  "typertGateway": 7,
+  "subagents": 44,
+  "sessionProjections": 40,
+  "schedule": 1,
+  "uiWorkspace": 47,
+  "workspaceRegistry": 77,
+  "userQuestions": 24,
+  "modules": 6,
+  "attachments": 59,
+  "typert": 21,
+  "commandUi": 14,
+  "uiSession": 20,
+  "settingsSchema": 3,
+  "agentPresets": 55,
+  "permissionPresets": 15,
+  "web": 34,
+  "sessionTitle": 20,
+  "fs": 52,
+  "modelDirectories": 19,
+  "shortcuts": 3,
+  "clientModules": 4,
+  "sidebarRightTabs": 22,
+  "conversation": 47,
+  "inputTriggers": 24,
+  "sessionLogDownload": 6,
+  "tokenMeter": 16,
+  "approval": 25,
+  "sessionQuery": 28,
+  "compaction": 4,
+  "agentLoop": 3,
+  "workspaceController": 9,
+  "fileUploads": 1,
+  "workflowEngine": 1,
+  "goals": 1,
+  "ptcRuntime": 2,
+  "agentTeams": 1,
+  "mcpResources": 1,
+  "browserUse": 1,
+  "sessionProjectionCache": 2,
+  "jobController": 1,
+  "configEditor": 1,
+  "workspaceFiles": 2,
+  "shellEnv": 4,
+  "timer": 34,
+  "dynamicCordisRunner": 1,
+  "storage": 4,
+  "fileUpload": 1,
+  "computerUse": 2,
+  "pluginPackages": 1,
+  "dshHomePath": 4,
+  "lsp": 1,
+  "directoryPickerController": 1,
+  "documentPreviews": 1,
+  "remoteAccess": 1,
+  "pluginNavigation": 1,
+  "ssh": 1,
+  "planMode": 1
+ },
+ "use_repos": {
+  "remote": 151,
+  "llm": 191,
+  "slots": 562,
+  "connection": 184,
+  "credentials": 87,
+  "workingDirectory": 6,
+  "systemPrompt": 211,
+  "tools": 451,
+  "sandboxPolicy": 29,
+  "sandbox": 6,
+  "subprocess": 59,
+  "sessionController": 30,
+  "locale": 327,
+  "uiConversation": 29,
+  "skills": 129,
+  "webServer": 306,
+  "workspaceRegistry": 63,
+  "workflowEngine": 1,
+  "storageDomain": 30,
+  "sessionQuery": 28,
+  "sessionPersistence": 57,
+  "workspaces": 71,
+  "sessions": 295,
+  "fs": 50,
+  "sessionProjections": 36,
+  "uiSession": 20,
+  "agents": 195,
+  "commands": 89,
+  "cmdlineArgs": 13,
+  "appExit": 14,
+  "userQuestions": 24,
+  "theme": 42,
+  "settings": 110,
+  "subagents": 43,
+  "uiWorkspace": 45,
+  "agentDefaultModel": 57,
+  "typertGateway": 4,
+  "conversation": 46,
+  "approval": 24,
+  "sessionTitle": 20,
+  "attachments": 58,
+  "typert": 21,
+  "workspaceController": 7,
+  "goals": 1,
+  "agentPresets": 45,
+  "timer": 34,
+  "modelDirectories": 19,
+  "configForms": 55,
+  "tokenMeter": 15,
+  "web": 33,
+  "jobs": 24,
+  "layout": 48,
+  "shell": 15,
+  "compaction": 4,
+  "storage": 4,
+  "shortcuts": 3,
+  "permissionPresets": 14,
+  "profileContext": 13,
+  "workspaceFiles": 2,
+  "computerUse": 2,
+  "inputTriggers": 24,
+  "sessionLogDownload": 6,
+  "sidebarRight": 19,
+  "agentLoop": 3,
+  "sidebarRightTabs": 18,
+  "appReady": 3,
+  "clientModules": 4,
+  "shellEnv": 4,
+  "commandUi": 14,
+  "agentTeams": 1,
+  "browserUse": 1,
+  "mcpResources": 1,
+  "ptcRuntime": 2,
+  "planMode": 1,
+  "modules": 6,
+  "documentPreviews": 1,
+  "sessionProjectionCache": 2,
+  "jobController": 1,
+  "configEditor": 1,
+  "ssh": 1,
+  "fileUploads": 1,
+  "inspector": 1,
+  "uiRenderer": 1,
+  "dshHomePath": 4,
+  "pluginNavigation": 1,
+  "dynamicCordisRunner": 1,
+  "schedule": 1,
+  "fileUpload": 1,
+  "directoryPickerController": 1,
+  "remoteAccess": 1,
+  "settingsSchema": 3,
+  "pluginPackages": 1,
+  "lsp": 1
+ },
+ "members": {
+  "agentDefaultModel": {
+   "currentSelection": 28,
+   "saveSelection": 6,
+   "ts": 1
+  },
+  "agents": {
+   "create": 56,
+   "resume": 36,
+   "get": 103,
+   "list": 46,
+   "withoutInitiator": 8,
+   "roots": 11,
+   "currentInitiator": 4,
+   "withInitiator": 4,
+   "isOwnedBy": 6
+  },
+  "llm": {
+   "listModels": 46,
+   "listProviders": 55,
+   "resolveModelInfo": 53,
+   "registerAdapter": 71,
+   "registerConfigurableProviders": 25,
+   "registerModelDiscovery": 8,
+   "providerRetryPolicy": 2,
+   "stream": 53,
+   "discoverModels": 1,
+   "listConfigurableProviders": 14,
+   "resolveCallConfig": 9,
+   "imageRequestPricing": 3,
+   "emitAdaptersUpdated": 2,
+   "supersedes": 1,
+   "fileRequestText": 2,
+   "prepareCall": 4
+  },
+  "sessions": {
+   "flush": 43,
+   "list": 109,
+   "get": 72,
+   "binding": 36,
+   "create": 19,
+   "retain": 7,
+   "scope": 28,
+   "fork": 14,
+   "open": 29,
+   "openSubagent": 3,
+   "messageProjections": 3,
+   "clear": 3,
+   "refresh": 9,
+   "sessionOf": 6,
+   "retainInfo": 2,
+   "select": 1,
+   "cancel": 1,
+   "complete": 1,
+   "createSession": 1,
+   "fail": 1,
+   "getProjection": 1,
+   "logModelVisible": 1,
+   "recordProgress": 1,
+   "search": 4,
+   "searchResultLimit": 2,
+   "noteAgentPreset": 1,
+   "setSubagentCatalogOpen": 2,
+   "subagentAddress": 5,
+   "prepare": 3,
+   "current": 3,
+   "using": 5,
+   "byId": 1,
+   "ids": 1,
+   "history": 1,
+   "fullHistoryFor": 1,
+   "getRaw": 1,
+   "historyFor": 1,
+   "metricsFor": 1,
+   "recordExchange": 1,
+   "reduce": 1,
+   "set": 1,
+   "sort": 1,
+   "entries": 1,
+   "refreshProjections": 1,
+   "refreshSubagents": 2,
+   "active": 1,
+   "getCurrent": 1
+  },
+  "subprocess": {
+   "resolveExecutable": 12,
+   "spawn": 36,
+   "spawnTerminal": 1
+  },
+  "systemPrompt": {
+   "section": 169,
+   "assemble": 10,
+   "context": 32,
+   "variable": 5,
+   "getSectionOrder": 11,
+   "layers": 1
+  },
+  "tools": {
+   "register": 439,
+   "execute": 17,
+   "schemas": 34,
+   "guard": 37,
+   "restrict": 29,
+   "presentAs": 3,
+   "get": 42,
+   "modeFor": 2,
+   "groups": 1,
+   "presets": 1,
+   "view": 1,
+   "warmup": 1,
+   "resolveExecution": 1
+  },
+  "locale": {
+   "bind": 226,
+   "getLocale": 29,
+   "register": 344,
+   "addLanguage": 9,
+   "subscribe": 50,
+   "getSnapshot": 27,
+   "t": 2,
+   "setLocale": 3,
+   "resolveText": 4,
+   "bilingualCommandMatch": 1,
+   "fallbackChain": 1,
+   "filterCommands": 1,
+   "findTranslationKey": 1,
+   "formatCompactNumber": 1,
+   "formatDate": 1,
+   "formatErrorToast": 1,
+   "formatTokens": 1,
+   "getDshVersion": 1,
+   "humanizeError": 1,
+   "lookup": 1,
+   "openInspector": 1,
+   "plural": 1,
+   "pluralForm": 1,
+   "translate": 1,
+   "translationRegistry": 1
+  },
+  "slots": {
+   "inject": 627,
+   "register": 618,
+   "entries": 26,
+   "provideRoot": 6,
+   "subscribe": 22,
+   "entriesOfSlot": 17,
+   "spec": 8,
+   "getVersion": 5,
+   "onEntryError": 5,
+   "snapshot": 1,
+   "options": 1,
+   "registerFactory": 1,
+   "set": 1
+  },
+  "storageDomain": {
+   "open": 30,
+   "get": 3
+  },
+  "webServer": {
+   "port": 43,
+   "register": 304,
+   "host": 20,
+   "registerUpgrade": 17,
+   "getOrigin": 4,
+   "tapIndex": 21,
+   "registerFallback": 3,
+   "collectIndexInjections": 2,
+   "protocol": 4,
+   "exact": 2,
+   "fallback": 1,
+   "prefixes": 2,
+   "upgrades": 2,
+   "server": 2,
+   "url": 1
+  },
+  "inspector": {
+   "cordis": 3
+  },
+  "layout": {
+   "panelInfo": 5,
+   "selectPanel": 16,
+   "toggleSidebar": 12,
+   "openDetails": 3,
+   "closeRightbar": 1,
+   "openRightbar": 1,
+   "closeDetails": 2,
+   "beginNavigation": 2
+  },
+  "profileContext": {
+   "dir": 1,
+   "name": 4,
+   "packageManager": 1,
+   "home": 5,
+   "startedBundles": 1,
+   "installAnchor": 4
+  },
+  "configForms": {
+   "get": 55,
+   "whileServed": 17,
+   "describe": 7
+  },
+  "connection": {
+   "authenticatedUrl": 10,
+   "requestRejection": 24,
+   "fetch": 19,
+   "rpc": 36,
+   "reconnect": 2,
+   "state": 2,
+   "authorizeIndex": 1,
+   "isLoopback": 2,
+   "trustedHosts": 1,
+   "replaceTrustedHosts": 1,
+   "createPeer": 1,
+   "admit": 1,
+   "generation": 1,
+   "api": 3,
+   "register": 1
+  },
+  "jobs": {
+   "events": 3,
+   "start": 15,
+   "get": 3,
+   "list": 4,
+   "kill": 3,
+   "wait": 1,
+   "attachController": 2,
+   "counts": 1,
+   "onJobDone": 1
+  },
+  "settings": {
+   "update": 22,
+   "describe": 26,
+   "mutate": 15,
+   "installSection": 4,
+   "replace": 6,
+   "register": 22,
+   "writable": 9,
+   "get": 9,
+   "configure": 13,
+   "describeAll": 1,
+   "documentPath": 1,
+   "prepareDocument": 3,
+   "maxPollAttempts": 1,
+   "outputDir": 1,
+   "pollIntervalMs": 1,
+   "section": 1,
+   "hidden": 1,
+   "presets": 1
+  },
+  "theme": {
+   "getTheme": 23,
+   "overrideTokens": 12,
+   "register": 7,
+   "setTheme": 9,
+   "setFontSize": 1
+  },
+  "workspaces": {
+   "list": 28,
+   "create": 12,
+   "archiveSession": 6,
+   "delete": 6,
+   "insertBefore": 3,
+   "insertSessionBefore": 4,
+   "rename": 4,
+   "deleteSession": 1,
+   "unarchiveSession": 2,
+   "pickDirectory": 6,
+   "startSession": 3,
+   "connectWorkspace": 2,
+   "cwdFor": 1,
+   "getNamed": 1,
+   "listIndex": 1,
+   "listNamed": 1,
+   "removeNamed": 1,
+   "saveNamed": 1,
+   "setCwd": 1,
+   "touchNamed": 1,
+   "openPath": 2,
+   "createDirectory": 1,
+   "listDirectory": 2
+  },
+  "skills": {
+   "registerProvider": 58,
+   "get": 12,
+   "list": 11,
+   "register": 46,
+   "snapshot": 5,
+   "layers": 1,
+   "revision": 1
+  },
+  "shell": {
+   "resolve": 7,
+   "run": 6,
+   "sandboxMode": 2,
+   "execute": 5,
+   "start": 1
+  },
+  "credentials": {
+   "describeRecord": 1,
+   "modifyRecord": 3,
+   "readRecord": 3,
+   "deleteRecord": 5,
+   "get": 4,
+   "resolve": 43,
+   "set": 34,
+   "unset": 30,
+   "describe": 18,
+   "yaml": 1
+  },
+  "sandbox": {
+   "confine": 4
+  },
+  "sandboxPolicy": {
+   "resolve": 17,
+   "workspaceRoot": 3,
+   "defaultMode": 1,
+   "overrideOf": 1
+  },
+  "sessionController": {
+   "inspect": 10,
+   "resolveAgent": 15,
+   "create": 15,
+   "list": 7,
+   "page": 4,
+   "projections": 4,
+   "prompt": 10,
+   "selectModel": 12,
+   "rename": 5,
+   "fork": 3,
+   "modelCatalog": 5,
+   "cancel": 5,
+   "control": 1,
+   "follow": 3,
+   "agents": 1
+  },
+  "uiConversation": {
+   "events": 14,
+   "binding": 7,
+   "views": 4,
+   "imageUrl": 1,
+   "peekImageUrl": 1,
+   "userText": 1,
+   "groups": 1
+  },
+  "workingDirectory": {
+   "ensure": 5,
+   "get": 2,
+   "set": 1
+  },
+  "commands": {
+   "register": 69,
+   "execute": 9,
+   "list": 10
+  },
+  "sidebarRight": {
+   "openTab": 10,
+   "isExpanded": 2,
+   "toggleExpanded": 2,
+   "openTabIn": 5,
+   "closeIn": 2,
+   "openTabs": 2,
+   "active": 2,
+   "close": 1,
+   "openResource": 1,
+   "registerCloseHandler": 1,
+   "actionsFor": 1,
+   "mounted": 1,
+   "openResourceIn": 1,
+   "float": 1,
+   "split": 1
+  },
+  "schedule": {
+   "cron": 1,
+   "mode": 1,
+   "timeZone": 1,
+   "triggeredAt": 1
+  },
+  "uiWorkspace": {
+   "openSession": 21,
+   "connectWorkspace": 3,
+   "startSession": 6,
+   "pickDirectory": 4,
+   "archiveSession": 1,
+   "forkSession": 1,
+   "openWorkspace": 1,
+   "sessionIds": 1,
+   "workspaceId": 1
+  },
+  "workspaceRegistry": {
+   "create": 14,
+   "delete": 1,
+   "list": 24,
+   "archivedSessionIds": 10,
+   "resolveByPath": 8,
+   "get": 10,
+   "archiveSession": 7,
+   "add": 1,
+   "register": 1,
+   "pinSession": 1,
+   "pinnedSessionIds": 1,
+   "unpinSession": 1,
+   "headers": 1,
+   "sessionPaths": 1,
+   "state": 1,
+   "enqueueOperation": 1,
+   "requireState": 1,
+   "setState": 1,
+   "unarchiveSession": 1
+  },
+  "userQuestions": {
+   "ask": 11,
+   "registerObserver": 1,
+   "attachWait": 1,
+   "registerProvider": 2
+  },
+  "typert": {
+   "register": 12,
+   "lookups": 2,
+   "remotes": 1
+  },
+  "sessionProjections": {
+   "register": 19,
+   "stateOf": 13,
+   "onChanged": 1,
+   "snapshot": 5,
+   "hydrate": 1
+  },
+  "sessionTitle": {
+   "rename": 6,
+   "get": 8,
+   "register": 1
+  },
+  "web": {
+   "fetch": 6,
+   "registerSearchProvider": 21,
+   "registerFetchProvider": 12,
+   "search": 4,
+   "searchProviders": 1
+  },
+  "sessionPersistence": {
+   "locate": 6,
+   "inspect": 4,
+   "listSnapshots": 2,
+   "readFrom": 1,
+   "open": 11,
+   "stat": 6,
+   "append": 2,
+   "list": 12,
+   "load": 1,
+   "update": 1,
+   "backend": 1,
+   "create": 2,
+   "retirements": 1,
+   "states": 1
+  },
+  "subagents": {
+   "getProvider": 15,
+   "interrupt": 6,
+   "list": 4,
+   "registerContinuableSetup": 1,
+   "sendMessage": 2,
+   "start": 9,
+   "registerProvider": 7,
+   "startActivation": 4,
+   "drainContinuableChildren": 2,
+   "startContinuable": 7,
+   "followup": 2,
+   "listDescendants": 2,
+   "listChildren": 2
+  },
+  "appReady": {
+   "onReady": 1
+  },
+  "sidebarRightTabs": {
+   "register": 17
+  },
+  "sessionLogDownload": {
+   "download": 4
+  },
+  "agentPresets": {
+   "serviceFor": 5,
+   "register": 9,
+   "composedPreset": 18,
+   "mount": 16,
+   "resolve": 5,
+   "list": 6,
+   "acquireScope": 3,
+   "standingKeyFor": 3,
+   "recompose": 1,
+   "read": 2,
+   "readDocument": 2,
+   "roots": 1,
+   "defaultId": 4,
+   "select": 1
+  },
+  "tokenMeter": {
+   "measure": 8,
+   "estimateMessage": 3
+  },
+  "attachments": {
+   "imageLimits": 4,
+   "saveImage": 19,
+   "validateImage": 4,
+   "readImage": 10,
+   "saveImages": 5,
+   "readFileStream": 1
+  },
+  "permissionPresets": {
+   "current": 4,
+   "defaultPreset": 3,
+   "names": 2,
+   "optionOf": 2,
+   "set": 6,
+   "permissionState": 1
+  },
+  "conversation": {
+   "input": 12,
+   "send": 1,
+   "resolveImage": 1
+  },
+  "inputTriggers": {
+   "registerSource": 10,
+   "sessionOf": 3
+  },
+  "fs": {
+   "watch": 1,
+   "readText": 16,
+   "resolve": 28,
+   "writeText": 17,
+   "readBytes": 14,
+   "contains": 7,
+   "processPath": 11,
+   "stat": 21,
+   "listDir": 9,
+   "readByteRange": 2,
+   "streamText": 1,
+   "exists": 1,
+   "mtimeMs": 1,
+   "readFile": 1,
+   "statInfo": 1,
+   "statSize": 1,
+   "lstat": 2,
+   "fileUrl": 1,
+   "sandboxMode": 5,
+   "appendLine": 1,
+   "includes": 1
+  },
+  "sessionQuery": {
+   "readSession": 13,
+   "observeSession": 5,
+   "readSurface": 3,
+   "readEvent": 1,
+   "listSessions": 7,
+   "filterSessions": 1,
+   "readTitleSnapshots": 3,
+   "traceSession": 1,
+   "readTitleSnapshot": 1
+  },
+  "approval": {
+   "setPolicy": 5,
+   "config": 3,
+   "overrideOf": 3,
+   "request": 5
+  },
+  "uiSession": {
+   "adapter": 3,
+   "registerPendingInteraction": 1,
+   "sessionStatus": 5,
+   "sessions": 1
+  },
+  "workflowEngine": {
+   "start": 1
+  },
+  "goals": {
+   "create": 1,
+   "get": 1
+  },
+  "workspaceController": {
+   "create": 3,
+   "rename": 2
+  },
+  "agentTeams": {
+   "tryMembership": 1
+  },
+  "browserUse": {
+   "register": 1
+  },
+  "compaction": {
+   "compactNow": 1
+  },
+  "configEditor": {
+   "configuration": 1
+  },
+  "typertGateway": {
+   "invoke": 1
+  },
+  "modelDirectories": {
+   "directoryFor": 8
+  },
+  "shellEnv": {
+   "register": 2,
+   "collect": 1
+  },
+  "cmdlineArgs": {
+   "get": 1
+  },
+  "dynamicCordisRunner": {
+   "inspectPackage": 1
+  },
+  "storage": {
+   "backend": 2,
+   "form": 1
+  },
+  "sessionProjectionCache": {
+   "write": 1
+  },
+  "computerUse": {
+   "health": 1,
+   "openPermissionSettings": 1,
+   "status": 1,
+   "register": 1
+  },
+  "clientModules": {
+   "graph": 1,
+   "onGraphChanged": 1
+  },
+  "pluginPackages": {
+   "replace": 1
+  },
+  "workspaceFiles": {
+   "stat": 1
+  },
+  "commandUi": {
+   "decorate": 2,
+   "register": 2
+  },
+  "timer": {
+   "timeout": 3,
+   "interval": 3,
+   "setTimeout": 1
+  },
+  "dshHomePath": {
+   "bind": 1
+  },
+  "documentPreviews": {
+   "register": 1
+  },
+  "agentLoop": {
+   "createAgent": 2
+  },
+  "ssh": {
+   "cwd": 1,
+   "endpoint": 1,
+   "exec": 1,
+   "getRemoteEnvironment": 1,
+   "getSftp": 1
+  },
+  "planMode": {
+   "set": 1
+  },
+  "accountController": {},
+  "appExit": {},
+  "authorization": {},
+  "chatFileMentions": {},
+  "claudeCodeMods": {},
+  "cordisInspect": {},
+  "cotTranslation": {},
+  "credentialsController": {},
+  "deepseekAccount": {},
+  "deepseekLlmApiExtensions": {},
+  "directoryPicker": {},
+  "directoryPickerController": {},
+  "feedbackUi": {},
+  "fileReferences": {},
+  "fileUpload": {},
+  "fileUploads": {},
+  "hmr": {},
+  "jobController": {},
+  "lsp": {},
+  "mcpResources": {},
+  "messageFeedback": {},
+  "modules": {},
+  "officeToPdf": {},
+  "otel": {},
+  "pluginInventory": {},
+  "pluginManager": {},
+  "pluginMarket": {},
+  "pluginNavigation": {},
+  "pluginRegistryProbe": {},
+  "productAnalytics": {},
+  "productTelemetry": {},
+  "ptcRuntime": {},
+  "remote": {},
+  "remoteAccess": {},
+  "resources": {},
+  "sessionFeedback": {},
+  "sessionFileReferences": {},
+  "sessionReferenceResolver": {},
+  "sessionSkillCatalog": {},
+  "sessionTelemetry": {},
+  "settingsController": {},
+  "settingsSchema": {},
+  "shortcuts": {},
+  "speechController": {},
+  "speechToText": {},
+  "spillStore": {},
+  "subagentModelSelection": {},
+  "terminalController": {},
+  "terminals": {},
+  "toolResultPruner": {},
+  "translator": {},
+  "uiRenderer": {},
+  "userQuestionPanels": {},
+  "webApp": {},
+  "webTerminals": {},
+  "webhookRuntime": {},
+  "workspaceChanges": {},
+  "worktrees": {}
+ },
+ "public": {
+  "agentDefaultModel": [
+   "currentSelection",
+   "saveSelection"
+  ],
+  "agentLoop": [
+   "config",
+   "create",
+   "createAgent",
+   "inject",
+   "resume"
+  ],
+  "agentPresets": [
+   "acquireScope",
+   "composeFrom",
+   "composedPreset",
+   "compositionInventory",
+   "defaultId",
+   "inject",
+   "inspectCompositions",
+   "list",
+   "mount",
+   "readDocument",
+   "recompose",
+   "register",
+   "remoteExportList",
+   "resolve",
+   "select",
+   "serviceFor",
+   "typertRemote"
+  ],
+  "agentTeams": [
+   "createTask",
+   "getTask",
+   "inject",
+   "interrupt",
+   "listMembers",
+   "listTasks",
+   "membership",
+   "sendMessage",
+   "spawnTeammate",
+   "tryMembership",
+   "updateTask",
+   "waitForChange"
+  ],
+  "agents": [
+   "announce",
+   "create",
+   "currentInitiator",
+   "enter",
+   "get",
+   "isOwnedBy",
+   "list",
+   "register",
+   "requireInitiator",
+   "resume",
+   "roots",
+   "setFactory",
+   "withInitiator",
+   "withoutInitiator"
+  ],
+  "appReady": [
+   "onReady"
+  ],
+  "approval": [
+   "overrideOf",
+   "request",
+   "setPolicy"
+  ],
+  "attachments": [
+   "admitEncodedFile",
+   "admitPromptContent",
+   "fileHostPath",
+   "imageHostPath",
+   "imageLimits",
+   "isAttachmentError",
+   "readImage",
+   "readImageRequest",
+   "saveFile",
+   "saveFileStream",
+   "saveImage",
+   "saveImages",
+   "validateImage"
+  ],
+  "authorization": [
+   "begin",
+   "cancel",
+   "describe",
+   "inject",
+   "list",
+   "registerFlow"
+  ],
+  "browserUse": [
+   "providerName",
+   "register"
+  ],
+  "chatFileMentions": [
+   "forClosing"
+  ],
+  "claudeCodeMods": [
+   "add",
+   "inject",
+   "mods",
+   "pressBand",
+   "typertRemote",
+   "watchBand"
+  ],
+  "clientModules": [
+   "artifactBaseline",
+   "clientPath",
+   "fetchBundle",
+   "graph",
+   "inject",
+   "onGraphChanged",
+   "onRebuilt",
+   "rebuilt"
+  ],
+  "cmdlineArgs": [
+   "get"
+  ],
+  "commandUi": [
+   "decorate",
+   "dismiss",
+   "inject",
+   "popupFor",
+   "register"
+  ],
+  "commands": [
+   "execute",
+   "find",
+   "list",
+   "register",
+   "registerFileReceiptResolver",
+   "typertRemote"
+  ],
+  "compaction": [
+   "compactIfNeeded",
+   "compactNow",
+   "compactRegion"
+  ],
+  "computerUse": [
+   "providerName",
+   "register"
+  ],
+  "configEditor": [
+   "configuration",
+   "documentPath",
+   "edit",
+   "entries",
+   "inject"
+  ],
+  "configForms": [
+   "describe",
+   "developerTools",
+   "get",
+   "whileServed"
+  ],
+  "connection": [
+   "admit",
+   "admitConnection",
+   "allowsRemoteAuthorities",
+   "authenticatedUrl",
+   "authorizeIndex",
+   "browserPeer",
+   "createPeer",
+   "createSharedFetchHandler",
+   "fetch",
+   "requestRejection",
+   "rpc"
+  ],
+  "conversation": [
+   "blocks",
+   "cancel",
+   "input",
+   "loadOlder",
+   "send",
+   "updateQueue"
+  ],
+  "cordisInspect": [
+   "close",
+   "list",
+   "publish",
+   "query",
+   "register",
+   "resolveClientQuery",
+   "syncClientManifest"
+  ],
+  "cotTranslation": [
+   "inject",
+   "limits",
+   "translate",
+   "typertRemote"
+  ],
+  "credentials": [
+   "deleteRecord",
+   "describe",
+   "describeRecord",
+   "listRecords",
+   "modifyRecord",
+   "readRecord",
+   "resolve",
+   "set",
+   "unset"
+  ],
+  "credentialsController": [
+   "describe",
+   "set",
+   "typertRemote",
+   "unset"
+  ],
+  "deepseekAccount": [
+   "ackBonusNotified",
+   "cancelSignIn",
+   "getBalance",
+   "getDeviceIdentity",
+   "getPlatformSession",
+   "getProfile",
+   "getState",
+   "getUnnotifiedBonuses",
+   "rejectToken",
+   "resolveToken",
+   "signOut",
+   "startSignIn",
+   "watch"
+  ],
+  "deepseekLlmApiExtensions": [
+   "prepare",
+   "register"
+  ],
+  "directoryPicker": [
+   "capability"
+  ],
+  "directoryPickerController": [
+   "createDirectory",
+   "inject",
+   "list",
+   "pick",
+   "typertRemote"
+  ],
+  "documentPreviews": [
+   "candidates",
+   "getSnapshot",
+   "register",
+   "subscribe"
+  ],
+  "dynamicCordisRunner": [
+   "activeRuns",
+   "approve",
+   "decline",
+   "define",
+   "getClientCode",
+   "getSnapshot",
+   "inject",
+   "inspectPackage",
+   "inspectPlugin",
+   "inventory",
+   "invoke",
+   "isLoaded",
+   "lastRunError",
+   "listPlugins",
+   "reconcileApprovals",
+   "reference",
+   "renderFailures",
+   "reportClientGuardFailure",
+   "reportRenderFailure",
+   "resolveInspectQuery",
+   "resolveRequestRun",
+   "run",
+   "runHostHalf",
+   "settleUserRun",
+   "snapshot",
+   "startUserRun",
+   "stop",
+   "stopFromPanel",
+   "subscribe",
+   "syncInspectManifest",
+   "typertRemote",
+   "undefine",
+   "undefineFromPanel"
+  ],
+  "feedbackUi": [
+   "openSession"
+  ],
+  "fileReferences": [
+   "list"
+  ],
+  "fileUpload": [
+   "upload"
+  ],
+  "fileUploads": [
+   "bindPrompt",
+   "inject",
+   "registerAgentResolver",
+   "resolve",
+   "retirePrompt",
+   "typertRemote",
+   "upload",
+   "uploadStream"
+  ],
+  "fs": [
+   "contains",
+   "editText",
+   "fileUrl",
+   "listDir",
+   "lstat",
+   "processPath",
+   "processPathFromHostPath",
+   "readByteRange",
+   "readBytes",
+   "readText",
+   "resolve",
+   "sandboxMode",
+   "stat",
+   "streamText",
+   "watch",
+   "writeText"
+  ],
+  "goals": [
+   "block",
+   "clear",
+   "complete",
+   "create",
+   "disarm",
+   "edit",
+   "get",
+   "inject",
+   "pause",
+   "remoteExportCreate",
+   "resume",
+   "typertRemote"
+  ],
+  "hmr": [
+   "baseDir",
+   "getLinked",
+   "getOuterStack",
+   "reconcileProfile",
+   "runExclusive",
+   "watchConfig"
+  ],
+  "inputTriggers": [
+   "registerSource",
+   "sessionOf"
+  ],
+  "inspector": [
+   "cordis",
+   "publish"
+  ],
+  "invocation": [
+   "peer",
+   "request",
+   "service",
+   "signal",
+   "uplink",
+   "uplinkWindow"
+  ],
+  "jobController": [
+   "follow",
+   "inject",
+   "kill",
+   "list",
+   "typertRemote"
+  ],
+  "jobs": [
+   "attachController",
+   "events",
+   "get",
+   "kill",
+   "list",
+   "observe",
+   "read",
+   "readAt",
+   "remove",
+   "start",
+   "state",
+   "wait",
+   "watchRows"
+  ],
+  "launchEnvironment": [
+   "get",
+   "getFrom"
+  ],
+  "layout": [
+   "beginNavigation",
+   "closeRightbar",
+   "openRightbar",
+   "panelInfo",
+   "selectPanel",
+   "toggleSidebar"
+  ],
+  "llm": [
+   "discoverModels",
+   "fileRequestText",
+   "imageRequestPricing",
+   "imageRequestTarget",
+   "listConfigurableProviders",
+   "listModels",
+   "listProviders",
+   "prepareCall",
+   "providerRetryPolicy",
+   "registerAdapter",
+   "registerConfigurableProviders",
+   "registerModelDiscovery",
+   "remoteDiscoverModels",
+   "resolveCallConfig",
+   "resolveModelInfo",
+   "stream",
+   "typertRemote"
+  ],
+  "locale": [
+   "addLanguage",
+   "bind",
+   "getLocale",
+   "getSnapshot",
+   "register",
+   "resolveText",
+   "setLocale",
+   "subscribe"
+  ],
+  "lsp": [
+   "query",
+   "registerProvider"
+  ],
+  "mcpResources": [
+   "inject",
+   "register"
+  ],
+  "messageFeedback": [
+   "delete",
+   "inject",
+   "list",
+   "put",
+   "typertRemote"
+  ],
+  "modelDirectories": [
+   "directoryFor",
+   "inject"
+  ],
+  "modules": [
+   "entries",
+   "import",
+   "importError",
+   "invalidate",
+   "loadCache",
+   "manifest",
+   "prefetch",
+   "version"
+  ],
+  "officeToPdf": [
+   "convert",
+   "generation",
+   "getGeneration",
+   "render",
+   "typertRemote"
+  ],
+  "otel": [
+   "createEventReporter",
+   "createSessionLogReporter"
+  ],
+  "permissionPresets": [
+   "catalog",
+   "current",
+   "defaultPreset",
+   "inject",
+   "names",
+   "optionOf",
+   "registerAuto",
+   "resolve",
+   "set",
+   "typertRemote"
+  ],
+  "planMode": [
+   "get",
+   "inject",
+   "set"
+  ],
+  "pluginManager": [
+   "cancelInstall",
+   "inject",
+   "inspect",
+   "installBundle",
+   "listBundles",
+   "listPlugins",
+   "listVersionExemptions",
+   "registries",
+   "removeBundle",
+   "setBundleEnabled",
+   "setPluginEnabled",
+   "setVersionExemption",
+   "typertRemote",
+   "waitForInstall"
+  ],
+  "pluginMarket": [
+   "entry",
+   "inject",
+   "listIndexes",
+   "search",
+   "setIndexes",
+   "typertRemote"
+  ],
+  "pluginPackages": [
+   "metaOf",
+   "packageOf",
+   "refresh",
+   "replace",
+   "resolution"
+  ],
+  "pluginRegistryProbe": [
+   "fastest",
+   "typertRemote"
+  ],
+  "productAnalytics": [
+   "enabled",
+   "inject",
+   "report",
+   "track",
+   "typertRemote"
+  ],
+  "profileContext": [
+   "cwd",
+   "dir",
+   "home",
+   "installAnchor",
+   "name",
+   "overlays",
+   "packageManager",
+   "patchPath",
+   "startedBundles",
+   "telemetryDisabledEnv"
+  ],
+  "ptcRuntime": [
+   "executionInstructions",
+   "isolation",
+   "language",
+   "programFormat",
+   "release",
+   "resolve",
+   "run",
+   "sandboxMode",
+   "timeout"
+  ],
+  "remoteAccess": [
+   "allows",
+   "decide",
+   "invalidate",
+   "snapshotFor",
+   "source",
+   "typertRemote"
+  ],
+  "resources": [
+   "pin",
+   "register",
+   "source"
+  ],
+  "sandbox": [
+   "confine"
+  ],
+  "sandboxPolicy": [
+   "defaultMode",
+   "inject",
+   "overrideOf",
+   "resolve",
+   "workspaceRoot"
+  ],
+  "schedule": [
+   "catalog",
+   "create",
+   "delete",
+   "history",
+   "inject",
+   "list",
+   "typertRemote",
+   "update"
+  ],
+  "sessionController": [
+   "attachment",
+   "canOpenWorkspacePath",
+   "cancel",
+   "create",
+   "follow",
+   "fork",
+   "initializeDefaultModel",
+   "inject",
+   "inspect",
+   "list",
+   "modelCatalog",
+   "openWorkspacePath",
+   "page",
+   "projections",
+   "prompt",
+   "rename",
+   "resolveAgent",
+   "search",
+   "selectModel",
+   "typertRemote",
+   "updateQueue",
+   "workspaceDesktop",
+   "workspacePathApplications"
+  ],
+  "sessionFeedback": [
+   "inject",
+   "record",
+   "typertRemote"
+  ],
+  "sessionFileReferences": [
+   "inject",
+   "list",
+   "typertRemote"
+  ],
+  "sessionLogDownload": [
+   "dismiss",
+   "dispose",
+   "download",
+   "store"
+  ],
+  "sessionPersistence": [
+   "create",
+   "flush",
+   "identity",
+   "list",
+   "open",
+   "stat"
+  ],
+  "sessionProjectionCache": [
+   "cachedPredecessorTitle",
+   "cachedSnapshot",
+   "coldSnapshot",
+   "hydratePrepared",
+   "inject",
+   "write"
+  ],
+  "sessionProjections": [
+   "cachedSnapshot",
+   "checkpoint",
+   "hydrate",
+   "onChanged",
+   "register",
+   "restore",
+   "restoreFloor",
+   "snapshot",
+   "stateOf",
+   "viewCheckpoint"
+  ],
+  "sessionQuery": [
+   "filterEvents",
+   "filterSessions",
+   "inject",
+   "listEvents",
+   "listSessions",
+   "observeSession",
+   "readEvent",
+   "readSession",
+   "readSurface",
+   "readTitle",
+   "readTitleSnapshot",
+   "readTitleSnapshots",
+   "searchEvents",
+   "searchSessions",
+   "traceEvent",
+   "traceSession"
+  ],
+  "sessionReferenceResolver": [
+   "inject",
+   "listCandidates",
+   "prepare",
+   "remoteExportCandidates",
+   "typertRemote"
+  ],
+  "sessionSkillCatalog": [
+   "inject",
+   "list",
+   "typertRemote"
+  ],
+  "sessionTelemetry": [
+   "emit",
+   "flush",
+   "sharing",
+   "shutdown"
+  ],
+  "sessionTitle": [
+   "get",
+   "inject",
+   "refresh",
+   "register",
+   "rename"
+  ],
+  "sessions": [
+   "announce",
+   "binding",
+   "create",
+   "enter",
+   "flush",
+   "fork",
+   "get",
+   "list",
+   "messageProjections",
+   "prepare",
+   "refresh",
+   "refreshProjections",
+   "registerMessageProjection",
+   "retain",
+   "retainInfo",
+   "scope",
+   "scopeOf",
+   "search",
+   "searchResultLimit",
+   "sessionOf",
+   "subagentAddress",
+   "using"
+  ],
+  "settings": [
+   "configure",
+   "describe",
+   "documentPath",
+   "inject",
+   "mutate",
+   "prepareDocument",
+   "replace",
+   "update",
+   "writable"
+  ],
+  "settingsController": [
+   "describe",
+   "mutate",
+   "openSettingsDocument",
+   "replace",
+   "typertRemote",
+   "update"
+  ],
+  "settingsSchema": [
+   "deletePath",
+   "getPath",
+   "hasPath",
+   "nodeAtPath",
+   "rehydrate",
+   "setPath",
+   "validate"
+  ],
+  "shell": [
+   "execute",
+   "resolve",
+   "sandboxMode"
+  ],
+  "shellEnv": [
+   "collect",
+   "list",
+   "register"
+  ],
+  "shortcuts": [
+   "catalog",
+   "closeWindow",
+   "config",
+   "describeBinding",
+   "edit",
+   "fixedCatalog",
+   "observeFixedInput",
+   "platform",
+   "recording",
+   "register",
+   "registerFixed",
+   "runtime",
+   "stopSequenceMs"
+  ],
+  "sidebarRight": [
+   "active",
+   "canCloseTarget",
+   "close",
+   "closeIn",
+   "closeTarget",
+   "commandTarget",
+   "dock",
+   "float",
+   "focus",
+   "focusedTarget",
+   "isExpanded",
+   "isTargetCurrent",
+   "mounted",
+   "openResource",
+   "openResourceIn",
+   "openTab",
+   "openTabFromTarget",
+   "openTabIn",
+   "openTabs",
+   "registerCloseHandler",
+   "split",
+   "splitBlock",
+   "tabDomain",
+   "tabsIn",
+   "toggleExpanded",
+   "toggleFullscreen"
+  ],
+  "sidebarRightTabs": [
+   "candidates",
+   "claim",
+   "entries",
+   "get",
+   "guide",
+   "register",
+   "subscribe"
+  ],
+  "skills": [
+   "get",
+   "list",
+   "register",
+   "registerProvider",
+   "snapshot"
+  ],
+  "slots": [
+   "bindStoreScope",
+   "entries",
+   "entriesOfSlot",
+   "getVersion",
+   "inject",
+   "install",
+   "installLocale",
+   "installScope",
+   "onEntryError",
+   "provideRoot",
+   "register",
+   "registerFactory",
+   "renderSlot",
+   "snapshot",
+   "spec",
+   "subscribe"
+  ],
+  "speechController": [
+   "cancelPreparation",
+   "catalog",
+   "configure",
+   "inject",
+   "prepare",
+   "transcribe",
+   "typertRemote"
+  ],
+  "speechToText": [
+   "cancelPreparation",
+   "configure",
+   "listProviders",
+   "prepare",
+   "register",
+   "resolve",
+   "snapshot",
+   "transcribe"
+  ],
+  "spillStore": [
+   "saveText"
+  ],
+  "storage": [
+   "backend",
+   "domain",
+   "form",
+   "mount"
+  ],
+  "storageDomain": [
+   "closeAll",
+   "get",
+   "open"
+  ],
+  "subagentModelSelection": [
+   "current"
+  ],
+  "subagents": [
+   "drainChildren",
+   "drainDescendants",
+   "getProvider",
+   "inject",
+   "interrupt",
+   "interruptByParent",
+   "list",
+   "listChildren",
+   "listDescendants",
+   "prompt",
+   "registerProvider",
+   "resolveMaxDepth",
+   "sendMessage",
+   "startActivation",
+   "typertRemote",
+   "waitForChildren"
+  ],
+  "subprocess": [
+   "resolveExecutable",
+   "spawn",
+   "spawnTerminal",
+   "terminalEnvironment"
+  ],
+  "systemPrompt": [
+   "assemble",
+   "context",
+   "getContextOrder",
+   "getSectionOrder",
+   "refreshContext",
+   "section",
+   "suppressRuntimeContext",
+   "tools",
+   "variable"
+  ],
+  "terminalController": [
+   "attach",
+   "close",
+   "create",
+   "environment",
+   "inject",
+   "list",
+   "rename",
+   "retain",
+   "shells",
+   "typertRemote"
+  ],
+  "terminals": [
+   "hasOwnerActivity",
+   "kill",
+   "list",
+   "listBackends",
+   "read",
+   "registerBackend",
+   "signal",
+   "spawn",
+   "startSend"
+  ],
+  "theme": [
+   "exportInspectTokens",
+   "getTheme",
+   "overrideTokens",
+   "register",
+   "setFontFamily",
+   "setFontSize",
+   "setTheme"
+  ],
+  "tokenMeter": [
+   "estimateMessage",
+   "inject",
+   "measure"
+  ],
+  "toolResultPruner": [
+   "config",
+   "inject",
+   "measureContent",
+   "pruneContent",
+   "pruneSession"
+  ],
+  "tools": [
+   "execute",
+   "executionMode",
+   "get",
+   "guard",
+   "inject",
+   "presentAs",
+   "register",
+   "restrict",
+   "schemas"
+  ],
+  "translator": [
+   "availableProviders",
+   "maxTextChars",
+   "resolve",
+   "translate"
+  ],
+  "typert": [
+   "contexts",
+   "get",
+   "getPackage",
+   "list",
+   "listPackages",
+   "local",
+   "lookups",
+   "register",
+   "remotes",
+   "resolve",
+   "resources",
+   "toJSONSchema"
+  ],
+  "typertGateway": [
+   "hasLiveClient",
+   "invoke",
+   "registerRemoteEvents",
+   "stream",
+   "wireStream"
+  ],
+  "uiConversation": [
+   "binding",
+   "events",
+   "groups",
+   "imageUrl",
+   "inspectRequestPrompt",
+   "inspectSystemPrompt",
+   "peekImageUrl",
+   "seedImageUrl",
+   "userText",
+   "views"
+  ],
+  "uiRenderer": [
+   "mount"
+  ],
+  "uiSession": [
+   "adapter",
+   "bindingSource",
+   "provide",
+   "registerPendingInteraction",
+   "sessionStatus"
+  ],
+  "uiWorkspace": [
+   "archiveSession",
+   "connectWorkspace",
+   "createDirectory",
+   "forkSession",
+   "listDirectory",
+   "openSession",
+   "openWorkspace",
+   "pickDirectory",
+   "pinSession",
+   "startSession",
+   "unarchiveSession",
+   "unpinSession"
+  ],
+  "userQuestionPanels": [
+   "reveal",
+   "review"
+  ],
+  "userQuestions": [
+   "answer",
+   "ask",
+   "askTimed",
+   "typertRemote"
+  ],
+  "web": [
+   "fetch",
+   "registerFetchProvider",
+   "registerSearchProvider",
+   "search"
+  ],
+  "webApp": [
+   "getAdvertisedUrl"
+  ],
+  "webServer": [
+   "applyIndexTaps",
+   "collectIndexInjections",
+   "getOrigin",
+   "host",
+   "port",
+   "protocol",
+   "register",
+   "registerFallback",
+   "registerUpgrade",
+   "renderIndex",
+   "tapIndex"
+  ],
+  "webTerminals": [
+   "close",
+   "closeFailures",
+   "launchShells",
+   "recover",
+   "retainTabs",
+   "retryClose",
+   "selectShell",
+   "view"
+  ],
+  "webhookRuntime": [
+   "dispatch",
+   "inject",
+   "register"
+  ],
+  "workflowEngine": [
+   "start"
+  ],
+  "workingDirectory": [
+   "defaultDirectory",
+   "ensure",
+   "get",
+   "inject",
+   "set"
+  ],
+  "workspaceChanges": [
+   "diff",
+   "summary"
+  ],
+  "workspaceController": [
+   "archiveSession",
+   "create",
+   "delete",
+   "initializeDefault",
+   "inject",
+   "insertBefore",
+   "insertSessionBefore",
+   "list",
+   "pinSession",
+   "rename",
+   "typertRemote",
+   "unarchiveSession",
+   "unpinSession"
+  ],
+  "workspaceFiles": [
+   "changes",
+   "inject",
+   "list",
+   "read",
+   "readBytes",
+   "stat",
+   "typertRemote"
+  ],
+  "workspaceRegistry": [
+   "archiveSession",
+   "archivedSessionIds",
+   "create",
+   "delete",
+   "get",
+   "initializeDefault",
+   "inject",
+   "insertBefore",
+   "list",
+   "pinSession",
+   "pinnedSessionIds",
+   "resolveByPath",
+   "unarchiveSession",
+   "unpinSession"
+  ],
+  "workspaces": [
+   "archiveSession",
+   "create",
+   "delete",
+   "initializeDefault",
+   "insertBefore",
+   "insertSessionBefore",
+   "list",
+   "pinSession",
+   "rename",
+   "unarchiveSession",
+   "unpinSession"
+  ],
+  "worktrees": [
+   "create",
+   "inject"
+  ],
+  "accountController": [],
+  "appExit": [],
+  "dshHomePath": [],
+  "pluginInventory": [],
+  "pluginNavigation": [],
+  "productTelemetry": [],
+  "remote": [],
+  "ssh": [],
+  "timer": []
+ },
+ "remote": {
+  "pluginManager": 3,
+  "pluginMarket": 3,
+  "skillhub": 1,
+  "opsSettings": 1,
+  "agentPresets": 2,
+  "session": 10,
+  "settings": 7,
+  "graphMemoryPro": 1,
+  "directoryPicker": 2,
+  "llm": 3,
+  "pluginInventory": 3,
+  "credentials": 10,
+  "commands": 9,
+  "messageFeedback": 1,
+  "permissionPresets": 1,
+  "workspace": 1,
+  "opencodeGoAccounts": 1,
+  "opencodeGoModels": 1,
+  "opencodeGoUsage": 1,
+  "goals": 1,
+  "agentTeam": 1,
+  "eleckoiAgentPresets": 1,
+  "eleckoiAuthorFrontends": 1,
+  "zotero": 1,
+  "account": 1,
+  "whalePet": 1,
+  "fileReferences": 2,
+  "costMeter": 1,
+  "sessionReferenceResolver": 1,
+  "skills": 1,
+  "visionaryDashboard": 1,
+  "browserTabs": 1,
+  "dshAcp": 1,
+  "openbknBusinessContext": 1,
+  "openbknConfiguration": 1,
+  "openbknDiagnostics": 1
+ },
+ "own": {
+  "desktopActions": [
+   "anywhere-labs/dsh-desktop:dsh-desktop-next",
+   "anywhere-labs/dsh-desktop:dsh-plugin-desktop",
+   "anywhere-labs/dsh-desktop:dsh-plugin-desktop-beta"
+  ],
+  "desktopProfiles": [
+   "anywhere-labs/dsh-desktop:dsh-desktop-next",
+   "anywhere-labs/dsh-desktop:dsh-plugin-desktop",
+   "anywhere-labs/dsh-desktop:dsh-plugin-desktop-beta",
+   "vibeinging/dsh-desktop:packages/dsh-desktop-profile-host"
+  ],
+  "desktopPermissions": [
+   "anywhere-labs/dsh-desktop:dsh-desktop-next"
+  ],
+  "desktopPnpm": [
+   "anywhere-labs/dsh-desktop:dsh-desktop-next",
+   "anywhere-labs/dsh-desktop:dsh-plugin-desktop",
+   "anywhere-labs/dsh-desktop:dsh-plugin-desktop-beta",
+   "vibeinging/dsh-desktop:packages/dsh-desktop-profile-host"
+  ],
+  "desktopLanHttps": [
+   "anywhere-labs/dsh-desktop:dsh-plugin-desktop",
+   "anywhere-labs/dsh-desktop:dsh-plugin-desktop-beta"
+  ],
+  "desktopPlugins": [
+   "anywhere-labs/dsh-desktop:dsh-plugin-desktop",
+   "anywhere-labs/dsh-desktop:dsh-plugin-desktop-beta"
+  ],
+  "desktopRuntime": [
+   "anywhere-labs/dsh-desktop:dsh-plugin-desktop",
+   "anywhere-labs/dsh-desktop:dsh-plugin-desktop-beta"
+  ],
+  "desktopPnpmBootstrap": [
+   "anywhere-labs/dsh-desktop:dsh-plugin-desktop",
+   "anywhere-labs/dsh-desktop:dsh-plugin-desktop-beta"
+  ],
+  "desktopWindow": [
+   "anywhere-labs/dsh-desktop:dsh-plugin-desktop",
+   "anywhere-labs/dsh-desktop:dsh-plugin-desktop-beta"
+  ],
+  "desktopBrowserAccess": [
+   "anywhere-labs/dsh-desktop:dsh-plugin-desktop",
+   "anywhere-labs/dsh-desktop:dsh-plugin-desktop-beta"
+  ],
+  "desktopSettingsController": [
+   "anywhere-labs/dsh-desktop:dsh-plugin-desktop",
+   "anywhere-labs/dsh-desktop:dsh-plugin-desktop-beta"
+  ],
+  "officeModes": [
+   "dataelement/dsh-desktop:packages/ppt-runtime/core"
+  ],
+  "webUiSettings": [
+   "zhu1090093659/dsh-web:packages/dsh-web-settings"
+  ],
+  "loopxBootstrap": [
+   "loopx-project/loopx:packages/dsh-loopx-plugin"
+  ],
+  "betterSidebar": [
+   "jo32/DeepDeck:plugins/browser",
+   "newbieYi/dsh-dify-builder:packages/dsh-dify-sidebar",
+   "omdsh-dev/DSH-better-sidebar:."
+  ],
+  "opsSettings": [
+   "T-Auto/dsh-ops:."
+  ],
+  "mirage": [
+   "strukto-ai/mirage:typescript/packages/dsh"
+  ],
+  "remeMemory": [
+   "agentscope-ai/ReMe:integrations/dsh"
+  ],
+  "remeStatus": [
+   "agentscope-ai/ReMe:integrations/dsh"
+  ],
+  "petApi7340": [
+   "PC2005-cloud/dsh-pet:dsh-pet"
+  ],
+  "nanomuseCloud": [
+   "nano-muse/nanoMuse:harness/dsh-nanomuse"
+  ],
+  "nanomuseConnectors": [
+   "nano-muse/nanoMuse:harness/dsh-nanomuse"
+  ],
+  "nanomuseRooms": [
+   "nano-muse/nanoMuse:harness/dsh-nanomuse"
+  ],
+  "workspaceEvents": [
+   "dream-num/univer-workspace:apps/agent"
+  ],
+  "workspaceAuth": [
+   "dream-num/univer-workspace:apps/agent"
+  ],
+  "workspaceRuntime": [
+   "dream-num/univer-workspace:apps/agent"
+  ],
+  "univerWorkspace": [
+   "dream-num/univer-workspace:packages/dsh-univer-workspace-plugin"
+  ],
+  "workspaceSessionContext": [
+   "dream-num/univer-workspace:packages/dsh-univer-workspace-plugin"
+  ],
+  "agentsAnywhereConnector": [
+   "anywhere-labs/Agents-Anywhere:dsh-bridge"
+  ],
+  "agentsAnywhereBridge": [
+   "anywhere-labs/Agents-Anywhere:_deprecated/dsh-bridge-before-gateway"
+  ],
+  "redteam": [
+   "Jueze-2019/dsh-redteam-mode:packages/redteam-bundle",
+   "luowang-ui/dsh-purge-plus:.",
+   "mmparko/dsh-purge:."
+  ],
+  "redteamMode": [
+   "Jueze-2019/dsh-redteam-mode:packages/redteam-bundle",
+   "luowang-ui/dsh-purge-plus:.",
+   "mmparko/dsh-purge:."
+  ],
+  "tavernSessionSignals": [
+   "flizzywine/dsh-tavern:tavern-plugin",
+   "flizzywine/dsh-tavern:tavern-plugin/packages/dsh-tavern-remote"
+  ],
+  "tavernSignalRemote": [
+   "flizzywine/dsh-tavern:tavern-plugin/packages/dsh-tavern-remote"
+  ],
+  "tavern": [
+   "flizzywine/dsh-tavern:tavern-plugin"
+  ],
+  "dscodeRemote": [
+   "qiz029/dscode:packages/tui"
+  ],
+  "weworkSecureStorage": [
+   "wecode-ai/Wegent:wework/dsh/secure-storage"
+  ],
+  "wework": [
+   "wecode-ai/Wegent:wework/dsh/app-wework"
+  ],
+  "weworkBrowser": [
+   "wecode-ai/Wegent:wework/dsh/browser-runtime"
+  ],
+  "weworkPluginRuntime": [
+   "wecode-ai/Wegent:wework/dsh/plugin-runtime"
+  ],
+  "weworkDesktop": [
+   "wecode-ai/Wegent:wework/dsh/electron-host"
+  ],
+  "weworkTranscriptSync": [
+   "wecode-ai/Wegent:wework/dsh/transcript-sync"
+  ],
+  "weworkTranscriptSource": [
+   "wecode-ai/Wegent:wework/dsh/executor-runtime"
+  ],
+  "weworkTranscriptTarget": [
+   "wecode-ai/Wegent:wework/dsh/executor-runtime"
+  ],
+  "openwriteDog": [
+   "LiPu-jpg/Openwrite:."
+  ],
+  "novelDomain": [
+   "LiPu-jpg/Openwrite:."
+  ],
+  "pet": [
+   "CAPTAIN1275/dsh-ui-web:packages/dsh-pet",
+   "ningbainb/deepseek-harness-desktop:packages/dsh-pet"
+  ],
+  "desktopSkinState": [
+   "ningbainb/deepseek-harness-desktop:packages/dsh-desktop-compat"
+  ],
+  "taskBoardHostScheduleRunner": [
+   "ningbainb/deepseek-harness-desktop:packages/dsh-desktop-compat"
+  ],
+  "userScope": [
+   "ningbainb/deepseek-harness-desktop:packages/dsh-user-scope"
+  ],
+  "settingsScope": [
+   "SeaOf0/dsh-redteam-model:."
+  ],
+  "shop": [
+   "myYangyunfan/dsh_desktop:dsh-desktop/assets/plugins/dsh-plugin-shop"
+  ],
+  "skillsManager": [
+   "myYangyunfan/dsh_desktop:dsh-desktop/assets/plugins/dsh-toolbox-ui"
+  ],
+  "mcpManager": [
+   "ArvinQi/dsh-mcp:.",
+   "Fishquito7/dsh-skill-mcp-panel:.",
+   "myYangyunfan/dsh_desktop:dsh-desktop/assets/plugins/dsh-toolbox-ui",
+   "wingsky-1/dsh-plugin-hub:packages/dsh-mcp-manager"
+  ],
+  "zcodeMigrate": [
+   "myYangyunfan/dsh_desktop:dsh-desktop/assets/plugins/dsh-zcode-migrate"
+  ],
+  "minkeWorkspace": [
+   "lencx/Minke:packages/harness-overlay"
+  ],
+  "graphMemoryPro": [
+   "adoresever/graph-memory:."
+  ],
+  "mnemonRemote": [
+   "omdsh-dev/dsh-mnemon:."
+  ],
+  "mnemonMemory": [
+   "omdsh-dev/dsh-mnemon:."
+  ],
+  "mobileAccess": [
+   "saya-ch/dsh-mobile:."
+  ],
+  "sim": [
+   "ManfredCh/Lyapunov:packages/sim-isaac",
+   "ManfredCh/Lyapunov:packages/sim-mujoco",
+   "ManfredCh/Lyapunov:packages/sim-newton"
+  ],
+  "policyDefaults": [
+   "ManfredCh/Lyapunov:packages/policy-registry"
+  ],
+  "policyModels": [
+   "ManfredCh/Lyapunov:packages/policy-registry"
+  ],
+  "research": [
+   "1692775560/dsh-Mimir-Academic-research:packages/mimir",
+   "lzszq/dsh-scholar:."
+  ],
+  "atFile": [
+   "FSMargoo/dsh-at-file:."
+  ],
+  "productHost": [
+   "vibeinging/dsh-desktop:packages/dsh-work-product-host-ipc"
+  ],
+  "windowHost": [
+   "vibeinging/dsh-desktop:packages/dsh-work-product-host-ipc"
+  ],
+  "fileDialogHost": [
+   "vibeinging/dsh-desktop:packages/dsh-work-product-host-ipc"
+  ],
+  "officeArtifactHost": [
+   "vibeinging/dsh-desktop:packages/dsh-work-product-host-ipc"
+  ],
+  "browserWorkspaceHost": [
+   "vibeinging/dsh-desktop:packages/dsh-work-product-host-ipc"
+  ],
+  "dshAppServer": [
+   "text2future/flowix:dsh-appserver"
+  ],
+  "commandcodeUsage": [
+   "Mars-Sea/dsh-commandcode-provider:."
+  ],
+  "genieRuntime": [
+   "automagik-dev/genie:plugins/dsh-genie-board"
+  ],
+  "desktop": [
+   "hust-open-atom-club/oh-dsh:."
+  ],
+  "desktopPanels": [
+   "hust-open-atom-club/oh-dsh:."
+  ],
+  "workspaceTools": [
+   "hust-open-atom-club/oh-dsh:."
+  ],
+  "desktopShell": [
+   "hust-open-atom-club/oh-dsh:."
+  ],
+  "desktopSidebar": [
+   "hust-open-atom-club/oh-dsh:."
+  ],
+  "pinnedSummary": [
+   "hust-open-atom-club/oh-dsh:."
+  ],
+  "taskboard": [
+   "shengsheng90/DSH-taskboard:."
+  ],
+  "wechatChannel": [
+   "xcisxc29/dsh-wechat:packages/bundle"
+  ],
+  "agentTeamGui": [
+   "toolclub/dsh-agent-team-gui:."
+  ],
+  "codexBridgeDesktop": [
+   "Fanch-hui/codex-bridge:Packages/BridgeCore/Sources/BridgeDeepSeekHarnessDesktop/Resources/DSHDesktopConnector"
+  ],
+  "workdshAudit": [
+   "techflag/workdsh:packages/plugins/audit"
+  ],
+  "workdshSessionAccess": [
+   "techflag/workdsh:packages/plugins/access"
+  ],
+  "workdshAccess": [
+   "techflag/workdsh:packages/plugins/access"
+  ],
+  "workdshToolAccess": [
+   "techflag/workdsh:packages/plugins/access"
+  ],
+  "workdshOfficeContent": [
+   "techflag/workdsh:packages/plugins/office"
+  ],
+  "workdshIdentity": [
+   "techflag/workdsh:packages/providers/identity-enterprise",
+   "techflag/workdsh:packages/providers/identity-local"
+  ],
+  "workdshWorkbenchRegistration": [
+   "techflag/workdsh:packages/plugins/workbenches"
+  ],
+  "workdshWorkbenchRequirements": [
+   "techflag/workdsh:packages/plugins/workbenches"
+  ],
+  "workdshWorkbenchImport": [
+   "techflag/workdsh:packages/plugins/workbenches"
+  ],
+  "workdshWorkbenchDevelopment": [
+   "techflag/workdsh:packages/plugins/workbenches"
+  ],
+  "workdshWorkbenchInstallationArchives": [
+   "techflag/workdsh:packages/plugins/workbenches"
+  ],
+  "workdshQualityAnalysis": [
+   "techflag/workdsh:packages/plugins/quality-analysis"
+  ],
+  "workdshSkills": [
+   "techflag/workdsh:packages/plugins/skills"
+  ],
+  "workdshExperts": [
+   "techflag/workdsh:packages/plugins/experts"
+  ],
+  "workdshLibrary": [
+   "techflag/workdsh:packages/plugins/library"
+  ],
+  "workdshProjects": [
+   "techflag/workdsh:packages/plugins/projects"
+  ],
+  "workdshEnterprise": [
+   "techflag/workdsh:packages/providers/identity-enterprise"
+  ],
+  "workdshConnectors": [
+   "techflag/workdsh:packages/plugins/connectors"
+  ],
+  "workdshBrowserSession": [
+   "techflag/workdsh:packages/providers/browser-session"
+  ],
+  "todos": [
+   "BotHarness/DeepSeekBot:packages/todo"
+  ],
+  "autoReviewRuntime": [
+   "PerryLink/dsh-auto-review:."
+  ],
+  "skillsViewer": [
+   "Fishquito7/dsh-skill-mcp-panel:."
+  ],
+  "tokenLedger": [
+   "zh667/TokenLedger:."
+  ],
+  "profilePluginManager": [
+   "Hilbert-beinghappy/seektty:."
+  ],
+  "appRestart": [
+   "Hilbert-beinghappy/seektty:."
+  ],
+  "tuiMarketplaceProviders": [
+   "Hilbert-beinghappy/seektty:."
+  ],
+  "seekttyExtensions": [
+   "Hilbert-beinghappy/seektty:."
+  ],
+  "gear": [
+   "rsi-gear/gear:."
+  ],
+  "opencodeGoAccounts": [
+   "Duskriver/dsh-opencode-go:."
+  ],
+  "opencodeGoUsage": [
+   "Duskriver/dsh-opencode-go:."
+  ],
+  "opencodeGoAnalytics": [
+   "Duskriver/dsh-opencode-go:."
+  ],
+  "opencodeGoModels": [
+   "Duskriver/dsh-opencode-go:."
+  ],
+  "agencyAgentsTeamEngine": [
+   "MichengAI/dsh-agency-agents:."
+  ],
+  "agencyAgents": [
+   "MichengAI/dsh-agency-agents:."
+  ],
+  "memory": [
+   "ARFCON/dsh-hotplug-hub:dsh-hotplug-hub/dsh-memory-hub",
+   "PerryLink/dsh-memento:.",
+   "gezi-wen/sage-mem:.",
+   "seriousz158/dsh-memory:."
+  ],
+  "dshStd": [
+   "T-Auto/dsh-std:packages/adapter-dsh"
+  ],
+  "dynamicWorkflows": [
+   "omdsh-dev/dsh_workflow:."
+  ],
+  "memoryEmbedding": [
+   "PerryLink/dsh-memento:."
+  ],
+  "memoryRetrieval": [
+   "PerryLink/dsh-memento:."
+  ],
+  "memoryAdapters": [
+   "PerryLink/dsh-memento:."
+  ],
+  "browser": [
+   "anweat/dsh-browser:.",
+   "wqty123/dsh-browser:."
+  ],
+  "changeLedger": [
+   "Anionex/dsh-turn-rewind:."
+  ],
+  "studyRuntime": [
+   "EricWang1358/dsh-web-studyhub:."
+  ],
+  "dshStudioHost": [
+   "Moresyl/dsh-studio:src-tauri/runtime-contract/dsh-studio-integration"
+  ],
+  "permissionRulesRuntime": [
+   "PerryLink/dsh-permission-rules:."
+  ],
+  "permissionRules": [
+   "PerryLink/dsh-permission-rules:."
+  ],
+  "personalDirective": [
+   "liucaimao2026/dsh-personal-directive:."
+  ],
+  "tabbit": [
+   "Tabbit-Browser/dsh-tabbit:."
+  ],
+  "longTermMemory": [
+   "cuiyuestar/Autonomous-Long-Term-Memory-System:adapters/deepseek-harness"
+  ],
+  "jev": [
+   "PerryLink/jevcore:packages/dsh"
+  ],
+  "prismPublicationReceipts": [
+   "justlovemaki/PrismFlowAgent:integrations/dsh"
+  ],
+  "prismProduction": [
+   "justlovemaki/PrismFlowAgent:integrations/dsh"
+  ],
+  "prismProductionMedia": [
+   "justlovemaki/PrismFlowAgent:integrations/dsh"
+  ],
+  "prismContentStore": [
+   "justlovemaki/PrismFlowAgent:integrations/dsh"
+  ],
+  "prismGeneratorPrompts": [
+   "justlovemaki/PrismFlowAgent:integrations/dsh"
+  ],
+  "prismSources": [
+   "justlovemaki/PrismFlowAgent:integrations/dsh"
+  ],
+  "prismRssOutputs": [
+   "justlovemaki/PrismFlowAgent:integrations/dsh"
+  ],
+  "prismSourceSettings": [
+   "justlovemaki/PrismFlowAgent:integrations/dsh"
+  ],
+  "prismContentRelevance": [
+   "justlovemaki/PrismFlowAgent:integrations/dsh"
+  ],
+  "prismToolsets": [
+   "justlovemaki/PrismFlowAgent:integrations/dsh"
+  ],
+  "prismImageGenerationSettings": [
+   "justlovemaki/PrismFlowAgent:integrations/dsh"
+  ],
+  "prismPublishers": [
+   "justlovemaki/PrismFlowAgent:integrations/dsh"
+  ],
+  "prismContentSelections": [
+   "justlovemaki/PrismFlowAgent:integrations/dsh"
+  ],
+  "prismGeneratorWorkflows": [
+   "justlovemaki/PrismFlowAgent:integrations/dsh"
+  ],
+  "prismAiPrompts": [
+   "justlovemaki/PrismFlowAgent:integrations/dsh"
+  ],
+  "github": [
+   "PivotStackIntelligence/dsh-github:."
+  ],
+  "capabilityPolicy": [
+   "PKUfudawei/dsh-capability-menu:."
+  ],
+  "capabilityPolicyGateway": [
+   "PKUfudawei/dsh-capability-menu:."
+  ],
+  "capability": [
+   "PKUfudawei/dsh-capability-menu:."
+  ],
+  "rdshCompute": [
+   "jimoto-no-llm/rustdsh:plugins/rdsh-compute"
+  ],
+  "rdshSessionCleanupReady": [
+   "jimoto-no-llm/rustdsh:plugins/rdsh-session-cleanup"
+  ],
+  "fontPrefs": [
+   "kukucaiCndy/Corum-Harness:packages/desktop"
+  ],
+  "corumFsClient": [
+   "kukucaiCndy/Corum-Harness:packages/desktop"
+  ],
+  "notifications": [
+   "kukucaiCndy/Corum-Harness:packages/desktop"
+  ],
+  "editorDisplayPrefs": [
+   "kukucaiCndy/Corum-Harness:packages/desktop"
+  ],
+  "corumEditor": [
+   "kukucaiCndy/Corum-Harness:packages/desktop"
+  ],
+  "billingMetrics": [
+   "kenz1117/dsh-ui-usage-billing:."
+  ],
+  "mcpPanel": [
+   "PerryLink/dsh-mcp-panel:."
+  ],
+  "deepseekFlow": [
+   "kanghelyu/dsh-deepseek-flow:."
+  ],
+  "deepseekFlowHost": [
+   "kanghelyu/dsh-deepseek-flow:."
+  ],
+  "openAICodex": [
+   "Yan-Zero/dsh-codex:."
+  ],
+  "openAICodexTui": [
+   "Yan-Zero/dsh-codex:."
+  ],
+  "knowledge": [
+   "LKQ667/metamath-harness:plugins/dsh-knowledge-sqlite",
+   "Soren-ABT/dsh-knowledge:."
+  ],
+  "tuiSlots": [
+   "openma-ai/Martty:npm",
+   "riesbri/dshline:packages/dshline"
+  ],
+  "tuiOverlay": [
+   "openma-ai/Martty:npm"
+  ],
+  "tuiCommands": [
+   "openma-ai/Martty:npm"
+  ],
+  "tuiPresets": [
+   "openma-ai/Martty:npm"
+  ],
+  "tuiAgents": [
+   "openma-ai/Martty:npm"
+  ],
+  "tuiClientPlugins": [
+   "openma-ai/Martty:npm"
+  ],
+  "acpSessionStats": [
+   "openma-ai/Martty:npm"
+  ],
+  "tuiCordisClientRunner": [
+   "openma-ai/Martty:npm"
+  ],
+  "acpClientEvents": [
+   "openma-ai/Martty:npm"
+  ],
+  "acpSessionStatus": [
+   "openma-ai/Martty:npm"
+  ],
+  "tuiQueue": [
+   "openma-ai/Martty:npm"
+  ],
+  "acpSessionPlan": [
+   "openma-ai/Martty:npm"
+  ],
+  "acpClient": [
+   "openma-ai/Martty:npm"
+  ],
+  "acpSessionConfig": [
+   "openma-ai/Martty:npm"
+  ],
+  "tuiTheme": [
+   "openma-ai/Martty:npm"
+  ],
+  "dockyardRemote": [
+   "AITabby/dockyard-dsh:packages/dsh-plugin"
+  ],
+  "dockyard": [
+   "AITabby/dockyard-dsh:packages/dsh-plugin"
+  ],
+  "shikitor": [
+   "oneworks-ai/shikitor:packages/dsh-shikitor"
+  ],
+  "shikitorCatalog": [
+   "oneworks-ai/shikitor:packages/dsh-shikitor"
+  ],
+  "shikitorContext": [
+   "oneworks-ai/shikitor:packages/dsh-shikitor"
+  ],
+  "agentTeam": [
+   "Contexera/dsh-agent-team:."
+  ],
+  "teamDrafts": [
+   "Contexera/dsh-agent-team:."
+  ],
+  "teamQueries": [
+   "Contexera/dsh-agent-team:."
+  ],
+  "teamNavigation": [
+   "Contexera/dsh-agent-team:."
+  ],
+  "eleckoiModels": [
+   "eleckoi/ElecKoi:packages/client/features/dsh-client-models"
+  ],
+  "eleckoiPersona": [
+   "eleckoi/ElecKoi:packages/client/features/dsh-client-persona"
+  ],
+  "eleckoiPresets": [
+   "eleckoi/ElecKoi:packages/client/features/dsh-client-presets"
+  ],
+  "eleckoiPresetRegistrar": [
+   "eleckoi/ElecKoi:packages/client/features/dsh-client-roleplay"
+  ],
+  "eleckoiSessionHandles": [
+   "eleckoi/ElecKoi:packages/client/features/dsh-client-roleplay"
+  ],
+  "eleckoiRequestPreviews": [
+   "eleckoi/ElecKoi:packages/client/features/dsh-client-roleplay"
+  ],
+  "eleckoiImageGeneration": [
+   "eleckoi/ElecKoi:packages/client/features/dsh-client-roleplay"
+  ],
+  "eleckoiRoleplaySessions": [
+   "eleckoi/ElecKoi:packages/client/features/dsh-client-roleplay"
+  ],
+  "eleckoiWebSearch": [
+   "eleckoi/ElecKoi:packages/client/features/dsh-client-web-search"
+  ],
+  "eleckoiCharacters": [
+   "eleckoi/ElecKoi:packages/client/features/dsh-client-characters"
+  ],
+  "eleckoiFrontendProjects": [
+   "eleckoi/ElecKoi:packages/client/features/dsh-client-author"
+  ],
+  "eleckoiAuthorRuntime": [
+   "eleckoi/ElecKoi:packages/client/features/dsh-client-author"
+  ],
+  "eleckoiCreatorStudioRuntime": [
+   "eleckoi/ElecKoi:packages/client/features/dsh-client-creator-studio"
+  ],
+  "eleckoiCreatorStudio": [
+   "eleckoi/ElecKoi:packages/client/features/dsh-client-creator-studio"
+  ],
+  "eleckoiConversations": [
+   "eleckoi/ElecKoi:packages/client/features/dsh-client-conversations"
+  ],
+  "eleckoiDisplayPreferences": [
+   "eleckoi/ElecKoi:packages/client/features/dsh-client-display-preferences"
+  ],
+  "eleckoiDisplayTemplates": [
+   "eleckoi/ElecKoi:packages/client/features/dsh-client-character-configuration"
+  ],
+  "eleckoiScriptLibraries": [
+   "eleckoi/ElecKoi:packages/client/features/dsh-client-character-configuration"
+  ],
+  "eleckoiSettingLibraries": [
+   "eleckoi/ElecKoi:packages/client/features/dsh-client-character-configuration"
+  ],
+  "eleckoiVariables": [
+   "eleckoi/ElecKoi:packages/client/features/dsh-client-character-configuration"
+  ],
+  "eleckoiRegexRules": [
+   "eleckoi/ElecKoi:packages/client/features/dsh-client-character-configuration"
+  ],
+  "eleckoiHtmlResources": [
+   "eleckoi/ElecKoi:packages/client/features/dsh-client-html-resources"
+  ],
+  "pentester": [
+   "fb0sh/dsh-pentester:."
+  ],
+  "dshHostAdapter": [
+   "btspoony/mstar-harness:packages/dsh"
+  ],
+  "dshMstar": [
+   "btspoony/mstar-harness:packages/dsh"
+  ],
+  "teamBoard": [
+   "whyihaveyou/dsh-suite:packages/plugins/plugin-team-board"
+  ],
+  "biodsh": [
+   "sagirimo/BioDSH:packages/dsh-biodsh"
+  ],
+  "contextEditor": [
+   "jermaine123123/agent-context-editor:adapters/deepseek-harness"
+  ],
+  "webAuth": [
+   "GDWhisper/dsh-web-startup-auth:."
+  ],
+  "lwbProfile": [
+   "ScarecrowFu/dsh-laofu-workbench:lwb/dsh-bundle"
+  ],
+  "lwbAccount": [
+   "ScarecrowFu/dsh-laofu-workbench:lwb/dsh-bundle"
+  ],
+  "lwbPackRuntime": [
+   "ScarecrowFu/dsh-laofu-workbench:lwb/dsh-bundle"
+  ],
+  "lwbPackEntitlements": [
+   "ScarecrowFu/dsh-laofu-workbench:lwb/dsh-bundle"
+  ],
+  "lwbPackClient": [
+   "ScarecrowFu/dsh-laofu-workbench:lwb/dsh-bundle"
+  ],
+  "lwbPackWorkspaces": [
+   "ScarecrowFu/dsh-laofu-workbench:lwb/dsh-bundle"
+  ],
+  "lwbPackServices": [
+   "ScarecrowFu/dsh-laofu-workbench:lwb/dsh-bundle"
+  ],
+  "lwbPackRegistry": [
+   "ScarecrowFu/dsh-laofu-workbench:lwb/dsh-bundle"
+  ],
+  "lwbAtsClient": [
+   "ScarecrowFu/dsh-laofu-workbench:lwb/dsh-bundle"
+  ],
+  "lwbPacks": [
+   "ScarecrowFu/dsh-laofu-workbench:lwb/dsh-bundle"
+  ],
+  "lwbTaskModel": [
+   "ScarecrowFu/dsh-laofu-workbench:lwb/dsh-bundle"
+  ],
+  "lwbArchives": [
+   "ScarecrowFu/dsh-laofu-workbench:lwb/dsh-bundle"
+  ],
+  "notifier": [
+   "THEWOLFWALKER/dsh-notifier:."
+  ],
+  "openInVscode": [
+   "omdsh-dev/dsh-open-in-vscode:."
+  ],
+  "workbench": [
+   "Ephemeral-AI-Lab/dsh-plugins:plugins/work-bench-ui"
+  ],
+  "conversationStatus": [
+   "alingalingling/ui-status-label:."
+  ],
+  "dshAcpHost": [
+   "openma-ai/deepseek-harness-acp:."
+  ],
+  "dshAcpSaveModel": [
+   "openma-ai/deepseek-harness-acp:."
+  ],
+  "dshAcpHostBaseUrl": [
+   "openma-ai/deepseek-harness-acp:."
+  ],
+  "dshAcpSavePermission": [
+   "openma-ai/deepseek-harness-acp:."
+  ],
+  "acpServer": [
+   "openma-ai/deepseek-harness-acp:."
+  ],
+  "filesnapMigrations": [
+   "extracurricular-ai/dsh-filesnap:."
+  ],
+  "filesnap": [
+   "extracurricular-ai/dsh-filesnap:."
+  ],
+  "scholarly": [
+   "Vncntvx/dsh-zotero:."
+  ],
+  "zotero": [
+   "Vncntvx/dsh-zotero:."
+  ],
+  "fileReview": [
+   "Lzh3070/dsh-file-review-tab:.",
+   "left0ver/dsh-file-review:."
+  ],
+  "sshOps": [
+   "caoyiwei850/dsh-ssh-ops:."
+  ],
+  "box": [
+   "upstash/box:packages/dsh-box"
+  ],
+  "acpusMode": [
+   "kelvinschen/acpus:packages/dsh"
+  ],
+  "larkBridge": [
+   "PlutoKeating/dsh-lark-bot:."
+  ],
+  "tui": [
+   "dsh-tui/dsh-tui:."
+  ],
+  "tuiResumeHost": [
+   "dsh-tui/dsh-tui:."
+  ],
+  "tuiPrompt": [
+   "dsh-tui/dsh-tui:."
+  ],
+  "tuiGoodbyeMessage": [
+   "dsh-tui/dsh-tui:."
+  ],
+  "gitBash": [
+   "KannaKuron/dsh-gitbash-shell:."
+  ],
+  "dshPersona": [
+   "gulagala001/oh-my-dsh:plugins/persona"
+  ],
+  "deepseekWorkbench": [
+   "gulagala001/oh-my-dsh:plugins/deepseek-workbench"
+  ],
+  "dshExtensions": [
+   "gulagala001/oh-my-dsh:plugins/dsh-extensions"
+  ],
+  "opencu": [
+   "gulagala001/oh-my-dsh:."
+  ],
+  "omd": [
+   "gulagala001/oh-my-dsh:."
+  ],
+  "betterDeepSeekBridge": [
+   "EdgeTypE/dsh-better-deepseek:."
+  ],
+  "tealtiger": [
+   "agentguard-ai/tealtiger:packages/tealtiger-harness"
+  ],
+  "titleRemote": [
+   "Cerbur/clutch-dsh:packages/clutch-dsh-title"
+  ],
+  "worktreeManager": [
+   "Cerbur/clutch-dsh:packages/clutch-dsh-worktree"
+  ],
+  "clutchWorktreePermissionPresets": [
+   "Cerbur/clutch-dsh:packages/clutch-dsh-worktree"
+  ],
+  "interconnect": [
+   "Chinesezjc/dsh-interconnect:."
+  ],
+  "advisor": [
+   "agi-fans/oh-my-dsh:apps/omdsh",
+   "omdsh-dev/dsh-advisor:."
+  ],
+  "classroomNarrative": [
+   "Jeremy-xuan/SocraticNovel:clients/classroom-ui"
+  ],
+  "classroomGroup": [
+   "Jeremy-xuan/SocraticNovel:plugins/socratic-narrative"
+  ],
+  "narrative": [
+   "Jeremy-xuan/SocraticNovel:plugins/socratic-narrative"
+  ],
+  "backupPanel": [
+   "xiaoyuyu6420/dsh-backup:."
+  ],
+  "memoryStore": [
+   "hr98w/dsh-memory:."
+  ],
+  "deepdeckBrowser": [
+   "jo32/DeepDeck:plugins/browser"
+  ],
+  "deepdeckCharacter": [
+   "jo32/DeepDeck:plugins/home-hero"
+  ],
+  "deepdeckComputerUse": [
+   "jo32/DeepDeck:plugins/computer-use"
+  ],
+  "deepdeckBrandComposition": [
+   "jo32/DeepDeck:plugins/desktop-chrome"
+  ],
+  "bunPluginBuilder": [
+   "jo32/DeepDeck:plugins/bun-plugin-builder"
+  ],
+  "appConversations": [
+   "jo32/DeepDeck:plugins/app-conversations"
+  ],
+  "authProxy": [
+   "taichuy/deepseek-harness-auth:."
+  ],
+  "authCenter": [
+   "taichuy/deepseek-harness-auth:."
+  ],
+  "tavernRenderingAuthority": [
+   "Player-MINEPIG/dsh-tavern:."
+  ],
+  "tavernRequestSources": [
+   "Player-MINEPIG/dsh-tavern:."
+  ],
+  "costMeter": [
+   "WZZNNE/DSH-CyberWorkStation:plugins/dsh-cost-meter-plus"
+  ],
+  "toolboxNativeDynamicToolbox": [
+   "Iwctwbh/dsh-flowglass:dynamic-toolbox"
+  ],
+  "dshEarsPolish": [
+   "WizisCool/dsh-ears:."
+  ],
+  "codeartsAuth": [
+   "fyjgtddco/DSH-SW-and-CAD:third-party-patched/dsh-codearts-auth",
+   "gurio-wine/dsh-account-hub:."
+  ],
+  "accountPool": [
+   "fyjgtddco/DSH-SW-and-CAD:third-party-patched/dsh-codearts-auth",
+   "gurio-wine/dsh-account-hub:."
+  ],
+  "promptOptimizer": [
+   "seven282/oss-prompt-optimizer:."
+  ],
+  "tuiStartup": [
+   "riesbri/dshline:packages/dshline"
+  ],
+  "platformResources": [
+   "kingsoftcloud/ksadk-python:ksadk/plugins/providers/bundles/dsh-platform-resources"
+  ],
+  "teamsTasks": [
+   "kingsoftcloud/ksadk-python:ksadk/plugins/providers/bundles/dsh-teams-tasks"
+  ],
+  "teamsProfile": [
+   "kingsoftcloud/ksadk-python:ksadk/plugins/providers/bundles/dsh-teams-profile"
+  ],
+  "teamsRouter": [
+   "kingsoftcloud/ksadk-python:ksadk/plugins/providers/bundles/dsh-teams-router"
+  ],
+  "teamsTools": [
+   "kingsoftcloud/ksadk-python:ksadk/plugins/providers/bundles/dsh-teams-tools"
+  ],
+  "teamsClient": [
+   "kingsoftcloud/ksadk-python:ksadk/plugins/providers/bundles/dsh-teams-client"
+  ],
+  "teamsLeaderPolicy": [
+   "kingsoftcloud/ksadk-python:ksadk/plugins/providers/bundles/dsh-teams-leader-policy"
+  ],
+  "ksadkCodexAgentProvider": [
+   "kingsoftcloud/ksadk-python:ksadk/plugins/providers/bundles/ksadk-codex"
+  ],
+  "ksadkHarnessAgentProvider": [
+   "kingsoftcloud/ksadk-python:ksadk/plugins/providers/bundles/ksadk-harness"
+  ],
+  "fileMount": [
+   "acefun29/dsh-file-mount:."
+  ],
+  "settingRestart": [
+   "893413974-bit/dsh-setting-restart:."
+  ],
+  "BetterInputPolish": [
+   "DIAG5/dsh-better-input:."
+  ],
+  "worktreeWorkspaceProvider": [
+   "wloops/dsh-git-worktree:."
+  ],
+  "roleplay": [
+   "chinosk6/dsh-roleplay:."
+  ],
+  "edrvSidebarPanels": [
+   "Lenonss/DSH_VsCodeMode:."
+  ],
+  "edrvOutlineSources": [
+   "Lenonss/DSH_VsCodeMode:."
+  ],
+  "edrvFileContextMenuItems": [
+   "Lenonss/DSH_VsCodeMode:."
+  ],
+  "fileOpeners": [
+   "Lenonss/DSH_VsCodeMode:."
+  ],
+  "dataCollectorHub": [
+   "v587d/capital-generation:."
+  ],
+  "datasetStore": [
+   "v587d/capital-generation:."
+  ],
+  "capitalChartRuntime": [
+   "v587d/capital-generation:."
+  ],
+  "referenceCloudDrive": [
+   "Chael-Chael/dsh-reference-anything:."
+  ],
+  "openListManager": [
+   "Chael-Chael/dsh-reference-anything:."
+  ],
+  "referenceLocalAgents": [
+   "Chael-Chael/dsh-reference-anything:."
+  ],
+  "references": [
+   "Chael-Chael/dsh-reference-anything:."
+  ],
+  "referenceAnything": [
+   "Chael-Chael/dsh-reference-anything:."
+  ],
+  "referenceChatHistory": [
+   "Chael-Chael/dsh-reference-anything:."
+  ],
+  "awiki": [
+   "AgentConnect/dsh-awiki:."
+  ],
+  "evoresearch": [
+   "Karbo123/DSH-EvoResearch:packages/evoresearch-plugin"
+  ],
+  "aigcCanvas": [
+   "HuanLinOTO/dsh-plugin-aigc-canvas:."
+  ],
+  "picoCronService": [
+   "picoaide/picoaide-harness:packages/host/cron"
+  ],
+  "picoSession": [
+   "picoaide/picoaide-harness:packages/host/enterprise"
+  ],
+  "picoLocalRoutes": [
+   "picoaide/picoaide-harness:packages/host/enterprise"
+  ],
+  "teloaEmbedding": [
+   "teloa-ai/teloa:packages/local-embedding"
+  ],
+  "harmony": [
+   "memorax-ai/dsh-harmony:."
+  ],
+  "balance": [
+   "Ghost011118/dsh-balance-meter:."
+  ],
+  "codexAuth": [
+   "suntianc/dsh-codex-auth:."
+  ],
+  "diagram": [
+   "hanzhangzzz/dsh-diagram:."
+  ],
+  "zenRemote": [
+   "KyoMio/dsh-zen-remote:."
+  ],
+  "cortexContext": [
+   "DanielBlomma/cortex:plugins/dsh-cortex"
+  ],
+  "approveForMeSettings": [
+   "timeance/dsh-approve-for-me:."
+  ],
+  "ptcPlusRpc": [
+   "muyuanjin/dsh-ptc-plus:."
+  ],
+  "visionaryDashboard": [
+   "xlight/deepseek-visionary:packages/dsh-plugin"
+  ],
+  "gitPanel": [
+   "xbzbing/dsh-git-panel:."
+  ],
+  "browserTabs": [
+   "SheepofSheep/dsh-doyourweb:."
+  ],
+  "kanalyzer": [
+   "sgzeng/pbfuzz:packages/dsh-kanalyzer"
+  ],
+  "auth": [
+   "TecFancy/dsh-auth-gate:."
+  ],
+  "agentSkills": [
+   "minivv/dsh-agent-skills:."
+  ],
+  "talk": [
+   "PerryLink/dsh-talk:."
+  ],
+  "autodream": [
+   "gezi-wen/sage-mem:."
+  ],
+  "starmap": [
+   "gezi-wen/sage-mem:."
+  ],
+  "taskEngineController": [
+   "godv61/dsh-task-engine:."
+  ],
+  "dshAcp": [
+   "zaimokuza-yoshiteru/dsh-acp-adapter:."
+  ],
+  "aiagentRemoteController": [
+   "zhangle1/AiAgent:plugins/aiagent-remote"
+  ],
+  "openaiCodexAuth": [
+   "WNJXYK/dsh-codex-oauth:.",
+   "yoke233/dsh-openai-codex-auth:."
+  ],
+  "video": [
+   "ZhijunLStudio/SearchVidGen:packages/dsh-video"
+  ],
+  "outputRenderers": [
+   "PerryLink/dsh-output-styles:."
+  ],
+  "learning": [
+   "EarzuChan/DshVibeLearning:."
+  ],
+  "dshTuiModelSelection": [
+   "fan56/dsh-tui-pi:."
+  ],
+  "subscriptions": [
+   "GooDAnDReaDY/dsh-subscriptions:."
+  ],
+  "subscriptionImages": [
+   "GooDAnDReaDY/dsh-subscriptions:."
+  ],
+  "odrBundle": [
+   "patrykorwat/open-dream-rsi:plugins/deepseek_harness"
+  ],
+  "sshRegistry": [
+   "UynajGI/dsh-ssh:."
+  ],
+  "sshRemote": [
+   "CrazyShout/dsh-ssh-remote:."
+  ],
+  "sshRemotePorts": [
+   "CrazyShout/dsh-ssh-remote:."
+  ],
+  "sshRemoteTerminalState": [
+   "CrazyShout/dsh-ssh-remote:."
+  ],
+  "sshRemoteTransfers": [
+   "CrazyShout/dsh-ssh-remote:."
+  ],
+  "sshRemoteFiles": [
+   "CrazyShout/dsh-ssh-remote:."
+  ],
+  "sshConnectionStatus": [
+   "CrazyShout/dsh-ssh-remote:."
+  ],
+  "sshRemoteEditor": [
+   "CrazyShout/dsh-ssh-remote:."
+  ],
+  "skillManager": [
+   "sulfide2085/dsh-skill-manager:."
+  ],
+  "team": [
+   "huxint/dsh-team:."
+  ],
+  "sshPool": [
+   "dsh-ssh/dsh-ssh:packages/dsh-ssh"
+  ],
+  "openbknConfiguration": [
+   "openbkn-ai/bkn-dsh:packages/openbkn-business-context"
+  ],
+  "openbknBusinessContext": [
+   "openbkn-ai/bkn-dsh:packages/openbkn-business-context"
+  ],
+  "openbknWorkspaceBindingRegistry": [
+   "openbkn-ai/bkn-dsh:packages/openbkn-business-context"
+  ],
+  "openbknDiagnostics": [
+   "openbkn-ai/bkn-dsh:packages/openbkn-business-context"
+  ],
+  "fileStash": [
+   "CocoSgt/dsh-attachments:."
+  ],
+  "houdiniFrontend": [
+   "eee1723/dsh-houdini:."
+  ],
+  "houdiniNodeDelivery": [
+   "eee1723/dsh-houdini:."
+  ],
+  "houdiniTargets": [
+   "eee1723/dsh-houdini:."
+  ],
+  "houdiniRecovery": [
+   "eee1723/dsh-houdini:."
+  ],
+  "typesafe": [
+   "zhangxaochen/dsh-jev:."
+  ],
+  "toolPruner": [
+   "zhangxaochen/dsh-jev:."
+  ],
+  "modelRouting": [
+   "jwoo1982217-eng/dsh-phone:model-routing"
+  ],
+  "presetWorkshop": [
+   "Zai-G/dsh-preset-workshop:."
+  ],
+  "vault": [
+   "Ox0400/dsh-vault:."
+  ],
+  "vscodeWorkbench": [
+   "tingfeng347/dsh-vscode-workbench:."
+  ],
+  "a2aMesh": [
+   "dpskh/dsh-a2a:."
+  ],
+  "a2aHub": [
+   "dpskh/dsh-a2a:."
+  ],
+  "a2aDirectory": [
+   "dpskh/dsh-a2a:ui-a2a"
+  ],
+  "multiFolder": [
+   "AngelosZou/dsh-multi-folder:."
+  ],
+  "phoneVision": [
+   "kunjinkao-os/dsh-mobile-gui-agent:."
+  ],
+  "phone": [
+   "kunjinkao-os/dsh-mobile-gui-agent:."
+  ],
+  "phoneRuns": [
+   "kunjinkao-os/dsh-mobile-gui-agent:."
+  ],
+  "phoneAgent": [
+   "kunjinkao-os/dsh-mobile-gui-agent:."
+  ],
+  "ocgoUsage": [
+   "v587d/dsh-opencode-go-usage:."
+  ]
+ },
+ "how": {
+  "anywhere-labs/Agents-Anywhere:dsh-bridge": [
+   "act",
+   "read",
+   "register"
+  ],
+  "nexu-io/open-design:packages/dsh-runtime": [
+   "act",
+   "read"
+  ],
+  "Miaotofu01/Study-Mate:.": [
+   "read",
+   "register",
+   "subscribe"
+  ],
+  "eleckoi/ElecKoi:packages/client/features/dsh-client-roleplay": [
+   "act",
+   "read",
+   "register",
+   "subscribe"
+  ],
+  "flyhero/antumi:packages/dsh-runtime": [
+   "act",
+   "read",
+   "register"
+  ],
+  "Clarklevis1995/dsh-plugin-mobile-gateway:.": [
+   "act",
+   "read",
+   "register"
+  ],
+  "slow-stack/mneme:dsh-mneme": [
+   "act",
+   "read",
+   "register"
+  ],
+  "weibaohui/hermes-loop:.": [
+   "act",
+   "read",
+   "register"
+  ],
+  "AgentConnect/dsh-awiki:.": [
+   "act",
+   "read",
+   "register"
+  ],
+  "openma-ai/deepseek-harness-acp:.": [
+   "act",
+   "read"
+  ],
+  "MindLab-Research/dsh-generative-ui:.": [
+   "act",
+   "read",
+   "register",
+   "subscribe"
+  ],
+  "sleep2agi/agent-network:integrations/dsh-commhub": [
+   "act",
+   "read",
+   "register"
+  ],
+  "yyh-001/dsh-meme:.": [
+   "read",
+   "register"
+  ],
+  "Tisitan/dsh-live2d-companion:.": [
+   "act",
+   "read",
+   "register"
+  ],
+  "ScarecrowFu/dsh-laofu-workbench:lwb/dsh-bundle": [
+   "act",
+   "read",
+   "register",
+   "subscribe"
+  ],
+  "AgentConnect/dsh-awiki:packages/dsh-model-proxy": [
+   "act",
+   "read",
+   "register"
+  ],
+  "ht426/deepseek-harness-tui:.": [
+   "act",
+   "read",
+   "register"
+  ],
+  "ManfredCh/Lyapunov:packages/lyapunov-terminal": [
+   "act",
+   "read"
+  ],
+  "anywhere-labs/Agents-Anywhere:_deprecated/dsh-bridge-before-gateway": [
+   "act",
+   "read"
+  ],
+  "huiliyi37/dsh-tianshu-tui:.": [
+   "act",
+   "read"
+  ],
+  "Fanch-hui/codex-bridge:Packages/BridgeCore/Sources/BridgeDeepSeekHarnessDesktop/Resources/DSHDesktopConnector": [
+   "act",
+   "read",
+   "register"
+  ],
+  "loadingvx/deepseek-harness-workbench-plugin:.": [
+   "act",
+   "read",
+   "register"
+  ],
+  "firstintent/ccteam:dsh-plugins/ccteam-ui": [
+   "act",
+   "read",
+   "register"
+  ],
+  "KelaoHu/dsh-lowtide:packages/dsh-lowtide": [
+   "act",
+   "read",
+   "register"
+  ],
+  "titanwings/dsh-automation:.": [
+   "act",
+   "read",
+   "register"
+  ],
+  "aa2246740/dsh-model-fusion:.": [
+   "act",
+   "read",
+   "register"
+  ],
+  "Contexera/dsh-agent-team:.": [
+   "act",
+   "read",
+   "register"
+  ],
+  "agi-fans/oh-my-dsh:apps/omdsh": [
+   "act",
+   "read",
+   "register"
+  ],
+  "agentscope-ai/agentscope-java:agentscope-service/service-controlplane/sdk/dsh": [
+   "act",
+   "read"
+  ],
+  "gulagala001/oh-my-dsh:plugins/deepseek-workbench": [
+   "act",
+   "read",
+   "register"
+  ],
+  "ds-hu/dsh-acp-paseo:packages/dsh-acp-plus": [
+   "act"
+  ],
+  "franksong2702/dsh-codex-connect:.": [
+   "act",
+   "read",
+   "register",
+   "subscribe"
+  ],
+  "chushixixin/dsh-harness-mcp-server:.": [
+   "act",
+   "read",
+   "register"
+  ],
+  "dsh-tauri/deepseek-harness-desktop:packages/dsh-tauri-scheduler": [
+   "act",
+   "read",
+   "register"
+  ],
+  "PerryLink/dsh-auto-review:.": [
+   "act",
+   "read",
+   "register"
+  ],
+  "ningbainb/Dcode:packages/dsh-runtime/vendor/dcode-zcode-session-import": [
+   "act",
+   "read",
+   "register"
+  ],
+  "WZZNNE/DSH-CyberWorkStation:plugins/dsh-chat-editor": [
+   "act",
+   "read"
+  ],
+  "zhuiyueya/dsh-im-gateway:.": [
+   "act",
+   "read",
+   "register"
+  ],
+  "AX1202/ax-feishu-bridge:.": [
+   "act",
+   "read"
+  ],
+  "Ephemeral-AI-Lab/dsh-plugins:plugins/sessions": [
+   "act",
+   "read",
+   "register"
+  ],
+  "yangbobo2021/relay-dsh-plugin-codex:.": [
+   "act",
+   "read",
+   "register",
+   "subscribe"
+  ],
+  "SpookySandwich/dsh-plugin-message-edit:.": [
+   "act",
+   "read",
+   "register",
+   "subscribe"
+  ],
+  "text2future/flowix:dsh-appserver": [
+   "act",
+   "read"
+  ],
+  "xx-hub/dsh-craft-your-textbook:.": [
+   "act",
+   "read",
+   "register"
+  ],
+  "wenbin-wb/dsh-bridge:.": [
+   "act",
+   "read",
+   "register"
+  ],
+  "EarzuChan/DshVibeLearning:.": [
+   "act",
+   "read",
+   "register"
+  ],
+  "MichengAI/dsh-im-connect:.": [
+   "act",
+   "read",
+   "register",
+   "subscribe"
+  ],
+  "dsh-tauri/deepseek-harness-desktop:packages/dsh-tauri-worktree": [
+   "act",
+   "read",
+   "register"
+  ],
+  "EdgeTypE/dsh-better-deepseek:.": [
+   "act",
+   "read",
+   "register"
+  ],
+  "ningbainb/deepseek-harness-desktop:packages/dsh-desktop-repair": [
+   "act"
+  ],
+  "shengsheng90/DSH-taskboard:.": [
+   "act",
+   "read",
+   "register"
+  ],
+  "not-big-dog/DSH-pipeline-kernel:.": [
+   "act",
+   "read",
+   "register",
+   "subscribe"
+  ],
+  "extracurricular-ai/dsh-filesnap:.": [
+   "act",
+   "read",
+   "register"
+  ],
+  "sourcepro5/WeChatAgent:packages/dsh-social-bridge-plugin": [
+   "act",
+   "read",
+   "register"
+  ],
+  "ZSeven-W/dsh-crew:.": [
+   "act",
+   "read",
+   "register"
+  ],
+  "omdsh-dev/dsh-mnemon:.": [
+   "act",
+   "read",
+   "register",
+   "subscribe"
+  ],
+  "Kanadego/dsh-heartbeat:.": [
+   "act",
+   "read",
+   "register"
+  ],
+  "fan56/dsh-tui-pi:.": [
+   "act",
+   "read",
+   "register"
+  ],
+  "csyangwen/dsh-memory-evolve:.": [
+   "act",
+   "read",
+   "register"
+  ],
+  "Bees-bot/bees-desktop:dsh-runtime/plugin": [
+   "act",
+   "read",
+   "register"
+  ],
+  "WZZNNE/DSH-CyberWorkStation:plugins/dsh-temp-chat": [
+   "act",
+   "read"
+  ],
+  "fredalxin/dsh-solo-thinking:.": [
+   "act",
+   "read",
+   "register"
+  ],
+  "jiezeng2004-design/dsh-chatgpt-bridge:.": [
+   "act",
+   "read",
+   "register"
+  ],
+  "agentrq/agentrq:plugins/deepseek-harness": [
+   "act",
+   "read",
+   "register"
+  ],
+  "inclusionAI/Avernet:apps/bcs/crates/plugins/deepseek-harness-channel-bcn": [
+   "act",
+   "read"
+  ],
+  "Moeblack/dsh-message-edit:.": [
+   "act",
+   "read",
+   "register"
+  ],
+  "LouisHaoL/dsh-timer-agent:.": [
+   "act",
+   "read",
+   "register"
+  ],
+  "jermaine123123/agent-context-editor:adapters/deepseek-harness": [
+   "act",
+   "read",
+   "register"
+  ],
+  "SCSpotato/dsh-remote:remote-control": [
+   "act",
+   "read"
+  ],
+  "kelvinschen/acpus:packages/dsh": [
+   "act",
+   "read",
+   "register"
+  ],
+  "Blank-not-black/dsh-Remote:packages/plugin": [
+   "act",
+   "read",
+   "register"
+  ],
+  "hi-wenw/dsh-telegram-channel:.": [
+   "act",
+   "read"
+  ],
+  "HsiangNianian/dsh-auto-continue:.": [
+   "act",
+   "read",
+   "register"
+  ],
+  "WZZNNE/DSH-CyberWorkStation:plugins/dsh-memory-lite": [
+   "act",
+   "read",
+   "register"
+  ],
+  "loopx-project/loopx:packages/dsh-loopx-plugin": [
+   "act",
+   "read",
+   "register"
+  ],
+  "Ebony-Vinyl/EAC-Desktop:dsh-desktop/assets/plugins/dsh-compact": [
+   "act",
+   "read",
+   "register"
+  ],
+  "vibeinging/dsh-desktop:packages/dsh-model-inheritance": [
+   "read"
+  ],
+  "fyjgtddco/DSH-SW-and-CAD:engineering/plugins/dsh-engineering-ui": [
+   "act",
+   "read",
+   "register"
+  ],
+  "Yuuyuko-uu/dsh-speak-up:.": [
+   "act",
+   "read",
+   "register"
+  ],
+  "LoserFox/dsh-gal:.": [
+   "act",
+   "read",
+   "register"
+  ],
+  "Yuuyuko-uu/dsh-fish-memory:.": [
+   "act",
+   "read",
+   "register"
+  ],
+  "biociao/dsh-science:packages/dsh-model-tier": [
+   "act",
+   "read",
+   "register"
+  ],
+  "Zai-G/dsh-preset-workshop:.": [
+   "act",
+   "read",
+   "register",
+   "subscribe"
+  ],
+  "starslittle/dsh-queue-plus:.": [
+   "read",
+   "register"
+  ],
+  "HakureiMonika/dsh-sandbox-escalation-fix:.": [
+   "act",
+   "read"
+  ],
+  "vigneshv1cky/harness-studio:plugins/sessions": [
+   "act",
+   "read",
+   "register"
+  ],
+  "cyber-ai-agent/dsh-cyber:packages/harness-bundle": [
+   "read",
+   "register"
+  ],
+  "NanmiCoder/dsh-agent-teams:.": [
+   "act",
+   "read",
+   "register"
+  ],
+  "toolclub/dsh-agent-team-gui:.": [
+   "act",
+   "read",
+   "register"
+  ],
+  "bychv/dsh-preset-enhance:.": [
+   "act",
+   "read",
+   "register"
+  ],
+  "Ephemeral-AI-Lab/dsh-plugins:plugins/loop": [
+   "act",
+   "read",
+   "register"
+  ],
+  "techflag/workdsh:packages/providers/browser-session": [
+   "read",
+   "register"
+  ],
+  "dsh-tauri/deepseek-harness-desktop:packages/dsh-tauri-ui": [
+   "act",
+   "read",
+   "register",
+   "subscribe"
+  ],
+  "pengyue-polaron/deepseek-harness-genui:.": [
+   "act",
+   "read",
+   "register"
+  ],
+  "jo32/DeepDeck:plugins/app-conversations": [
+   "act",
+   "read",
+   "register"
+  ],
+  "Norman-else/dsh-claude:.": [
+   "act",
+   "read",
+   "register",
+   "subscribe"
+  ],
+  "suntianc/dsh-codex-auth:.": [
+   "act",
+   "read",
+   "register"
+  ],
+  "hikarioyama/Smart-DSH:dsh-tasks": [
+   "act",
+   "read",
+   "register"
+  ],
+  "justhalfbit/dsh-plugin-memory:.": [
+   "act",
+   "read",
+   "register",
+   "subscribe"
+  ],
+  "mem9-ai/mem9:dsh-plugin": [
+   "act",
+   "read",
+   "register"
+  ],
+  "gulagala001/oh-my-dsh:.": [
+   "act",
+   "read",
+   "register"
+  ],
+  "adoresever/graph-memory:.": [
+   "act",
+   "read",
+   "register"
+  ],
+  "openbkn-ai/bkn-dsh:packages/openbkn-business-context": [
+   "act",
+   "read",
+   "register"
+  ],
+  "Yuuyuko-uu/dsh-qq-bridge:.": [
+   "act",
+   "read",
+   "register"
+  ],
+  "eee1723/dsh-houdini:.": [
+   "act",
+   "read",
+   "register"
+  ],
+  "huxint/dsh-team:.": [
+   "act",
+   "read",
+   "register"
+  ],
+  "lcestou/dsh-oh-my-claude:.": [
+   "act",
+   "read"
+  ],
+  "zhu1090093659/dsh-web:packages/dsh-task-board": [
+   "act",
+   "read",
+   "register"
+  ],
+  "Chinesezjc/dsh-interconnect:.": [
+   "read",
+   "register"
+  ],
+  "eleckoi/ElecKoi:packages/client/features/dsh-client-creator-studio": [
+   "act",
+   "read",
+   "register",
+   "subscribe"
+  ],
+  "THEWOLFWALKER/dsh-notifier:.": [
+   "act",
+   "read",
+   "register",
+   "subscribe"
+  ],
+  "chenxiachan/thoughtdag:dsh": [
+   "act",
+   "read",
+   "register"
+  ],
+  "sulfide2085/dsh-skill-manager:.": [
+   "read",
+   "register"
+  ],
+  "fwerkor/local-shell-mcp:.": [
+   "read",
+   "register"
+  ],
+  "jo32/DeepDeck:plugins/browser": [
+   "act",
+   "read",
+   "register",
+   "subscribe"
+  ],
+  "hikarioyama/Smart-DSH:dsh-btw": [
+   "act",
+   "read",
+   "register"
+  ],
+  "HuanLinOTO/dsh-plugin-aigc-canvas:.": [
+   "act",
+   "read",
+   "register",
+   "subscribe"
+  ],
+  "1420079678-ctrl/agent-body:workspace/plugins/dsh-agent-teams-pro": [
+   "act",
+   "read",
+   "register"
+  ],
+  "techflag/workdsh:packages/plugins/connectors": [
+   "act",
+   "read",
+   "register"
+  ],
+  "WZZNNE/DSH-CyberWorkStation:plugins/dsh-desktop-pet": [
+   "read",
+   "register",
+   "subscribe"
+  ],
+  "muyuanjin/dsh-ptc-plus:.": [
+   "act",
+   "read",
+   "register"
+  ],
+  "xohmai/dsh-session-delete:.": [
+   "act",
+   "read",
+   "register"
+  ],
+  "DSH-APP/DSHA:app/src/main/assets/builtin-plugins/dsh-task-notifier": [
+   "act",
+   "read"
+  ],
+  "zilliztech/memsearch:plugins/dsh": [
+   "act",
+   "read",
+   "register"
+  ],
+  "TFboy1/dsh-minecraft-ui:.": [
+   "act",
+   "read",
+   "register"
+  ],
+  "dpskh/dsh-a2a:.": [
+   "act",
+   "read"
+  ],
+  "omdsh-dev/dsh-advisor:.": [
+   "read",
+   "register"
+  ],
+  "dsh-tui/dsh-tui:.": [
+   "act",
+   "read",
+   "register"
+  ],
+  "LazyAGI/LazyMind:integrations/dsh-workflow": [
+   "act",
+   "read",
+   "register"
+  ],
+  "rootkiller6788/dsh-flow:.": [
+   "act",
+   "read",
+   "register",
+   "subscribe"
+  ],
+  "Yan-Zero/dsh-codex:.": [
+   "act",
+   "read",
+   "register"
+  ],
+  "Chiyang001/DSHAN:runtime/dsh-peer": [
+   "act",
+   "read",
+   "register"
+  ],
+  "vigneshv1cky/harness-studio:plugins/watch": [
+   "act",
+   "read",
+   "register"
+  ],
+  "vigneshv1cky/harness-studio:plugins/connectors": [
+   "read",
+   "register"
+  ],
+  "Yuuyuko-uu/dsh-feiyu-mood:.": [
+   "act",
+   "read",
+   "register"
+  ],
+  "vlln/whale-girl:.": [
+   "act",
+   "read",
+   "register",
+   "subscribe"
+  ],
+  "mingzeng21/dsh-obsidian:.": [
+   "read",
+   "register"
+  ],
+  "Anionex/dsh-vision-toolkit:.": [
+   "act",
+   "read",
+   "register"
+  ],
+  "DSH-APP/DSHA:app/src/main/assets/app-integration": [
+   "act",
+   "read"
+  ],
+  "DanielBlomma/cortex:plugins/dsh-cortex": [
+   "read"
+  ],
+  "HuanLinOTO/dsh-plugin-yet-another-subagent:.": [
+   "act",
+   "read",
+   "register",
+   "subscribe"
+  ],
+  "Anionex/dsh-computer-use:.": [
+   "act",
+   "read",
+   "register"
+  ],
+  "kmjskai/floralmd:FloralMD/HarnessPlugins/dsh-notify": [
+   "act",
+   "subscribe"
+  ],
+  "ranxianglei/billion-context:.": [
+   "act",
+   "read",
+   "register"
+  ],
+  "Fei2411/DeepSeek-Bot:ds-bot": [
+   "act",
+   "read",
+   "register"
+  ],
+  "drscrewdriver/dsh-prime-memory:.": [
+   "act",
+   "read",
+   "register"
+  ],
+  "WZZNNE/DSH-CyberWorkStation:plugins/dsh-vision-bridge-zh": [
+   "act",
+   "read",
+   "register",
+   "subscribe"
+  ],
+  "jwoo1982217-eng/dsh-phone:model-routing": [
+   "read",
+   "register"
+  ],
+  "riesbri/dshline:packages/dshline": [
+   "act",
+   "read"
+  ],
+  "liustack/modlens:.": [
+   "act",
+   "read",
+   "register"
+  ],
+  "wingsky-1/dsh-plugin-hub:packages/dsh-provider-usage": [
+   "read",
+   "register"
+  ],
+  "ChenRuoT/dsh-sidebar-qa:.": [
+   "act",
+   "read",
+   "register"
+  ],
+  "JAdpp/dsh-whale-galgame:.": [
+   "act",
+   "read",
+   "register"
+  ],
+  "V1ki/dsh-plugin-subscriptions:.": [
+   "read",
+   "register"
+  ],
+  "XDTrees/dsh-xdpool:.": [
+   "read",
+   "register"
+  ],
+  "XCNXNXNX/dsh-portable-tavern:.": [
+   "act",
+   "read",
+   "register"
+  ],
+  "DIAG5/dsh-better-input:.": [
+   "act",
+   "read",
+   "register"
+  ],
+  "JunNanLYS/dsh-layered-memory:.": [
+   "act",
+   "read",
+   "register"
+  ],
+  "WZZNNE/DSH-CyberWorkStation:plugins/dsh-token-usage-plus": [
+   "read",
+   "register"
+  ],
+  "patrykorwat/open-dream-rsi:plugins/deepseek_harness": [
+   "act",
+   "read"
+  ],
+  "xiehuan123/dsh-deepread:.": [
+   "act",
+   "read",
+   "register"
+  ],
+  "WizisCool/dsh-ears:.": [
+   "act",
+   "read"
+  ],
+  "a1exsun/dsh-council:.": [
+   "act",
+   "read",
+   "register"
+  ],
+  "chumingjun/dsh-harness-one:dsh-plugins/dsh-ccpg-orchestrator": [
+   "read",
+   "register"
+  ],
+  "WNJXYK/dsh-codex-oauth:.": [
+   "act",
+   "read",
+   "register"
+  ],
+  "opencues/opencues:integrations/dsh": [
+   "act",
+   "read",
+   "register"
+  ],
+  "WZZNNE/DSH-CyberWorkStation:plugins/dsh-local-reasoning": [
+   "act",
+   "read",
+   "register"
+  ],
+  "cv-superding/dsh-deepseek-web-login:.": [
+   "read",
+   "register"
+  ],
+  "oh-my-dsh/dsh-plugin-upgrade-skill:benchmark/tasks/H8-fire-drill/solution/plugin/drill-host": [
+   "read"
+  ],
+  "lninghaha/dsh-coding-subscription-oauth:.": [
+   "read",
+   "register"
+  ],
+  "oh-my-dsh/dsh-plugin-upgrade-skill:benchmark/tasks/H27-undeclared-import-trap/solution/plugin": [
+   "read"
+  ],
+  "EricWang1358/dsh-web-studyhub:.": [
+   "act",
+   "read"
+  ],
+  "thibautrey/multivibe:plugins/dsh-multivibe": [
+   "act",
+   "read",
+   "register"
+  ],
+  "GooDAnDReaDY/dsh-subscriptions:.": [
+   "act",
+   "read",
+   "register"
+  ],
+  "CARVIN94/dsh-router:.": [
+   "read",
+   "register"
+  ],
+  "oh-my-dsh/dsh-plugin-upgrade-skill:benchmark/tasks/H1-plane-trap/solution/plugin": [
+   "read"
+  ],
+  "oh-my-dsh/dsh-plugin-upgrade-skill:benchmark/tasks/H26-notlisted-trap/solution/plugin": [
+   "read"
+  ],
+  "hewzhew/dsh-agent-rp:.": [
+   "act",
+   "read",
+   "register"
+  ],
+  "toby-bridges/api-relay-audit:.": [
+   "act",
+   "read",
+   "register"
+  ],
+  "dphmoblie/deepseek-harness-android:scripts/runtime-profile/plugins/dsh-mobile-shizuku": [
+   "act",
+   "read",
+   "register"
+  ],
+  "flizzywine/dsh-tavern:tavern-plugin": [
+   "read"
+  ],
+  "xlight/deepseek-visionary:packages/dsh-plugin": [
+   "read",
+   "register",
+   "subscribe"
+  ],
+  "ManoloRemiddi/augmentor-agent:apps/browser/plugin": [
+   "act",
+   "read",
+   "register"
+  ],
+  "gurio-wine/dsh-account-hub:.": [
+   "act",
+   "read",
+   "register"
+  ],
+  "kunjinkao-os/dsh-mobile-gui-agent:.": [
+   "act",
+   "read",
+   "register"
+  ],
+  "Core-Mate/OpenGUI:deepseek-harness-plugin": [
+   "act",
+   "read",
+   "register"
+  ],
+  "tommy0103/obelisk:packages/dsh-plugin": [
+   "act",
+   "read",
+   "register"
+  ],
+  "raullenchai/rapid-mlx-dsh-provider:.": [
+   "register"
+  ],
+  "fyjgtddco/DSH-SW-and-CAD:third-party-patched/dsh-codearts-auth": [
+   "act",
+   "read",
+   "register"
+  ],
+  "oil-oil/dsh-vision:.": [
+   "register"
+  ],
+  "dingminhua/dsh-connect-trae:.": [
+   "register"
+  ],
+  "amlyczz/dsh-agy-link:.": [
+   "register",
+   "subscribe"
+  ],
+  "Axiaohungry/dsh-llm-workbuddy:.": [
+   "register"
+  ],
+  "chaos-03x/dsh-agy:.": [
+   "read",
+   "register"
+  ],
+  "FishBottle7/opencode2dsh:packages/plugin": [
+   "register"
+  ],
+  "yhshzh/dsh-cline-pass:.": [
+   "register"
+  ],
+  "jimoto-no-llm/rustdsh:plugins/rdsh-direct-models": [
+   "read",
+   "register"
+  ],
+  "MnemosyneOS/mnemosyne:dsh-plugin": [
+   "read",
+   "register"
+  ],
+  "yembors64632/dsh-connect:.": [
+   "register"
+  ],
+  "cv-superding/dsh-webin:.": [
+   "register"
+  ],
+  "jwoo1982217-eng/dsh-phone:phone-account": [
+   "act",
+   "read",
+   "register"
+  ],
+  "zaimokuza-yoshiteru/dsh-acp-adapter:.": [
+   "act",
+   "read",
+   "register",
+   "subscribe"
+  ],
+  "LiZhenNet/dsh-antigravity:.": [
+   "read",
+   "register",
+   "subscribe"
+  ],
+  "yu-wenchao/dsh-opencode-free-models:plugin/dsh-opencode-free-models": [
+   "register"
+  ],
+  "Ajwyunsx/dsh-cmdgo-provider:.": [
+   "register"
+  ],
+  "Ebony-Vinyl/dsh-our-free-model:.": [
+   "register"
+  ],
+  "RSLN-creator/dsh-web-bridge:package/dsh-webcode-bridge": [
+   "act",
+   "register"
+  ],
+  "orrinzeng/dsh-cursor-subscription:.": [
+   "read",
+   "register",
+   "subscribe"
+  ],
+  "arcships/rutis:crates/rutis-dsh/dsh/aimux": [
+   "register"
+  ],
+  "Aa728848/dsh-chatgpt-subscription:.": [
+   "register"
+  ],
+  "jiesou/dsh-commandcode-go-provider:.": [
+   "register"
+  ],
+  "klarkxy/open-console-gateway:integrations/dsh-plugin": [
+   "register"
+  ],
+  "masknull/dsh-qoder-connect:.": [
+   "read",
+   "register"
+  ],
+  "Ephemeral-AI-Lab/dsh-plugins:plugins/mock": [
+   "act",
+   "register"
+  ],
+  "LKQ667/metamath-harness:plugins/dsh-cline-free-provider": [
+   "register"
+  ],
+  "LKQ667/metamath-harness:plugins/dsh-workbuddy-connect": [
+   "register"
+  ],
+  "Duskriver/dsh-opencode-go:.": [
+   "read",
+   "register"
+  ],
+  "dushaobindoudou/dsh-freeroute:.": [
+   "act",
+   "register"
+  ],
+  "Yunado/dsh-qwen38-local-qol:.": [
+   "read",
+   "register"
+  ],
+  "Ianzhyh/workbuddy-to-dsh:dsh-plugin": [
+   "act",
+   "register"
+  ],
+  "shatyuka/dsh-llm-codebuddy:.": [
+   "act",
+   "read",
+   "register",
+   "subscribe"
+  ],
+  "Mars-Sea/dsh-commandcode-provider:.": [
+   "register"
+  ],
+  "LKQ667/metamath-harness:plugins/dsh-provider-qoder": [
+   "read",
+   "register"
+  ],
+  "chengshenyangtai/dsh-workbuddy-trae-qoder-connect:.": [
+   "register"
+  ],
+  "AITabby/dockyard-dsh:packages/dsh-plugin": [
+   "register"
+  ],
+  "WSL043/dsh-codex-subscription:.": [
+   "act",
+   "read",
+   "register",
+   "subscribe"
+  ],
+  "PC2005-cloud/dsh-pet:tools/cordis-probe": [
+   "register"
+  ],
+  "xinyuquan985-coder/DSH-webtokens:plugins/dsh-web-bridge": [
+   "act",
+   "register"
+  ],
+  "BlockRunAI/dsh-clawrouter:.": [
+   "act",
+   "register"
+  ],
+  "T-Auto/dsh-std:packages/adapter-dsh": [
+   "register"
+  ],
+  "dingminhua/dsh-connect-workbuddy:.": [
+   "register"
+  ],
+  "hdhgsysh/dsh-connect-qoder:.": [
+   "register"
+  ],
+  "BaronCyrus/dsh-packycode-api:.": [
+   "act",
+   "register"
+  ],
+  "jiesou/dsh-opencode-zen-free-provider:.": [
+   "register"
+  ],
+  "eric8810/rutis:host": [
+   "register"
+  ],
+  "xiaozhe7772222/dsh-opencode-zen:.": [
+   "register"
+  ],
+  "picoaide/picoaide-harness:packages/host/enterprise": [
+   "act",
+   "read",
+   "register"
+  ],
+  "Rain-kl/dsh-preset-plus:.": [
+   "act",
+   "register"
+  ],
+  "kenz1117/dsh-engram:.": [
+   "act",
+   "register"
+  ],
+  "ningbainb/deepseek-harness-desktop:packages/dsh-value-mode": [
+   "act",
+   "read",
+   "register"
+  ],
+  "lemoncat7/dsh-knowledge:.": [
+   "act",
+   "register"
+  ],
+  "ExElectron/dsh-tool-hongtou:.": [
+   "act",
+   "read",
+   "register"
+  ],
+  "yjh051108/dsh-agi-harness:plugins/dsh-engram-relay": [
+   "act",
+   "register"
+  ],
+  "JunNanLYS/dsh-layered-memory:bench/harness/dsh-bench-runner": [
+   "act"
+  ],
+  "AgentDebugX/AgentDebugX:integrations/dsh-agentdebugx": [
+   "act",
+   "register"
+  ],
+  "ZhijunLStudio/SearchVidGen:packages/dsh-video-tool": [
+   "act",
+   "register"
+  ],
+  "timeance/dsh-approve-for-me:.": [
+   "act",
+   "read",
+   "register"
+  ],
+  "myYangyunfan/dsh_desktop:dsh-desktop/assets/plugins/dsh-prompt-optimizer": [
+   "act"
+  ],
+  "Y1X1n/dsh-prompt-optimizer:.": [
+   "act"
+  ],
+  "seven282/oss-prompt-optimizer:.": [
+   "act",
+   "register"
+  ],
+  "LYiHub/pub-dsh-privacy-router:.": [
+   "act"
+  ],
+  "moon09300731/dsh-approval-gate:.": [
+   "act",
+   "read",
+   "register"
+  ],
+  "WM-CODER/custom-first-control-prompt:.": [
+   "act",
+   "read",
+   "register"
+  ],
+  "sagirimo/BioDSH:packages/dsh-biodsh": [
+   "act",
+   "read",
+   "register"
+  ],
+  "Jeremy-xuan/SocraticNovel:plugins/socratic-narrative": [
+   "act"
+  ],
+  "modelstudioai/cli:packages/bailian-memo-dsh": [
+   "act",
+   "read",
+   "register"
+  ],
+  "yj-liuzepeng/dsh-project-brain:.": [
+   "act"
+  ],
+  "Cerbur/clutch-dsh:packages/clutch-dsh-title": [
+   "act",
+   "register"
+  ],
+  "nowledge-co/community:nowledge-mem-deepseek-harness-plugin": [
+   "act",
+   "read"
+  ],
+  "ningbainb/deepseek-harness-desktop:packages/dsh-desktop-compat": [
+   "act",
+   "read",
+   "register"
+  ],
+  "memorax-ai/memorax-code:packages/ts/memorax-code-dsh-adapter": [
+   "act"
+  ],
+  "wingsky-1/dsh-plugin-hub:packages/dsh-mcp-manager": [
+   "act",
+   "read",
+   "register"
+  ],
+  "Yan-Zero/dsh-remote-ssh:.": [
+   "act",
+   "read",
+   "register"
+  ],
+  "HTian-qwq/prts-terrarchive:.": [
+   "act",
+   "read",
+   "register"
+  ],
+  "BillCx330/dsh-plugin-notify-sounds:.": [
+   "act",
+   "read",
+   "register",
+   "subscribe"
+  ],
+  "WSL043/DSH-Portable:experiments/appshots/plugin": [
+   "read",
+   "register"
+  ],
+  "duhu2000/dsh-mcp-connector:.": [
+   "act",
+   "read",
+   "register"
+  ],
+  "whyihaveyou/dsh-suite:packages/plugins/plugin-session-export": [
+   "read",
+   "register"
+  ],
+  "Tencent/skillhub:dsh-plugin": [
+   "read",
+   "register"
+  ],
+  "Yuuyuko-uu/dsh-tts-bridge:.": [
+   "act",
+   "read",
+   "register"
+  ],
+  "MrWeiCodes/dsh-permgate:.": [
+   "act",
+   "read"
+  ],
+  "oh-my-dsh/dsh-plugin-upgrade-skill:benchmark/tasks/M7-d399-overlay/solution/plugin": [
+   "read",
+   "register"
+  ],
+  "zkforge/dsh-claude-desktop-theme:.": [
+   "act",
+   "read",
+   "register"
+  ],
+  "kenz1117/dsh-ui-usage-billing:.": [
+   "read",
+   "register"
+  ],
+  "nzl153/dsh-pet-whale:.": [
+   "read"
+  ],
+  "LiPu-jpg/Openwrite:packages/studio-panel": [
+   "act",
+   "read",
+   "register"
+  ],
+  "LaoYueHanNi/dsh-git-worktree:.": [
+   "act",
+   "read",
+   "register"
+  ],
+  "dream-num/univer-workspace:packages/dsh-univer-workspace-plugin": [
+   "act",
+   "read",
+   "register",
+   "subscribe"
+  ],
+  "limbo947/dsh-recall-plugin:.": [
+   "act",
+   "read",
+   "register"
+  ],
+  "anywhere-labs/dsh-desktop:dsh-plugin-desktop": [
+   "act",
+   "read",
+   "register",
+   "subscribe"
+  ],
+  "HongMing-Huang/dsh-file-upload:.": [
+   "read",
+   "register"
+  ],
+  "eri64/dsh-claude-ux:.": [
+   "act",
+   "read",
+   "register"
+  ],
+  "CanglongCl/dsh-web-review:packages/dsh-web-review": [
+   "act",
+   "read",
+   "register"
+  ],
+  "ningbainb/deepseek-harness-desktop:packages/dsh-mode-switcher": [
+   "act",
+   "read",
+   "register"
+  ],
+  "LaoYueHanNi/dsh-token-usage:.": [
+   "read",
+   "register"
+  ],
+  "CAPTAIN1275/dsh-ui-web:packages/dsh-aionui-panel": [
+   "act",
+   "read",
+   "register"
+  ],
+  "omdsh-dev/dsh-genui:.": [
+   "read",
+   "register"
+  ],
+  "Ericwong5021/deepseek-plugin-store:.": [
+   "act",
+   "read",
+   "register"
+  ],
+  "dataelement/dsh-site-selection:.": [
+   "act",
+   "read",
+   "register"
+  ],
+  "MichengAI/dsh-archive-manager:.": [
+   "act",
+   "read",
+   "register"
+  ],
+  "bill9109/dsh-web-ui-notify:.": [
+   "act",
+   "read",
+   "register"
+  ],
+  "PerryLink/dsh-checkpoint-rewind:.": [
+   "act",
+   "read",
+   "register"
+  ],
+  "lehhair/dsh-mobile:.": [
+   "act",
+   "read"
+  ],
+  "Gin-7/dsh-pet-remielle:.": [
+   "act",
+   "read",
+   "register"
+  ],
+  "Cerbur/clutch-dsh:packages/clutch-dsh-worktree": [
+   "read"
+  ],
+  "drscrewdriver/dsh-browser-cdp:.": [
+   "act",
+   "read",
+   "register"
+  ],
+  "cocofhu/skillhub:.": [
+   "read",
+   "register"
+  ],
+  "JRJRJPRO/dsh-chat-tree:.": [
+   "act",
+   "read",
+   "register"
+  ],
+  "XiaoMaColtAI/math-modeling-skill:dsh-plugin/math-modeling-agent/plugins/dsh-math-modeling-ui": [
+   "act",
+   "read",
+   "register"
+  ],
+  "MichengAI/dsh-codex-ui:.": [
+   "act",
+   "read",
+   "register",
+   "subscribe"
+  ],
+  "huliux/dsh-asr-plugin:.": [
+   "act",
+   "read",
+   "register"
+  ],
+  "dataelement/dsh-ming-life:.": [
+   "act",
+   "read",
+   "register"
+  ],
+  "Aisland-SJL/dsh-worktable:01_content": [
+   "read",
+   "register",
+   "subscribe"
+  ],
+  "mmparko/dsh-purge:.": [
+   "act",
+   "read",
+   "register"
+  ],
+  "DSH-APP/DSHA:app/src/main/assets/builtin-plugins/dsh-web-mobile": [
+   "act",
+   "read",
+   "register"
+  ],
+  "lencx/Minke:packages/harness-overlay": [
+   "act",
+   "read",
+   "register"
+  ],
+  "crafter-station/petdex:packages/petdex-desktop-native/integrations/dsh": [
+   "read"
+  ],
+  "g-yixuan/dsh-sidenote:.": [
+   "act",
+   "read",
+   "register"
+  ],
+  "newbieYi/dsh-dify-builder:packages/dsh-dify-sidebar": [
+   "act",
+   "read",
+   "register",
+   "subscribe"
+  ],
+  "feibi-mochi/deepseek-harness-control-center:.": [
+   "act",
+   "read",
+   "register"
+  ],
+  "datit309/supergraph:plugins/supergraph": [
+   "act",
+   "read",
+   "register"
+  ],
+  "newbieYi/dsh-dify-builder:packages/dsh-dify-panel": [
+   "read",
+   "register"
+  ],
+  "Hilbert-beinghappy/seektty:.": [
+   "act",
+   "read",
+   "subscribe"
+  ],
+  "anywhere-labs/dsh-desktop:dsh-plugin-desktop-beta": [
+   "act",
+   "read",
+   "register",
+   "subscribe"
+  ],
+  "Totoro-qaq/dsh-plugin-bridge:.": [
+   "act",
+   "read",
+   "register"
+  ],
+  "sryimnoob123/dsh-starter:plugins/plugin-global-prompt": [
+   "act",
+   "read",
+   "register",
+   "subscribe"
+  ],
+  "Nono-neko/dsh-browser:.": [
+   "act",
+   "read",
+   "register"
+  ],
+  "sugarforever/dsh-plugins:dsh-zvec-grep": [
+   "read",
+   "register"
+  ],
+  "ningbainb/deepseek-harness-desktop:packages/dsh-user-scope": [
+   "read"
+  ],
+  "AngelosZou/dsh-multi-folder:.": [
+   "act",
+   "read",
+   "register"
+  ],
+  "omdsh-dev/DSH-better-sidebar:.": [
+   "act",
+   "read",
+   "register",
+   "subscribe"
+  ],
+  "KyoMio/dsh-zen-remote:.": [
+   "act",
+   "read",
+   "register",
+   "subscribe"
+  ],
+  "dingyi222666/dsh-session-notification:.": [
+   "act",
+   "read",
+   "register"
+  ],
+  "yoli-mi/dsh-client-ui-custom:.": [
+   "read",
+   "register"
+  ],
+  "Iwctwbh/dsh-flowglass:dynamic-toolbox": [
+   "act",
+   "read"
+  ],
+  "ningbainb/deepseek-harness-desktop:packages/dsh-aionui-panel": [
+   "act",
+   "read",
+   "register"
+  ],
+  "huangziyuan-general/dsh-novel-forge:.": [
+   "act",
+   "read",
+   "register"
+  ],
+  "xujingchen1996/research-app-toolkit:.": [
+   "act",
+   "read",
+   "register"
+  ],
+  "qiz029/dscode:packages/tui": [
+   "read"
+  ],
+  "myYangyunfan/dsh_desktop:dsh-desktop/assets/plugins/dsh-basics-panel": [
+   "act",
+   "read",
+   "register"
+  ],
+  "aa2246740/dsh-better-display:.": [
+   "act",
+   "read",
+   "register"
+  ],
+  "CAPTAIN1275/dsh-ui-web:packages/dsh-task-board": [
+   "act",
+   "read",
+   "register"
+  ],
+  "iflytek/skillhub:plugins/dsh": [
+   "act",
+   "read",
+   "register"
+  ],
+  "ningbainb/deepseek-harness-desktop:packages/dsh-memory": [
+   "act",
+   "read",
+   "register"
+  ],
+  "SiriLee/dsh-rewind:.": [
+   "act",
+   "read",
+   "register",
+   "subscribe"
+  ],
+  "omdsh-dev/dsh-annotation:.": [
+   "act",
+   "read",
+   "subscribe"
+  ],
+  "xiaoksio/dsh-solution-explorer:.": [
+   "read",
+   "register"
+  ],
+  "rison114514/dsh-endfield-ui:endfield-ui-plugin": [
+   "act",
+   "read",
+   "register"
+  ],
+  "myYangyunfan/dsh_desktop:dsh-desktop/assets/plugins/dsh-synapse": [
+   "act",
+   "read",
+   "register"
+  ],
+  "OreStudio/OreStudio:projects/ores.dsh_environment": [
+   "read",
+   "register"
+  ],
+  "cuiyuestar/Autonomous-Long-Term-Memory-System:adapters/deepseek-harness": [
+   "act",
+   "read",
+   "register"
+  ],
+  "baosfeng/my-dsh-plugins:plugins/dsh-file-activity": [
+   "act",
+   "read",
+   "register"
+  ],
+  "tingfeng347/dsh-vscode-workbench:.": [
+   "act",
+   "read",
+   "register"
+  ],
+  "fourzkw/dsh-drawai:.": [
+   "act",
+   "read",
+   "register"
+  ],
+  "00080000/dsh-project-memory:.": [
+   "read",
+   "register"
+  ],
+  "baosfeng/my-dsh-plugins:plugins/dsh-my-skill-manager": [
+   "read",
+   "register"
+  ],
+  "a86582751/dsh-nexttavern:.": [
+   "act",
+   "read",
+   "register",
+   "subscribe"
+  ],
+  "vibeinging/dsh-desktop:packages/dsh-worktree": [
+   "act",
+   "read",
+   "register"
+  ],
+  "ccq1/dsh-side-panel:.": [
+   "act",
+   "read",
+   "register"
+  ],
+  "IWAIBAOLI/dsh-with-pencil:.": [
+   "act",
+   "read",
+   "register"
+  ],
+  "weijiafu14/pi2dsh:.": [
+   "act",
+   "read"
+  ],
+  "whyihaveyou/dsh-suite:packages/plugins/plugin-team-board": [
+   "act",
+   "read",
+   "register"
+  ],
+  "OMSociety/dsh-ppt-maker:.": [
+   "read",
+   "register"
+  ],
+  "9087/dsh-diff-approval:.": [
+   "act",
+   "read",
+   "register"
+  ],
+  "myYangyunfan/dsh_desktop:dsh-desktop/assets/plugins/dsh-easyrewrite": [
+   "read",
+   "register"
+  ],
+  "Anionex/dsh-turn-rewind:.": [
+   "act",
+   "read",
+   "register"
+  ],
+  "vibeinging/dsh-desktop:packages/dsh-work-references": [
+   "read",
+   "register"
+  ],
+  "baianquanzu/dsh-pentest:.": [
+   "act",
+   "read",
+   "register"
+  ],
+  "gulagala001/dsh-intelligent-ui:.": [
+   "act",
+   "read",
+   "register"
+  ],
+  "dsh-tauri/deepseek-harness-desktop:packages/dsh-tauri-experimental": [
+   "read",
+   "register"
+  ],
+  "jyh20030112/dsh-visual-plugin:.": [
+   "act",
+   "read",
+   "register"
+  ],
+  "guzhou079-arch/deepseek-harness-android:plugins/dsh-plugin-session-rewind": [
+   "act",
+   "read",
+   "register"
+  ],
+  "HuanLinOTO/dsh-plugin-ya-workspace-sidebar:.": [
+   "act",
+   "read",
+   "register",
+   "subscribe"
+  ],
+  "jimoto-no-llm/rustdsh:plugins/rdsh-agent-ui": [
+   "act",
+   "read",
+   "register"
+  ],
+  "houyanchao/dsh-timeline:.": [
+   "act",
+   "read",
+   "register"
+  ],
+  "lujianjun19/dsh-llm-github-copilot:.": [
+   "act",
+   "read",
+   "register"
+  ],
+  "EthanYoQ/Invoice-Downloader:plugins/dsh-invoice-downloader": [
+   "act",
+   "read",
+   "register"
+  ],
+  "sgzeng/pbfuzz:packages/dsh-kanalyzer": [
+   "act",
+   "read",
+   "register"
+  ],
+  "sgzeng/pbfuzz:packages/dsh-pbfuzz": [
+   "act",
+   "read",
+   "register"
+  ],
+  "Phant0Meow/dsh-meow-smooth:.": [
+   "read"
+  ],
+  "taxueseek/dsh-files:.": [
+   "read",
+   "register"
+  ],
+  "FNOSP/fnos-dsh:plugins/dsh-fnos-plugin": [
+   "act",
+   "read",
+   "register"
+  ],
+  "wlj521/dsh-ui-tweaks:.": [
+   "act",
+   "read",
+   "register"
+  ],
+  "CocoSgt/dsh-attachments:.": [
+   "read",
+   "register"
+  ],
+  "oneworks-ai/shikitor:packages/dsh-shikitor": [
+   "act",
+   "read",
+   "register"
+  ],
+  "oh-my-dsh/dsh-plugin-upgrade-skill:benchmark/tasks/H19-workspace-ya/solution/plugin": [
+   "act",
+   "read",
+   "register",
+   "subscribe"
+  ],
+  "PlutoKeating/dsh-lark-bot:.": [
+   "act",
+   "read"
+  ],
+  "citrusli2026/dsh-desktop:plugins/dsh-desktop-controls": [
+   "act",
+   "register"
+  ],
+  "yuhub233/dsh-effort-slider:.": [
+   "act",
+   "read",
+   "register"
+  ],
+  "xiaoyuyu6420/dsh-backup:.": [
+   "act",
+   "read",
+   "register"
+  ],
+  "TiantianFlow/dsh-one-gateway:.": [
+   "act",
+   "read"
+  ],
+  "PerryLink/dsh-lsp-actions:.": [
+   "act",
+   "read",
+   "register"
+  ],
+  "MemPalace/mempalace:.dsh-plugin": [
+   "act",
+   "read"
+  ],
+  "alibaba/skill-up:plugins/dsh-skill-up": [
+   "act",
+   "read",
+   "register"
+  ],
+  "Smalldy/godot-bridge:.": [
+   "act",
+   "read",
+   "register"
+  ],
+  "luowang-ui/dsh-purge-plus:.": [
+   "act",
+   "read",
+   "register"
+  ],
+  "S1N6H/pentest-harness:packages/subagent/subagent-codex": [
+   "act",
+   "register"
+  ],
+  "CAPTAIN1275/dsh-ui-web:packages/dsh-git-graph": [
+   "act",
+   "read",
+   "register"
+  ],
+  "jigjoy-ai/baro:packages/baro-dsh": [
+   "act",
+   "register"
+  ],
+  "S1N6H/pentest-harness:packages/subagent/subagent-claude-code": [
+   "act",
+   "register"
+  ],
+  "Fisfzy/dsh-ego-browser:.": [
+   "act",
+   "register"
+  ],
+  "zhu1090093659/dsh-web:packages/dsh-git-graph": [
+   "act",
+   "read",
+   "register"
+  ],
+  "ManfredCh/Lyapunov:packages/motion-ompl": [
+   "act",
+   "register"
+  ],
+  "wloops/dsh-git-worktree:.": [
+   "act",
+   "register"
+  ],
+  "ManfredCh/Lyapunov:packages/blender": [
+   "act",
+   "read",
+   "register"
+  ],
+  "ManfredCh/Lyapunov:packages/asset-bake": [
+   "act",
+   "register"
+  ],
+  "opdsh/unity-plugin:.": [
+   "act",
+   "read",
+   "register",
+   "subscribe"
+  ],
+  "dsh-wsl-workspace-maintainers/dsh-wsl-workspace:.": [
+   "act",
+   "register"
+  ],
+  "teloa-ai/teloa:packages/local-embedding": [
+   "act"
+  ],
+  "greenthree/ProbHub-skill:plugins/dsh-probhub": [
+   "act",
+   "read",
+   "register"
+  ],
+  "ManfredCh/Lyapunov:packages/grasp-graspgenx": [
+   "act",
+   "register"
+  ],
+  "ManfredCh/Lyapunov:packages/motion-mink": [
+   "act",
+   "register"
+  ],
+  "ManfredCh/Lyapunov:packages/segment-sam3": [
+   "act",
+   "register"
+  ],
+  "dataelement/dsh-desktop:packages/dsh-image-generation": [
+   "act",
+   "read",
+   "register"
+  ],
+  "vigneshv1cky/harness-studio:plugins/terminal": [
+   "act",
+   "register"
+  ],
+  "hr98w/dsh-memory:benchmark/locomo/agent-guard": [
+   "register"
+  ],
+  "myYangyunfan/dsh_desktop:dsh-desktop/assets/plugins/dsh-zcode-migrate": [
+   "register"
+  ],
+  "ningbainb/deepseek-harness-desktop:packages/dsh-personal-prompt": [
+   "act",
+   "read",
+   "register"
+  ],
+  "flymysql/dsh-remote:.": [
+   "register"
+  ],
+  "1420079678-ctrl/agent-body:workspace/plugins/dsh-organism": [
+   "read",
+   "register"
+  ],
+  "HuaJi2077/empty-fort-strategy:.": [
+   "register"
+  ],
+  "Len7183/DSH-Think-zh:.": [
+   "read",
+   "register"
+  ],
+  "tancheng33/dsh-ontology:.": [
+   "act",
+   "register"
+  ],
+  "a735624258/dsh-skill-picker:.": [
+   "register"
+  ],
+  "1420079678-ctrl/agent-body:workspace/plugins/dsh-social-card": [
+   "register"
+  ],
+  "taxueseek/argo:packages/dsh-plugin": [
+   "act",
+   "read",
+   "register",
+   "subscribe"
+  ],
+  "misaka-link/deepseek-harness-docker:plugins/dsh-browser-desktop": [
+   "register"
+  ],
+  "Jeremy-xuan/SocraticNovel:plugins/socratic-engine": [
+   "act",
+   "register"
+  ],
+  "FylarOpen/dsh-fylar-office-editor:.": [
+   "act",
+   "read",
+   "register"
+  ],
+  "MichengAI/dsh-agency-agents:.": [
+   "act",
+   "read",
+   "register",
+   "subscribe"
+  ],
+  "freehul/sgme:adapters/dsh/sgme-bridge": [
+   "register"
+  ],
+  "omdsh-dev/dsh-custom-tool:.": [
+   "register"
+  ],
+  "ningbainb/deepseek-harness-desktop:packages/dsh-chat-artifacts": [
+   "register"
+  ],
+  "cloader/dsh-taskboard:.": [
+   "register"
+  ],
+  "oh-my-dsh/dsh-plugin-upgrade-skill:benchmark/tasks/H9-dsh-web-alpha2/solution/target/packages/dsh-desktop-launcher": [
+   "register"
+  ],
+  "Jeremy-xuan/SocraticNovel:tools/probes/socratic-test": [
+   "register"
+  ],
+  "a137460387/dsh-infinite-gen-x:.": [
+   "register"
+  ],
+  "yyh-001/DSH-X:plugins/dsh-x-memory": [
+   "act",
+   "register"
+  ],
+  "1420079678-ctrl/agent-body:workspace/plugins/dsh-vuln-remediator": [
+   "register"
+  ],
+  "yexi-by/dsh-unrestricted:.": [
+   "act",
+   "read",
+   "register"
+  ],
+  "HerTa-st/Herta-dsh:.": [
+   "read",
+   "register"
+  ],
+  "baosfeng/my-dsh-plugins:plugins/dsh-md-render": [
+   "register"
+  ],
+  "c3cvld7aag/fujiang-dsh:.": [
+   "register"
+  ],
+  "LaplaceYoung/dsh-directorx:.": [
+   "act",
+   "register"
+  ],
+  "KunoLu/sbtd-plugins:packages/dsh-sbtd": [
+   "register"
+  ],
+  "MrWeiCodes/dsh-fs-encoding:.": [
+   "act",
+   "read",
+   "register"
+  ],
+  "agentscope-ai/AgentTeams:plugins/teamharness/adapters/deepseek-harness": [
+   "act",
+   "read",
+   "register"
+  ],
+  "ARFCON/dsh-hotplug-hub:dsh-hotplug-hub/dsh-memory-hub": [
+   "register"
+  ],
+  "literaf/dsh-ai4scholar:.": [
+   "register"
+  ],
+  "picoaide/picoaide-harness:packages/host/browser": [
+   "act",
+   "read",
+   "register"
+  ],
+  "THU-MAIC/dsh-openmaic:.": [
+   "register"
+  ],
+  "ma-pony/deepspider:.": [
+   "register"
+  ],
+  "KannaKuron/dsh-gitbash-shell:.": [
+   "act",
+   "read",
+   "register"
+  ],
+  "reactive-resume/reactive-resume:packages/dsh-plugin": [
+   "register"
+  ],
+  "Vncntvx/dsh-zotero:.": [
+   "act",
+   "read",
+   "register",
+   "subscribe"
+  ],
+  "gosomea/dsh-godot-ai:.": [
+   "register"
+  ],
+  "qtaik/dsh-noname-kit:.": [
+   "act",
+   "register"
+  ],
+  "pointer-a/dsh-server-login:.": [
+   "register"
+  ],
+  "liucaimao2026/dsh-personal-directive:.": [
+   "register"
+  ],
+  "xliaoy/DeepSeekHarness:app/src/main/assets/builtin-plugins/dsh-infinite-gen-4": [
+   "register"
+  ],
+  "chenw2759-wq/dsh-plugin-healthcheck:.": [
+   "register"
+  ],
+  "Justinuse1/pojia-breaker:plugins/pojia-pilot": [
+   "register"
+  ],
+  "T-Auto/dsh-ops:.": [
+   "read",
+   "register"
+  ],
+  "zhu1090093659/dsh-web:packages/dsh-liangshen": [
+   "register"
+  ],
+  "lire1131/dsh-undo-savepoint:.": [
+   "register"
+  ],
+  "Andiii208/dsh-ultramath:.": [
+   "register"
+  ],
+  "fengyungithub/dsh-short-video-studio:.": [
+   "act",
+   "read",
+   "register"
+  ],
+  "Ebony-Vinyl/EAC-design-world:.": [
+   "act",
+   "register"
+  ],
+  "baosfeng/my-dsh-plugins:plugins/dsh-my-memory": [
+   "register"
+  ],
+  "PerryLink/dsh-output-styles:.": [
+   "register"
+  ],
+  "heartleo/hn-cli:plugins/hacker-news": [
+   "register"
+  ],
+  "hkcreeper55-alt/dsh-unrestricted-catgirl:.": [
+   "act",
+   "read",
+   "register"
+  ],
+  "Jackywxsz/DSH-Creator:.": [
+   "act",
+   "register"
+  ],
+  "Chael-Chael/dsh-reference-anything:.": [
+   "act",
+   "read",
+   "register"
+  ],
+  "Scorp1o117/dsh-motion-ui:.": [
+   "act",
+   "register"
+  ],
+  "hellodigua/dsh-emoji:.": [
+   "act",
+   "register"
+  ],
+  "dataelement/dsh-desktop:packages/ppt-runtime/core": [
+   "act",
+   "read",
+   "register"
+  ],
+  "techflag/workdsh:packages/plugins/office": [
+   "act",
+   "read",
+   "register"
+  ],
+  "JerryLiu369/agent-web-search:integrations/dsh": [
+   "read",
+   "register",
+   "subscribe"
+  ],
+  "william-jin-cmu/dsh-stickers:.": [
+   "register"
+  ],
+  "WZZNNE/DSH-CyberWorkStation:plugins/dsh-web-search-plus": [
+   "read",
+   "register",
+   "subscribe"
+  ],
+  "anweat/dsh-web-search-pro:.": [
+   "read",
+   "register",
+   "subscribe"
+  ],
+  "zebbkira/dsh-skills-mcp-manager:.": [
+   "act",
+   "register"
+  ],
+  "naodeng/dsh-qa:.": [
+   "act",
+   "register"
+  ],
+  "ZFXing-lite/zfx-emperor:.": [
+   "register"
+  ],
+  "JingxuanC/causal-memory:dsh-plugin": [
+   "register"
+  ],
+  "siweina/dsh-novel-writer:.": [
+   "register"
+  ],
+  "Ephemeral-AI-Lab/dsh-plugins:plugins/codex-terminal": [
+   "register"
+  ],
+  "cheshireez/dsh-skill-hub:.": [
+   "read",
+   "register"
+  ],
+  "plur-ai/plur:packages/dsh": [
+   "register"
+  ],
+  "automagik-dev/genie:plugins/dsh-workflow-loader": [
+   "act",
+   "read",
+   "register"
+  ],
+  "1420079678-ctrl/agent-body:workspace/plugins/dsh-pentagi": [
+   "register"
+  ],
+  "left0ver/dsh-file-review:.": [
+   "act",
+   "read",
+   "register"
+  ],
+  "Player-MINEPIG/dsh-tavern:.": [
+   "register"
+  ],
+  "techflag/workdsh:packages/bundle": [
+   "act",
+   "read",
+   "register"
+  ],
+  "yoza10635/dsh-argp:.": [
+   "register"
+  ],
+  "runzhliu/deepseek-harness-docker:plugins/dsh-browser-desktop": [
+   "register"
+  ],
+  "Lzh3070/dsh-file-review-tab:.": [
+   "act",
+   "register"
+  ],
+  "Soren-ABT/dsh-knowledge:.": [
+   "read",
+   "register"
+  ],
+  "chiina66/dsh-prompt-inject:.": [
+   "read",
+   "register"
+  ],
+  "picoaide/picoaide-harness:packages/host/cron": [
+   "read",
+   "register"
+  ],
+  "hccccc01333/dsh-excel-chat:bundle": [
+   "register"
+  ],
+  "609476965/dsh-LorebookMD:.": [
+   "register"
+  ],
+  "wqty123/dsh-browser:.": [
+   "register"
+  ],
+  "PerryLink/dsh-memento:.": [
+   "act",
+   "register"
+  ],
+  "zhu1090093659/dsh-web:packages/dsh-ssh": [
+   "register"
+  ],
+  "dickpy/dsh-imagegen:.": [
+   "act",
+   "read",
+   "register",
+   "subscribe"
+  ],
+  "WZZNNE/DSH-CyberWorkStation:plugins/dsh-control-deck": [
+   "register"
+  ],
+  "OMGLogic/dsh-whale-persona:.": [
+   "read",
+   "register"
+  ],
+  "WZZNNE/DSH-CyberWorkStation:plugins/dsh-media-lab": [
+   "register"
+  ],
+  "chinosk6/dsh-roleplay:.": [
+   "act",
+   "read",
+   "register"
+  ],
+  "WZZNNE/DSH-CyberWorkStation:plugins/dsh-skin-studio": [
+   "register"
+  ],
+  "detongz/dsh-client-ui-obsidian-memory:.": [
+   "register"
+  ],
+  "v587d/capital-generation:.": [
+   "register"
+  ],
+  "GCWing/OpenBitFun:extensions/dsh-openbitfun": [
+   "register"
+  ],
+  "CAPTAIN1275/dsh-ui-web:packages/dsh-ssh": [
+   "register"
+  ],
+  "rsi-gear/gear:.": [
+   "register"
+  ],
+  "Zleap-AI/SAG:integrations/dsh-sag/packages/dsh-sag": [
+   "act",
+   "register"
+  ],
+  "datawhalechina/jev-cookbook:apps/dsh-jev-decision": [
+   "register"
+  ],
+  "caob23/dsh-browser-control:.": [
+   "register"
+  ],
+  "1420079678-ctrl/agent-body:workspace/plugins/dsh-mastery-loop": [
+   "register"
+  ],
+  "1420079678-ctrl/agent-body:workspace/plugins/dsh-reverse-skill": [
+   "register"
+  ],
+  "Rianico/dsh-better-edit:.": [
+   "act",
+   "register"
+  ],
+  "EternalNight996/memory-eternal:.": [
+   "register"
+  ],
+  "HiroHyun/grounded-copy:.": [
+   "register"
+  ],
+  "vigneshv1cky/harness-studio:plugins/remember": [
+   "act",
+   "register"
+  ],
+  "Xilin3/dsh-prompt-persona:.": [
+   "act",
+   "register",
+   "subscribe"
+  ],
+  "yjh051108/fengcha-2.0:.": [
+   "act"
+  ],
+  "vshulcz/deja-vu:extensions/dsh": [
+   "act",
+   "register"
+  ],
+  "PeterTXPan/dsh-unreal-mcp:.": [
+   "act",
+   "register"
+  ],
+  "SeaOf0/dsh-redteam-model:plugins/dsh-campaign-memory": [
+   "act",
+   "read",
+   "register"
+  ],
+  "fb0sh/dsh-pentester:.": [
+   "act",
+   "read",
+   "register"
+  ],
+  "Cyrene-xl/DSH-Cyrene:.": [
+   "act"
+  ],
+  "SeaOf0/dsh-redteam-model:plugins/dsh-refusal-guard": [
+   "act"
+  ],
+  "nano-muse/nanoMuse:harness/dsh-nanomuse": [
+   "act",
+   "read",
+   "register"
+  ],
+  "vigneshv1cky/harness-studio:plugins/devpreview": [
+   "act",
+   "register"
+  ],
+  "SeaOf0/dsh-redteam-model:plugins/dsh-route-boost": [
+   "act",
+   "read",
+   "register"
+  ],
+  "SeaOf0/dsh-redteam-model:plugins/dsh-trace-vault": [
+   "act",
+   "read",
+   "register"
+  ],
+  "412845222/DVStudio:dsh-plugins/dvstudio-director": [
+   "register"
+  ],
+  "dpskk2/dsh-chatsync:.": [
+   "register"
+  ],
+  "lehhair/dsh-diff-viewer:.": [
+   "read",
+   "register"
+  ],
+  "zhaoolee/notes:dsh-plugin": [
+   "register"
+  ],
+  "miuzel/dsh-graph:dsh-graph-host": [
+   "register"
+  ],
+  "Dominic789654/awesome-deepseek-harness:plugins/dsh-code-review": [
+   "register"
+  ],
+  "Sqhao-O/dsh-docs:.": [
+   "register"
+  ],
+  "ADWMC/helm-d:packages/skill-native": [
+   "register"
+  ],
+  "PerryLink/dsh-click:.": [
+   "register"
+  ],
+  "ADWMC/helm-d:packages/skill-ai-security": [
+   "register"
+  ],
+  "FeatherHunter/ilife:packages/plugin-schedule-ilife": [
+   "act",
+   "register"
+  ],
+  "agentic-os-org/ANOLISA:src/agentsight/dsh-plugin": [
+   "register"
+  ],
+  "zaofan-make/dsh-qqbot:.": [
+   "register"
+  ],
+  "xxxyz/DeepSeekHarness-MCP-Manager:.": [
+   "act",
+   "read",
+   "register"
+  ],
+  "lynote-ai/dsh-humanizer:.": [
+   "register"
+  ],
+  "Akimiya-z/codex-guard:dsh": [
+   "register"
+  ],
+  "Ox0400/dsh-vault:.": [
+   "register"
+  ],
+  "FeatherHunter/ilife:packages/plugin-calorie": [
+   "act",
+   "register"
+  ],
+  "SeaOf0/dsh-redteam-model:plugins/dsh-stage-gate": [
+   "read",
+   "register"
+  ],
+  "modelstudioai/cli:packages/bailian-kb-dsh": [
+   "act",
+   "read",
+   "register"
+  ],
+  "SeaOf0/dsh-redteam-model:plugins/dsh-attack-atlas": [
+   "read",
+   "register"
+  ],
+  "giter00/dsh-headroom:.": [
+   "register"
+  ],
+  "ADWMC/helm-d:packages/skill-protocol": [
+   "register"
+  ],
+  "1692775560/dsh-Mimir-Academic-research:packages/mimir": [
+   "act",
+   "read",
+   "register"
+  ],
+  "zenstory-ai/oh-story-dsh:packages/dsh-plugin": [
+   "act",
+   "read",
+   "register"
+  ],
+  "yyh-001/DSH-X:plugins/dsh-x-sync": [
+   "act",
+   "register"
+  ],
+  "Shaky77/weiwen-law-dsh:.": [
+   "register"
+  ],
+  "1420079678-ctrl/agent-body:workspace/plugins/dsh-zero-residence": [
+   "register"
+  ],
+  "SheepofSheep/dsh-doyourweb:.": [
+   "register"
+  ],
+  "caoyiwei850/dsh-ssh-ops:.": [
+   "act",
+   "read",
+   "register"
+  ],
+  "FeatherHunter/ilife:packages/plugin-memo-ilife": [
+   "act",
+   "register"
+  ],
+  "STARDUSTLC666/dsh-remotion:.": [
+   "read",
+   "register"
+  ],
+  "PensiveFei/dsh-secure-audit:.": [
+   "register"
+  ],
+  "HuanLinOTO/dsh-plugin-mineru:.": [
+   "act",
+   "register"
+  ],
+  "Zhenyu98/dsh-context-doctor:.": [
+   "register"
+  ],
+  "justlovemaki/PrismFlowAgent:integrations/dsh": [
+   "act",
+   "read",
+   "register"
+  ],
+  "Tabbit-Browser/dsh-tabbit:.": [
+   "act",
+   "read",
+   "register"
+  ],
+  "ManfredCh/Lyapunov:packages/lyapunov-mcp-extras": [
+   "register"
+  ],
+  "ManfredCh/Lyapunov:packages/generate-marble": [
+   "act",
+   "register"
+  ],
+  "linhut/gongwen-skill:.": [
+   "register"
+  ],
+  "mantis3d/MantisZip:tools/dsh-plugin-mantiszip": [
+   "register"
+  ],
+  "unitarylab/quantum-practices:.": [
+   "register"
+  ],
+  "WSK-build/DSHBox:plugin-manager/dshbox-plugins/assets/plugins/mobile-pilot/plugin": [
+   "register"
+  ],
+  "acefun29/dsh-file-mount:.": [
+   "register"
+  ],
+  "kingsoftcloud/ksadk-python:ksadk/plugins/providers/bundles/dsh-teams-tools": [
+   "register"
+  ],
+  "baisama-cloud/dsh-galgame-generator:.": [
+   "register"
+  ],
+  "SeaOf0/dsh-redteam-model:plugins/dsh-redteam-results": [
+   "read",
+   "register"
+  ],
+  "Jayden-X-L/forkprobe:.": [
+   "act",
+   "read",
+   "register"
+  ],
+  "fengshao1227/ccg-workflow:dsh-ccg": [
+   "act",
+   "register"
+  ],
+  "yjh051108/dsh-agi-harness:plugins/dsh-web-tools": [
+   "register"
+  ],
+  "yzi1b/whale-craft:.": [
+   "register"
+  ],
+  "Cerbur/clutch-dsh:packages/clutch-dsh-fireworks": [
+   "register"
+  ],
+  "yinnho/aginxbrowser:dsh-aginxbrowser": [
+   "register"
+  ],
+  "nicolasmelo1/logion:plugins/dsh-plugin": [
+   "register"
+  ],
+  "GallonHong/ARG-Blueprinter:plugins/dsh-arg-plugin": [
+   "register"
+  ],
+  "techflag/workdsh:packages/plugins/experts": [
+   "act",
+   "read",
+   "register"
+  ],
+  "DingTalk-Real-AI/dsh-dingtalk:.": [
+   "register"
+  ],
+  "lsz-asd/dsh-plugin-session-delete:.": [
+   "register"
+  ],
+  "Tencent/WeKnora:packages/dsh-weknora": [
+   "register"
+  ],
+  "PerryLink/dsh-github:.": [
+   "act",
+   "register"
+  ],
+  "zhangle1/AiAgent:plugins/aiagent-remote": [
+   "act",
+   "read",
+   "register"
+  ],
+  "Jueze-2019/dsh-redteam-mode:packages/redteam-bundle": [
+   "act",
+   "read",
+   "register"
+  ],
+  "xmutfyh/dsh-plugin-writing-guard:.": [
+   "register"
+  ],
+  "anysearch-team/anysearch-dsh:.": [
+   "read",
+   "register"
+  ],
+  "yjh051108/dsh-agi-harness:plugins/dsh-closedloop-mode": [
+   "act",
+   "register"
+  ],
+  "ADWMC/helm-d:packages/skill-web": [
+   "register"
+  ],
+  "kingsoftcloud/ksadk-python:ksadk/plugins/providers/bundles/dsh-knowledge": [
+   "register"
+  ],
+  "PKUfudawei/dsh-capability-menu:.": [
+   "act",
+   "read",
+   "register"
+  ],
+  "ZJU-REAL/Polaris:integrations/deepseek-harness": [
+   "read",
+   "register"
+  ],
+  "amlyczz/dsh-lark-link:.": [
+   "act",
+   "register"
+  ],
+  "Tencent/page-harness:dsh-plugin": [
+   "register"
+  ],
+  "oil-oil/dsh-oil-creator:.": [
+   "register"
+  ],
+  "starsstreaming/beautiCode:integrations/deepseek-harness": [
+   "read",
+   "register"
+  ],
+  "seed-forge/harness-ai-kit:plugins/harness-ai-kit-plugin": [
+   "register"
+  ],
+  "tong-io/tongflow:packages/dsh-tongflow": [
+   "act",
+   "register"
+  ],
+  "1na-ko/dsh-hdc-bridge:.": [
+   "act",
+   "read",
+   "register"
+  ],
+  "FuRongJun-1999/dsh-memory:.": [
+   "register"
+  ],
+  "1420079678-ctrl/agent-body:workspace/plugins/dsh-office-docs": [
+   "register"
+  ],
+  "omdsh-dev/dsh_workflow:.": [
+   "read",
+   "register"
+  ],
+  "agentscope-ai/ReMe:integrations/dsh": [
+   "read",
+   "register",
+   "subscribe"
+  ],
+  "Xuxchloris/Alex:packages/dsh-sdr": [
+   "act",
+   "register"
+  ],
+  "omdsh-dev/dsh-browser:packages/browser/bridge-browser": [
+   "read",
+   "register"
+  ],
+  "hackerFish/dsh-video-studio:.": [
+   "register"
+  ],
+  "zhu1090093659/dsh-trading:packages/base": [
+   "register"
+  ],
+  "zimzaza4/dsh-bash-win:.": [
+   "register"
+  ],
+  "pow505/tobub:platforms/deepseek-harness/plugin": [
+   "register"
+  ],
+  "omdsh-dev/dsh-plugin-check:.": [
+   "register"
+  ],
+  "kingsoftcloud/ksadk-python:ksadk/plugins/providers/bundles/dsh-memory": [
+   "register"
+  ],
+  "PerryLink/dsh-talk:.": [
+   "register"
+  ],
+  "EthanYoQ/AI-Novel-Writer:plugins/dsh-ai-novel-writer": [
+   "register"
+  ],
+  "whiteguo233/dsh-openbiliclaw:.": [
+   "read",
+   "register"
+  ],
+  "techflag/workdsh:packages/plugins/enterprise-collaboration": [
+   "act",
+   "register"
+  ],
+  "hust-open-atom-club/oh-dsh:.": [
+   "register"
+  ],
+  "Eray114514/dsh-find-plugins:.": [
+   "register"
+  ],
+  "YuChenLiao/dsh-plugin-structured-prompt:.": [
+   "register"
+  ],
+  "liustack/pptwise:.": [
+   "register"
+  ],
+  "988hj7tczd-oss/dsh-computer-use:.": [
+   "act",
+   "register"
+  ],
+  "wxkingstar/SpecFusion:dsh-plugin": [
+   "register"
+  ],
+  "InariNGT-Ofiicial/dsh-bili-humanism:.": [
+   "register"
+  ],
+  "ningbainb/deepseek-harness-desktop:packages/dsh-tool-describe-image": [
+   "register"
+  ],
+  "ericshang98/Perfect-Web-Clone:.": [
+   "register"
+  ],
+  "tinqiao-oss/clawtouch-mcp:adapters/dsh/plugin": [
+   "register"
+  ],
+  "kangarooking/Ta:Integrations/DeepSeekHarness/dsh-ta": [
+   "register"
+  ],
+  "godv61/dsh-task-engine:.": [
+   "read",
+   "register"
+  ],
+  "zjunlp/SciAtlas:dsh-sciatlas": [
+   "read",
+   "register"
+  ],
+  "Unclecheng-li/DeepSec:dsh-plugins/deepsec-spear": [
+   "register"
+  ],
+  "ADWMC/helm-d:packages/skill-malware": [
+   "register"
+  ],
+  "techflag/workdsh:packages/plugins/workbenches": [
+   "act",
+   "register"
+  ],
+  "zenx0x/allinluna:plugins/deepseek-harness": [
+   "act",
+   "register"
+  ],
+  "melandlabs/opencontext:plugins/dsh-opencontext": [
+   "register"
+  ],
+  "toustifer/dsh-harvest:.": [
+   "register"
+  ],
+  "wecode-ai/Wegent:wework/harness-runtime/plugins/wework-model-context": [
+   "act",
+   "register"
+  ],
+  "liliang-cn/cortexdb:plugins/dsh-cortexdb-memory": [
+   "register"
+  ],
+  "FeatherHunter/ilife:packages/plugin-chef": [
+   "act",
+   "register"
+  ],
+  "bruc3van/bruce-doc-converter:dsh-plugin": [
+   "register"
+  ],
+  "ChenYiming-aaa/dsh-ui-ux-pro-max:.": [
+   "register"
+  ],
+  "ADWMC/helm-d:packages/router": [
+   "register"
+  ],
+  "hanzhangzzz/dsh-diagram:.": [
+   "act",
+   "read",
+   "register"
+  ],
+  "savinglighting/dsh-sd-bridge-guard:.": [
+   "register"
+  ],
+  "1420079678-ctrl/agent-body:workspace/plugins/dsh-cortex": [
+   "register"
+  ],
+  "xiaoshenming/dsh-session-surgeon:.": [
+   "read",
+   "register",
+   "subscribe"
+  ],
+  "SeaOf0/dsh-redteam-model:plugins/dsh-webshell-mgr": [
+   "read",
+   "register"
+  ],
+  "c1overzz/dsh-bili-scroll:.": [
+   "act",
+   "read",
+   "register"
+  ],
+  "1420079678-ctrl/agent-body:workspace/plugins/dsh-academic-research": [
+   "register"
+  ],
+  "zhu1090093659/dsh-web:packages/dsh-win-bash": [
+   "register"
+  ],
+  "alone-tree/dsh-skill-mcp-manager:.": [
+   "read",
+   "register"
+  ],
+  "myYangyunfan/dsh_desktop:dsh-desktop/assets/plugins/dsh-toolbox-ui": [
+   "act",
+   "read",
+   "register"
+  ],
+  "Dominic789654/awesome-deepseek-harness:plugins/dsh-research-loop": [
+   "register"
+  ],
+  "ouli-1242/dsh-plugin-tool-management:.": [
+   "act",
+   "read",
+   "register"
+  ],
+  "Dominic789654/awesome-deepseek-harness:plugins/dsh-slides": [
+   "register"
+  ],
+  "STARDUSTLC666/dsh-email:.": [
+   "act",
+   "read",
+   "register"
+  ],
+  "Tongyu3/Tdsh-DSH-Mobile-Android-NO-ROOT:plugin/dsh-phone": [
+   "register"
+  ],
+  "kw78/dsh-office-tools:.": [
+   "act",
+   "read",
+   "register"
+  ],
+  "ManfredCh/Lyapunov:packages/generate-tripo": [
+   "act",
+   "register"
+  ],
+  "techflag/workdsh:packages/plugins/skills": [
+   "read",
+   "register"
+  ],
+  "chumingjun/dsh-harness-one:dsh-plugins/dsh-ccpg-tools": [
+   "register"
+  ],
+  "oh-my-dsh/dsh-plugin-upgrade-skill:benchmark/tasks/H22-dsh-data-agent-alpha2/solution/target": [
+   "register"
+  ],
+  "Phant0Meow/dsh-meow-memory:.": [
+   "register"
+  ],
+  "1475505/dsh-plugin-miliastra-toolbox:.": [
+   "register"
+  ],
+  "sixtysevenlf/dsh-blender-plugin:.": [
+   "register"
+  ],
+  "wecode-ai/Wegent:wework/harness-runtime/plugins/wework-user-context": [
+   "act",
+   "register"
+  ],
+  "AcidGr/dsh-preset-mobile-use:.": [
+   "read",
+   "register"
+  ],
+  "railgun0325/dsh-phone:plugin": [
+   "register"
+  ],
+  "ManfredCh/Lyapunov:packages/grasp-analytic": [
+   "register"
+  ],
+  "ManfredCh/Lyapunov:packages/policy-registry": [
+   "act",
+   "register"
+  ],
+  "Dominic789654/awesome-deepseek-harness:plugins/dsh-viz": [
+   "register"
+  ],
+  "jimoto-no-llm/rustdsh:plugins/rdsh-ptc-catalog": [
+   "register"
+  ],
+  "akira399/dsh-novel-writer:.": [
+   "register"
+  ],
+  "Nwflower/dsh-chat-import:.": [
+   "act",
+   "read",
+   "register"
+  ],
+  "konbakuyomu/smartsearch:packages/smart-search-dsh": [
+   "register"
+  ],
+  "techflag/workdsh:packages/plugins/library": [
+   "act",
+   "register"
+  ],
+  "sikadi233-hub/minecraft-dev:.": [
+   "register"
+  ],
+  "poplarity/dsh-science-workbench:.": [
+   "act",
+   "register"
+  ],
+  "copylee711/dsh-computer-use:.": [
+   "register"
+  ],
+  "Yurzi/dsh-pdf-mineru:.": [
+   "act",
+   "register"
+  ],
+  "cryjkd/dsh-clawbot:.": [
+   "register"
+  ],
+  "pengpengyi92/dsh-quant:.": [
+   "register"
+  ],
+  "microsoft/SkillOpt:plugins/dsh": [
+   "act",
+   "read",
+   "register"
+  ],
+  "cocofhu/anime-find:.": [
+   "register"
+  ],
+  "ArvinQi/dsh-mcp:.": [
+   "act",
+   "read",
+   "register"
+  ],
+  "CheshireJCat/blender:.": [
+   "register"
+  ],
+  "Danceiny/gotry:ts/dsh-runtime/vendor/dsh-map-tools": [
+   "register"
+  ],
+  "omdsh-dev/dsh-office:.": [
+   "register"
+  ],
+  "Innocent-children/TaskBelay:packages/deepseek": [
+   "act",
+   "read",
+   "register"
+  ],
+  "yjh051108/dsh-routing-suite:graded": [
+   "act",
+   "register"
+  ],
+  "ADWMC/helm-d:packages/toolbox": [
+   "register"
+  ],
+  "techflag/workdsh:packages/plugins/quality-analysis": [
+   "register"
+  ],
+  "guo6x/dsh-pilot:.": [
+   "register"
+  ],
+  "ChongCyrus/Vibe-Mathematics:.": [
+   "read",
+   "register"
+  ],
+  "awesome-dsh-plugin/dsh-find-plugin:.": [
+   "register"
+  ],
+  "lzszq/dsh-scholar:.": [
+   "act",
+   "register"
+  ],
+  "c3ll256/dsh-toy:.": [
+   "register"
+  ],
+  "ADWMC/helm-d:packages/skill-android": [
+   "register"
+  ],
+  "FeatherHunter/ilife:packages/plugin-bill-ilife": [
+   "act",
+   "register"
+  ],
+  "FeatherHunter/ilife:packages/plugin-home-ilife": [
+   "act",
+   "register"
+  ],
+  "ADWMC/helm-d:packages/helmd": [
+   "act",
+   "read",
+   "register"
+  ],
+  "ZhangFengshun/dsh-remote-ssh:.": [
+   "act",
+   "register"
+  ],
+  "Devin-AXIS/iPolloWork:external-plugins/deepseek-harness/video-studio": [
+   "register"
+  ],
+  "LJL454/dsh-computer-use:.": [
+   "register"
+  ],
+  "ADWMC/helm-d:packages/skill-evidence": [
+   "register"
+  ],
+  "LKQ667/metamath-harness:plugins/dsh-knowledge-sqlite": [
+   "register"
+  ],
+  "LiPu-jpg/Openwrite:.": [
+   "act",
+   "register"
+  ],
+  "vibe-any/dsh-plugin-save-token:.": [
+   "register"
+  ],
+  "Loping151/dsh-plugin-waves:.": [
+   "register"
+  ],
+  "Tencent/BrowserSkill:packages/dsh-plugin-browserskill": [
+   "register"
+  ],
+  "MichengAI/dsh-skills-manager:.": [
+   "register"
+  ],
+  "ManfredCh/Lyapunov:packages/depth-estimation": [
+   "act",
+   "register"
+  ],
+  "STARDUSTLC666/dsh-hyperframes:.": [
+   "read",
+   "register"
+  ],
+  "ManfredCh/Lyapunov:packages/robot-tools": [
+   "register"
+  ],
+  "Nagi-ovo/dsh-visualize:.": [
+   "act",
+   "read",
+   "register"
+  ],
+  "seriousz158/dsh-memory:.": [
+   "register"
+  ],
+  "sjh9714/dsh-movein:.": [
+   "register"
+  ],
+  "Devin-AXIS/jev-dsh-decision:.": [
+   "read",
+   "register"
+  ],
+  "kingsoftcloud/ksadk-python:ksadk/plugins/providers/bundles/dsh-skill-center": [
+   "register"
+  ],
+  "moguiyu/dsh-tavily:packages/dsh-tavily": [
+   "register"
+  ],
+  "ManfredCh/Lyapunov:packages/lyapunov-share": [
+   "register"
+  ],
+  "liustack/modsearch:.": [
+   "register"
+  ],
+  "Finderchangchang/brewreel:integrations/deepseek-harness": [
+   "register"
+  ],
+  "anweat/dsh-browser:.": [
+   "read",
+   "register",
+   "subscribe"
+  ],
+  "LAU-MARS/dsh-cad:.": [
+   "register"
+  ],
+  "tiwe0/GeoChat:plugins/deepseek-harness": [
+   "act",
+   "register"
+  ],
+  "lusblead/dsh-Kingdom:.": [
+   "read",
+   "register"
+  ],
+  "GoldenLoaf24h/browserpaw:plugins/browserpaw-dsh": [
+   "register"
+  ],
+  "PerryLink/dsh-doublecheck:.": [
+   "read",
+   "register"
+  ],
+  "Unclecheng-li/DeepSec:dsh-plugins/deepsec-shield": [
+   "register"
+  ],
+  "shanliuling/dsh-image-gen:.": [
+   "act",
+   "read",
+   "register"
+  ],
+  "Yoshino-JF/dsh-deepseek-pet:.": [
+   "read",
+   "register"
+  ],
+  "kanghelyu/dsh-deepseek-flow:.": [
+   "register"
+  ],
+  "shaokeyibb/dsh-plugin-product-subagents:.": [
+   "act",
+   "read",
+   "register"
+  ],
+  "yjh051108/dsh-agi-harness:plugins/dsh-browser-panel": [
+   "register"
+  ],
+  "kingsoftcloud/ksadk-python:ksadk/plugins/providers/bundles/ksadk-dsh-capability-host": [
+   "act",
+   "read",
+   "register"
+  ],
+  "1420079678-ctrl/agent-body:workspace/plugins/dsh-daily-fund-scan": [
+   "act"
+  ],
+  "PerryLink/dsh-mcp-panel:.": [
+   "read",
+   "register"
+  ],
+  "Js2Hou/dsh-mcp-manager:.": [
+   "read",
+   "register",
+   "subscribe"
+  ],
+  "SeaOf0/dsh-redteam-model:plugins/dsh-sec-enforce": [
+   "read",
+   "register"
+  ],
+  "SparkShieldLab/deepseek-harness-security-guard:.": [
+   "register"
+  ],
+  "openguardrails/openguardrails:integrations/agent/dsh": [
+   "register"
+  ],
+  "tinqiao-oss/engramory:adapters/dsh/plugin": [
+   "register"
+  ],
+  "agentguard-ai/tealtiger:packages/tealtiger-harness": [
+   "register"
+  ],
+  "A3Boy/dsh-web-tools:.": [
+   "act",
+   "read",
+   "register",
+   "subscribe"
+  ],
+  "hyqhyq3/dsh-mcp-manager:.": [
+   "register"
+  ],
+  "Minglink/dsh-infinite-gen-5:.": [
+   "register"
+  ],
+  "dsh-ssh/dsh-ssh:packages/dsh-ssh": [
+   "act",
+   "read",
+   "register"
+  ],
+  "thePlannerIvan/planners-form:.": [
+   "read",
+   "register"
+  ],
+  "myYangyunfan/dsh_desktop:dsh-desktop/assets/plugins/dsh-notify": [
+   "read",
+   "register"
+  ],
+  "aa2246740/dsh-skillhub:.": [
+   "register"
+  ],
+  "omdsh-dev/dsh-open-in-vscode:.": [
+   "read",
+   "register",
+   "subscribe"
+  ],
+  "CAPTAIN1275/dsh-ui-web:packages/dsh-web-ui-settings": [
+   "register"
+  ],
+  "zhu1090093659/dsh-web:packages/dsh-web-settings": [
+   "register"
+  ],
+  "ningbainb/deepseek-harness-desktop:packages/dsh-model-preferences": [
+   "read",
+   "register"
+  ],
+  "zhu1090093659/dsh-web:packages/dsh-skill-explorer": [
+   "register"
+  ],
+  "icrefin/skills:dsh-plugin-creator/assets/plugin-template": [
+   "register"
+  ],
+  "zhu1090093659/dsh-web:packages/dsh-usage": [
+   "register"
+  ],
+  "FlashingChen/dsh-desktop-hub:resources/plugins/dsh-desktop-hub": [
+   "register"
+  ],
+  "BotHarness/DeepSeekBot:packages/vrm-companion": [
+   "read",
+   "register",
+   "subscribe"
+  ],
+  "crazywoola/dsh-balance:.": [
+   "act",
+   "read",
+   "register"
+  ],
+  "dickpy/dsh-cloud-sync:.": [
+   "register"
+  ],
+  "minivv/dsh-agent-skills:.": [
+   "register"
+  ],
+  "zhu1090093659/dsh-web:packages/dsh-session-archive": [
+   "register"
+  ],
+  "PivotStackIntelligence/dsh-github:.": [
+   "register"
+  ],
+  "jo32/DeepDeck:plugins/first-run": [
+   "read",
+   "register"
+  ],
+  "gantrol/AgentController:micro-bridge/DeepSeekHarness": [
+   "read",
+   "register"
+  ],
+  "sryimnoob123/dsh-starter:plugins/@moonquake2004/dsh-doctor": [
+   "register"
+  ],
+  "NoNameLeGo/dsh-catppuccin-theme:.": [
+   "read",
+   "register",
+   "subscribe"
+  ],
+  "imsai-sh/dsh-1024store:plugin": [
+   "register"
+  ],
+  "dingminhua/dsh-subagent-default-model:plugin": [
+   "act",
+   "register"
+  ],
+  "Yu-tao-Li/dsh-computer-use-win:.": [
+   "register"
+  ],
+  "jo32/DeepDeck:plugins/bun-plugin-builder": [
+   "register"
+  ],
+  "suntianc/dsh-antigravity-auth:.": [
+   "read",
+   "register"
+  ],
+  "bowenliang123/dsh-context:.": [
+   "read",
+   "register"
+  ],
+  "sugarforever/dsh-lark:.": [
+   "act",
+   "register"
+  ],
+  "hr98w/dsh-memory:.": [
+   "read",
+   "register"
+  ],
+  "anywhere-labs/dsh-desktop:dsh-desktop-next": [
+   "act",
+   "read",
+   "register"
+  ],
+  "xiaoso456/dsh-tool-plus:.": [
+   "read",
+   "register",
+   "subscribe"
+  ],
+  "weibaohui/skills-management:.": [
+   "act",
+   "read",
+   "register"
+  ],
+  "zhu1090093659/dsh-web:packages/dsh-plugin-manager": [
+   "register",
+   "subscribe"
+  ],
+  "jo32/DeepDeck:plugins/desktop-chrome": [
+   "read",
+   "register",
+   "subscribe"
+  ],
+  "bradeGithub/DSH-Plugins-Marketplace:.": [
+   "read",
+   "register",
+   "subscribe"
+  ],
+  "SeaOf0/dsh-redteam-model:plugins/dsh-mcp-studio": [
+   "register"
+  ],
+  "MrMu666/dsh-lan-tool:.": [
+   "act",
+   "read",
+   "register"
+  ],
+  "xmanrui/dsh-im:integrations/desktop-panel": [
+   "register"
+  ],
+  "zhu1090093659/dsh-web:packages/dsh-agents": [
+   "register"
+  ],
+  "btspoony/mstar-harness:packages/dsh": [
+   "register"
+  ],
+  "Cassius0924/dsh-usage-dashboard:.": [
+   "act",
+   "read",
+   "register"
+  ],
+  "xuanyuanzhifeng/dsh-plugin-agent-workflow:.": [
+   "register"
+  ],
+  "dream-num/dsh-univer-office:.": [
+   "read",
+   "register",
+   "subscribe"
+  ],
+  "aqiu817/dsh-llm-agentrouter:.": [
+   "read",
+   "register",
+   "subscribe"
+  ],
+  "summer1238/dsh-remote-web-gateway:plugin": [
+   "act",
+   "read",
+   "register"
+  ],
+  "zhu1090093659/dsh-web:packages/dsh-remote-web-ui": [
+   "read",
+   "register"
+  ],
+  "SeaOf0/dsh-redteam-model:.": [
+   "register"
+  ],
+  "HaoyueQin/dsh-better-reasoning-effort:.": [
+   "act",
+   "read",
+   "register",
+   "subscribe"
+  ],
+  "oh-my-dsh/dsh-plugin-upgrade-skill:benchmark/tasks/H18-blame-bubbles/solution/plugin": [
+   "act",
+   "register"
+  ],
+  "Tkingxiao/dsh-novel-solo:.": [
+   "act",
+   "register"
+  ],
+  "HanaAyane/dsh-reasoning-effort:.": [
+   "read",
+   "register"
+  ],
+  "dsh-tauri/deepseek-harness-desktop:packages/dsh-tauri-mobile-ui": [
+   "register"
+  ],
+  "whyihaveyou/dsh-themes:packages/skin-center": [
+   "register"
+  ],
+  "myYangyunfan/dsh_desktop:dsh-desktop/assets/plugins/dsh-auto-compact": [
+   "register"
+  ],
+  "Fishquito7/dsh-skill-mcp-panel:.": [
+   "register"
+  ],
+  "xgone/dsh-remote:.": [
+   "act",
+   "read",
+   "register",
+   "subscribe"
+  ],
+  "xliaoy/DeepSeekHarness:app/src/main/assets/builtin-plugins/dsh-client-ui-aqua": [
+   "act",
+   "read",
+   "register"
+  ],
+  "oomol-lab/dsh-oomol:.": [
+   "act",
+   "read",
+   "register"
+  ],
+  "wsdx233/Love2Droid:app/src/normal/assets/proot/dsh-love2droid": [
+   "act",
+   "register"
+  ],
+  "ZASENJC/dsh-plugins-store:packages/dsh-plugins-store": [
+   "register"
+  ],
+  "whyihaveyou/dsh-suite:packages/preset-center": [
+   "register"
+  ],
+  "FNOSP/fnos-dsh:plugins/dsh-codex-auth-plugin": [
+   "act",
+   "read",
+   "register"
+  ],
+  "LX2000WASD/dsh-web-plugin-manager:.": [
+   "register"
+  ],
+  "ningbainb/deepseek-harness-desktop:packages/dsh-live-stats": [
+   "read",
+   "register",
+   "subscribe"
+  ],
+  "whyihaveyou/dsh-suite:packages/plugin-deus": [
+   "register"
+  ],
+  "Ephemeral-AI-Lab/dsh-plugins:plugins/preset-builder": [
+   "register"
+  ],
+  "FSMargoo/dsh-at-file:.": [
+   "register"
+  ],
+  "PC2005-cloud/dsh-pet:dsh-pet": [
+   "register"
+  ],
+  "zhu1090093659/dsh-web:packages/dsh-market": [
+   "act",
+   "register"
+  ],
+  "2861292267/DSH-Official-WorkBuddy-Credit-Proxy:.": [
+   "register"
+  ],
+  "xbzbing/dsh-auth-gateway:.": [
+   "act",
+   "read",
+   "register"
+  ],
+  "badai147/dsh-global-rules:.": [
+   "register"
+  ],
+  "Ebony-Vinyl/EAC-skin-loader:packages/skins/aurora": [
+   "act",
+   "read",
+   "register"
+  ],
+  "FNOSP/fnos-dsh:plugins/dsh-midscene-plugin": [
+   "act",
+   "register"
+  ],
+  "slywalker2006/dsh-passwords:.": [
+   "register"
+  ],
+  "xbzbing/dsh-git-panel:.": [
+   "register"
+  ],
+  "TecFancy/dsh-auth-gate:.": [
+   "register"
+  ],
+  "zhu1090093659/dsh-web:packages/dsh-task-board-github": [
+   "register"
+  ],
+  "NanmiCoder/dsh-skills-hub:.": [
+   "register"
+  ],
+  "smanx/dsh-proxy:dsh-proxy": [
+   "read",
+   "register"
+  ],
+  "Jaylor-Wang/dsh-tool-antigravity:.": [
+   "read",
+   "register"
+  ],
+  "anywhere-labs/dsh-desktop:dsh-community-market": [
+   "act",
+   "read",
+   "register"
+  ],
+  "qinyre/dsh-plugin-capabilities:.": [
+   "register"
+  ],
+  "icodesign/orbis:packages/orbis-remote-dsh": [
+   "register"
+  ],
+  "ZK-Andy/dsh-continual-evolve:.": [
+   "act",
+   "register"
+  ],
+  "FNOSP/fnos-dsh:plugins/dsh-failover-search-plugin": [
+   "register"
+  ],
+  "omdsh-dev/dsh-notification:.": [
+   "register"
+  ],
+  "SLin-code/dsh-custom-skin:.": [
+   "register"
+  ],
+  "yuanqiyibiansheng/DeepSeek-Harness-GUI:packages/bundle/dsh-modef": [
+   "register"
+  ],
+  "flizzywine/dsh-tavern:tavern-plugin/packages/dsh-profile-bridge": [
+   "act",
+   "register"
+  ],
+  "myYangyunfan/dsh_desktop:dsh-desktop/assets/plugins/dsh-change-review": [
+   "register"
+  ],
+  "WLV-ZEDD/dsh-chatgpt-web:.": [
+   "register"
+  ],
+  "shaobeichen/dsh-pocket:.": [
+   "act",
+   "read",
+   "register"
+  ],
+  "myYangyunfan/dsh_desktop:dsh-desktop/assets/plugins/dsh-network-proxy": [
+   "act",
+   "register"
+  ],
+  "Tkingxiao/dsh-any-background:.": [
+   "act",
+   "read",
+   "register",
+   "subscribe"
+  ],
+  "flizzywine/dsh-tavern:tavern-plugin/packages/dsh-dream-skin": [
+   "act",
+   "read",
+   "register"
+  ],
+  "ZSeven-W/dsh-noema:.": [
+   "read",
+   "register"
+  ],
+  "HorusJiang/dsh-jev-tools:.": [
+   "read",
+   "register",
+   "subscribe"
+  ],
+  "ZSeven-W/dsh-android:.": [
+   "read",
+   "register"
+  ],
+  "01Virex/dsh-status-rotator:.": [
+   "read"
+  ],
+  "ZSeven-W/dsh-openpencil:.": [
+   "read",
+   "register"
+  ],
+  "GooDAnDReaDY/dsh-russian-lang:.": [
+   "act",
+   "read",
+   "register",
+   "subscribe"
+  ],
+  "ZSeven-W/dsh-ios:.": [
+   "read",
+   "register"
+  ],
+  "oh-my-dsh/dsh-plugin-upgrade-skill:benchmark/tasks/H15-locale-pack/solution/plugin": [
+   "register"
+  ],
+  "CAPTAIN1275/dsh-ui-web:packages/dsh-live-stats": [
+   "register"
+  ],
+  "893413974-bit/dsh-setting-restart:.": [
+   "act",
+   "register"
+  ],
+  "jo32/DeepDeck:plugins/home-hero": [
+   "register"
+  ],
+  "TQSY114514/dsh-ui-appearance:.": [
+   "act",
+   "register"
+  ],
+  "Aisland-SJL/dsh-usage:.": [
+   "register"
+  ],
+  "Mason1035/uniclub-main:dsh-niulai-pet-master": [
+   "register"
+  ],
+  "zhu1090093659/dsh-web:packages/dsh-session-id": [
+   "register"
+  ],
+  "RochelimitDawn/DSHM:webui-plugins/dsh-mobile-nav": [
+   "act",
+   "register"
+  ],
+  "Ghost011118/dsh-balance-meter:.": [
+   "register"
+  ],
+  "TikaFlow/dsh-model-fix:.": [
+   "register"
+  ],
+  "dpskh/dsh-a2a:ui-a2a": [
+   "register"
+  ],
+  "zhu1090093659/dsh-web:packages/dsh-update": [
+   "register"
+  ],
+  "ningbainb/deepseek-harness-desktop:packages/dsh-particle-theme": [
+   "read",
+   "register"
+  ],
+  "jimoto-no-llm/rustdsh:plugins/rdsh-settings": [
+   "act",
+   "read",
+   "register"
+  ],
+  "TwotwoPiggy/dsh-balance:packages/lite": [
+   "register"
+  ],
+  "oh-my-dsh/dsh-plugin-upgrade-skill:benchmark/tasks/H17-merge-calls/solution/plugin": [
+   "register",
+   "subscribe"
+  ],
+  "jo32/DeepDeck:plugins/computer-use": [
+   "read",
+   "register"
+  ],
+  "zh667/TokenLedger:.": [
+   "register"
+  ],
+  "jimoto-no-llm/rustdsh:plugins/rdsh-translation": [
+   "act",
+   "register"
+  ],
+  "titanwings/dsh-plannotator:.": [
+   "act",
+   "register"
+  ],
+  "oh-my-dsh/dsh-plugin-upgrade-skill:benchmark/tasks/M12-interpreters-card/solution/plugin": [
+   "register"
+  ],
+  "alingalingling/ui-status-label:.": [
+   "register"
+  ],
+  "133563825as-ai/dsh-api-dashboard:.": [
+   "act",
+   "register"
+  ],
+  "v587d/dsh-opencode-go-usage:.": [
+   "register"
+  ],
+  "oh-my-dsh/dsh-plugin-upgrade-skill:benchmark/tasks/H16-history-dock/solution/plugin": [
+   "register"
+  ],
+  "ningbainb/deepseek-harness-desktop:packages/dsh-pet": [
+   "read",
+   "register"
+  ],
+  "yanzwzz/dsh-whale-girl-pet:.": [
+   "act",
+   "register"
+  ],
+  "oh-my-dsh/dsh-plugin-upgrade-skill:benchmark/tasks/M9-mcpanel/solution/plugin": [
+   "register"
+  ],
+  "picoaide/picoaide-harness:packages/client/account-card": [
+   "register"
+  ],
+  "picoaide/picoaide-harness:packages/host/capability-center": [
+   "register"
+  ],
+  "CAPTAIN1275/dsh-ui-web:packages/dsh-usage-dashboard": [
+   "register"
+  ],
+  "TwotwoPiggy/dsh-balance:.": [
+   "register"
+  ],
+  "dataelement/dsh-desktop:packages/ppt-runtime/adapter": [
+   "register"
+  ],
+  "oh-my-dsh/dsh-plugin-upgrade-skill:benchmark/tasks/M8-brand-text/solution/plugin": [
+   "register",
+   "subscribe"
+  ],
+  "AmethystLuna/embedded-workbench:.": [
+   "read",
+   "register",
+   "subscribe"
+  ],
+  "CAPTAIN1275/dsh-ui-web:packages/dsh-pet": [
+   "register"
+  ],
+  "ningbainb/deepseek-harness-desktop:packages/skins/skin-center": [
+   "read",
+   "register"
+  ],
+  "picoaide/picoaide-harness:packages/host/connectors": [
+   "register"
+  ],
+  "CAPTAIN1275/dsh-ui-web:packages/skins/skin-center": [
+   "register"
+  ],
+  "SnowCrescenter-tech/dsh-milestone:.": [
+   "register"
+  ],
+  "drscrewdriver/dsh-thinking-levels:.": [
+   "read",
+   "register",
+   "subscribe"
+  ],
+  "picoaide/picoaide-harness:packages/client/wasm-apps": [
+   "register"
+  ],
+  "zhu1090093659/dsh-web:packages/dsh-i18n": [
+   "register"
+  ],
+  "Ychris12138/dsh-usage-stats:.": [
+   "register"
+  ],
+  "oh-my-dsh/dsh-plugin-upgrade-skill:benchmark/tasks/M11-sidebar-spur/solution/plugin": [
+   "register"
+  ],
+  "KinGao294/dsh-skin:.": [
+   "act",
+   "read",
+   "register"
+  ],
+  "picoaide/picoaide-harness:packages/client/foot-menu": [
+   "register"
+  ],
+  "zhijun-dai/Catppuccin-dsh-theme:.": [
+   "act",
+   "read",
+   "register"
+  ],
+  "urzeye/dsh-outline:.": [
+   "register"
+  ],
+  "zhu1090093659/dsh-web:packages/dsh-remote-bridge": [
+   "read",
+   "register"
+  ],
+  "Wenaixi/dsh-superpower:.": [
+   "read",
+   "register"
+  ],
+  "WZZNNE/DSH-CyberWorkStation:plugins/dsh-provider-sync": [
+   "register",
+   "subscribe"
+  ],
+  "WZZNNE/DSH-CyberWorkStation:plugins/dsh-import-note": [
+   "subscribe"
+  ],
+  "WZZNNE/DSH-CyberWorkStation:plugins/dsh-credentials-center": [
+   "register",
+   "subscribe"
+  ],
+  "dream-num/univer-workspace:packages/dsh-univer-workspace-skin-plugin": [
+   "read",
+   "register",
+   "subscribe"
+  ],
+  "jo32/DeepDeck:plugins/agent-preset-sections": [
+   "read",
+   "subscribe"
+  ],
+  "Nagi-ovo/dsh-ads:.": [
+   "read",
+   "register"
+  ],
+  "misaka-link/deepseek-harness-docker:plugins/dsh-container-helper": [
+   "read",
+   "register"
+  ],
+  "WZZNNE/DSH-CyberWorkStation:plugins/dsh-drop-files": [
+   "read",
+   "register"
+  ],
+  "aa2246740/dsh-slidestudio:dsh-slidestudio": [
+   "register"
+  ],
+  "rezon-aki/dsh-streamfold:.": [
+   "register"
+  ],
+  "dsh-tauri/deepseek-harness-desktop:packages/dsh-tauri-notification": [
+   "register"
+  ],
+  "hyzyn/dsh-plugin-kit:packages/profile": [
+   "register"
+  ],
+  "automagik-dev/genie:plugins/dsh-genie-board": [
+   "act",
+   "read",
+   "register"
+  ],
+  "Guzhou2002/Fairy-DSH-Optimized:fairy-visual/dsh-fairy-visual": [
+   "register"
+  ],
+  "xliaoy/DeepSeekHarness:app/src/main/assets/builtin-plugins/dsh-deliverable-mobile": [
+   "act",
+   "read",
+   "register"
+  ],
+  "oh-my-dsh/dsh-plugin-upgrade-skill:benchmark/tasks/M10-tools-tree/solution/plugin": [
+   "register"
+  ],
+  "Microqian2th/dsh-codex-effort-slider:.": [
+   "act",
+   "register"
+  ],
+  "TomoyoNatsume/dsh-qq-bridge:.": [
+   "act",
+   "read",
+   "register"
+  ],
+  "jsdvjx/dsh-strata:.": [
+   "register"
+  ],
+  "myYangyunfan/dsh_desktop:dsh-desktop/assets/plugins/dsh-builtin-manager": [
+   "register"
+  ],
+  "wecode-ai/Wegent:wework/dsh/plugin-developer/codex-plugin/skills/develop-wework-plugin/assets/showcase-plugins/quality-guardian-demo": [
+   "register"
+  ],
+  "aceice01/dsh-whale-pet:.": [
+   "register"
+  ],
+  "better-er/dsh-tool-autoexpand:.": [
+   "register"
+  ],
+  "hyzyn/dsh-plugin-kit:packages/prompt": [
+   "register"
+  ],
+  "wecode-ai/Wegent:wework/dsh/ui-git": [
+   "register"
+  ],
+  "hyzyn/dsh-plugin-kit:packages/codegraph": [
+   "register"
+  ],
+  "myYangyunfan/dsh_desktop:dsh-desktop/assets/plugins/dsh-input-history": [
+   "register"
+  ],
+  "adoresever/graph-memory:dsh-pro": [
+   "register"
+  ],
+  "gulagala001/oh-my-dsh:plugins/glyph-theme": [
+   "act",
+   "read",
+   "register"
+  ],
+  "wecode-ai/Wegent:wework/dsh/plugin-developer/codex-plugin/skills/develop-wework-plugin/assets/showcase-plugins/workspace-copilot-demo": [
+   "register"
+  ],
+  "Jeremy-xuan/SocraticNovel:clients/inject-hide": [
+   "read",
+   "register",
+   "subscribe"
+  ],
+  "wecode-ai/Wegent:wework/dsh/plugin-developer/codex-plugin/skills/develop-wework-plugin/assets/ui-extension-demo": [
+   "register"
+  ],
+  "pan17/dsh-wechat:.": [
+   "read",
+   "register"
+  ],
+  "Devin-AXIS/iPolloWork:external-plugins/deepseek-harness/design-studio": [
+   "register"
+  ],
+  "gezi-wen/sage-mem:.": [
+   "register"
+  ],
+  "wecode-ai/Wegent:wework/dsh/ui-outputs": [
+   "register"
+  ],
+  "Something11235/dsh-posterflow-ai:.": [
+   "register"
+  ],
+  "jimoto-no-llm/rustdsh:plugins/rdsh-ui-comfort": [
+   "register"
+  ],
+  "eleckoi/ElecKoi:packages/client/features/dsh-client-conversations": [
+   "act",
+   "register"
+  ],
+  "KDDKBD/DeepSeek-splash-animation:.": [
+   "register"
+  ],
+  "Moeblack/deepseek-manners:.": [
+   "register"
+  ],
+  "Alterssss/dsh-bili-whale:.": [
+   "act",
+   "register"
+  ],
+  "zhangxaochen/dsh-jev:.": [
+   "register"
+  ],
+  "dsh-tauri/deepseek-harness-desktop:packages/dsh-tauri-pet": [
+   "register"
+  ],
+  "SeaOf0/dsh-redteam-model:plugins/dsh-hunter": [
+   "register"
+  ],
+  "Jeremy-xuan/SocraticNovel:clients/classroom-ui": [
+   "register"
+  ],
+  "baosfeng/my-dsh-plugins:plugins/dsh-my-context": [
+   "register"
+  ],
+  "Yifffan/dsh-plugin-whale-pet:.": [
+   "act",
+   "read",
+   "register"
+  ],
+  "yi-yezhiqiu/dsh-prompt-market:.": [
+   "register"
+  ],
+  "wecode-ai/Wegent:wework/dsh/transcript-sync": [
+   "register"
+  ],
+  "better-er/dsh-cache-billing:.": [
+   "register"
+  ],
+  "chumingjun/dsh-harness-one:dsh-plugins/dsh-ccpg-larkauth": [
+   "register"
+  ],
+  "ccch1mneyyy/working-activity:packages/activity/working-activity": [
+   "register"
+  ],
+  "elyoncatnecoe/whale-pet:dsh-plugin": [
+   "register"
+  ],
+  "Seetraum/harness-session-delete:.": [
+   "register"
+  ],
+  "wecode-ai/Wegent:wework/dsh/conversation-export": [
+   "register"
+  ],
+  "6shenhonghong9/dsh-startup-screen:.": [
+   "register"
+  ],
+  "Awu12277/dsh-stock-watch:.": [
+   "register"
+  ],
+  "wecode-ai/Wegent:wework/dsh/plugin-developer/codex-plugin/skills/develop-wework-plugin/assets/showcase-plugins/runtime-doctor-demo": [
+   "register"
+  ],
+  "lhuans/dsh-genui:.": [
+   "register"
+  ],
+  "yannicksong0106/dsh-550c-boot:.": [
+   "register"
+  ],
+  "eleckoi/ElecKoi:packages/client/features/dsh-client-presets": [
+   "register"
+  ],
+  "Guzhou2002/Fairy-DSH-Optimized:browser-dock/dsh-browser-dock": [
+   "register"
+  ],
+  "chuspeeism/dashi-taskboard:integrations/deepseek-harness": [
+   "register"
+  ],
+  "vibeinging/dsh-desktop:packages/dsh-desktop-shell": [
+   "register"
+  ],
+  "Guzhou2002/Fairy-DSH-Optimized:fairy-voice/dsh-fairy-voice": [
+   "register"
+  ],
+  "Ikalus1988/MisakaNet:.": [
+   "read",
+   "register"
+  ],
+  "eleckoi/ElecKoi:packages/client/features/dsh-client-characters": [
+   "register"
+  ],
+  "wecode-ai/Wegent:wework/dsh/ui-cloud-work": [
+   "register"
+  ],
+  "ManoloRemiddi/augmentor-agent:adapters/dsh-prompt-library": [
+   "register"
+  ],
+  "jimoto-no-llm/rustdsh:plugins/rdsh-update-banner": [
+   "act",
+   "register"
+  ],
+  "wecode-ai/Wegent:wework/dsh/ui-applications": [
+   "register"
+  ],
+  "myYangyunfan/dsh_desktop:dsh-desktop/assets/plugins/dsh-session-manager": [
+   "act",
+   "register"
+  ],
+  "AAAholic/dsh-entrance:.": [
+   "register"
+  ],
+  "eleckoi/ElecKoi:packages/client/features/dsh-client-shell": [
+   "read",
+   "register"
+  ],
+  "xiaozhuyuqing/dsh-repeat-guard:.": [
+   "read",
+   "register"
+  ],
+  "dsh-tauri/deepseek-harness-desktop:packages/dsh-tauri-model": [
+   "register"
+  ],
+  "appthin/dsh-mcp-manager-plus:.": [
+   "register"
+  ],
+  "hyzyn/dsh-plugin-kit:packages/kit-settings": [
+   "register"
+  ],
+  "JackAIStudio/dsh-mobile-plus:.": [
+   "read",
+   "register"
+  ],
+  "hyzyn/dsh-plugin-kit:packages/mcp": [
+   "register"
+  ],
+  "kingsoftcloud/ksadk-python:ksadk/plugins/providers/bundles/dsh-channels-client": [
+   "register"
+  ],
+  "zerob13/dsh-better-markdown:.": [
+   "register"
+  ],
+  "vigneshv1cky/harness-studio:plugins/undo": [
+   "register"
+  ],
+  "FeatherHunter/dsh-prompt:.": [
+   "register"
+  ],
+  "FeatherHunter/ilife:packages/plugin-manager": [
+   "act",
+   "read",
+   "register",
+   "subscribe"
+  ],
+  "eleckoi/ElecKoi:packages/client/mobile/dsh-client-mobile": [
+   "register"
+  ],
+  "vigneshv1cky/harness-studio:plugins/compact": [
+   "register"
+  ],
+  "try-works/role-model:packages/dsh-role-model": [
+   "register"
+  ],
+  "Tongyu3/Tdsh-DSH-Mobile-Android-NO-ROOT:plugin/dsh-phone-files": [
+   "register"
+  ],
+  "saya-ch/dsh-mobile:.": [
+   "act",
+   "read",
+   "register"
+  ],
+  "myYangyunfan/dsh_desktop:dsh-desktop/assets/plugins/dsh-subagent-lens": [
+   "register"
+  ],
+  "wecode-ai/Wegent:wework/dsh/ui-home-developer": [
+   "register"
+  ],
+  "wecode-ai/Wegent:wework/dsh/plugin-developer/codex-plugin/skills/develop-wework-plugin/assets/reference-plugins/prompt-library-demo": [
+   "register"
+  ],
+  "dsh-tauri/deepseek-harness-desktop:packages/dsh-tauri": [
+   "act",
+   "read",
+   "register"
+  ],
+  "FNOSP/fnos-dsh:plugins/dsh-semi-ui-showcase-plugin": [
+   "act",
+   "read",
+   "register"
+  ],
+  "dsh-tauri/deepseek-harness-desktop:packages/dsh-tauri-archive": [
+   "register"
+  ],
+  "CAPTAIN1275/dsh-ui-web:packages/dsh-full-stats": [
+   "register"
+  ],
+  "eleckoi/ElecKoi:packages/client/features/dsh-client-models": [
+   "act",
+   "register"
+  ],
+  "better-er/dsh-pause:.": [
+   "register"
+  ],
+  "JUANWANG-BUAA/dsh-full-remote:.": [
+   "read",
+   "register"
+  ],
+  "Jeremy-xuan/SocraticNovel:clients/classroom-stage-warm": [
+   "read",
+   "register"
+  ],
+  "a179-sanae/dsh-auto-collapse:.": [
+   "register"
+  ],
+  "AI-WorkDeck/aiworkdeck:official-plugins/dpia-workbench/runtime/upstream": [
+   "act",
+   "register"
+  ],
+  "elysia395/dsh-wallpaper-engine:.": [
+   "register"
+  ],
+  "Jeremy-xuan/SocraticNovel:archive/classroom-stage-v0": [
+   "register"
+  ],
+  "TOBYCAI/dsh-sessions-manager:.": [
+   "act",
+   "read",
+   "register"
+  ],
+  "jwoo1982217-eng/dsh-phone:appearance": [
+   "act",
+   "read",
+   "register",
+   "subscribe"
+  ],
+  "dsh-tauri/deepseek-harness-desktop:packages/dsh-tauri-extension": [
+   "register"
+  ],
+  "SeaOf0/dsh-redteam-model:plugins/dsh-session-pulse": [
+   "read",
+   "register"
+  ],
+  "UynajGI/dsh-ssh:.": [
+   "act",
+   "read",
+   "register"
+  ],
+  "wecode-ai/Wegent:wework/dsh/ui-home-focus": [
+   "register"
+  ],
+  "qishuilalala/dsh-voice-mode:plugin/dsh-voice-mode": [
+   "register"
+  ],
+  "hyzyn/dsh-plugin-kit:packages/env": [
+   "register"
+  ],
+  "2BingLing/dsh-market:plugin/ui": [
+   "register"
+  ],
+  "wecode-ai/Wegent:wework/dsh/ui-automations": [
+   "register"
+  ],
+  "MochiNek0/dsh-web-search-free:.": [
+   "read",
+   "register"
+  ],
+  "wecode-ai/Wegent:wework/dsh/ui-core-apps": [
+   "register"
+  ],
+  "Birfy/agentdescent:integrations/dsh-agentdescent": [
+   "register"
+  ],
+  "cuddly-guacamole/dsh-auto-approval-llm:.": [
+   "register"
+  ],
+  "Minglink/dsh-stream-market:.": [
+   "register"
+  ],
+  "jimoto-no-llm/rustdsh:plugins/rdsh-easy-work": [
+   "act",
+   "register"
+  ],
+  "picoaide/picoaide-harness:packages/client/branding": [
+   "register"
+  ],
+  "xcisxc29/dsh-wechat:packages/bundle": [
+   "act",
+   "register",
+   "subscribe"
+  ],
+  "wecode-ai/Wegent:wework/dsh/plugin-developer/codex-plugin/skills/develop-wework-plugin/assets/reference-plugins/endpoint-watch-demo": [
+   "register"
+  ],
+  "aerovato/operator-memory:packages/deepseek": [
+   "register"
+  ],
+  "taichuy/deepseek-harness-auth:.": [
+   "read",
+   "register"
+  ],
+  "UncleK/dsh-think-translate:.": [
+   "register"
+  ],
+  "wecode-ai/Wegent:wework/dsh/ui-plugin-center": [
+   "register"
+  ],
+  "Z-6354/dsh-mobile-hanui:.": [
+   "register"
+  ],
+  "omdsh-dev/dsh-mnemon:docs/pr-assets/issue-340-settings-outside-slots/mnemon-settings-embed-fixture": [
+   "read",
+   "register",
+   "subscribe"
+  ],
+  "Ephemeral-AI-Lab/dsh-plugins:plugins/work-bench-ui": [
+   "register"
+  ],
+  "lxzy-7/dsh-plugin-guard:.": [
+   "register",
+   "subscribe"
+  ],
+  "dsh-tauri/deepseek-harness-desktop:packages/dsh-tauri-remote": [
+   "register"
+  ],
+  "flizzywine/dsh-tavern:android/dsh-tavern-entry": [
+   "register"
+  ],
+  "LKQ667/metamath-harness:plugins/dsh-api-key-pool": [
+   "register"
+  ],
+  "dream-num/univer-workspace:apps/agent": [
+   "act",
+   "read",
+   "register",
+   "subscribe"
+  ],
+  "czcdr/dsh-plugin-rea:.": [
+   "register"
+  ],
+  "wecode-ai/Wegent:wework/dsh/ui-core-settings": [
+   "register"
+  ],
+  "hikarioyama/Smart-DSH:dsh-esc-stop": [
+   "register"
+  ],
+  "Laplace-bit/dsh-smooth-stream:.": [
+   "read",
+   "register"
+  ],
+  "TencentCloudBase/CloudBase-AI-Toolkit:dsh-plugin": [
+   "act",
+   "register"
+  ],
+  "kingsoftcloud/ksadk-python:ksadk/plugins/providers/bundles/dsh-teams-client": [
+   "register"
+  ],
+  "berhbro/dsh-cyrene-theme:.": [
+   "register"
+  ],
+  "chumingjun/dsh-harness-one:dsh-plugins/dsh-ccpg-canvasui": [
+   "register"
+  ],
+  "Ebony-Vinyl/EAC-skin-loader:packages/skins/inkwash": [
+   "act",
+   "register"
+  ],
+  "sakuraaa667/dsh-wallpaper-engine:.": [
+   "register"
+  ],
+  "QCYTSN/dsh-dafeiyu:.": [
+   "act",
+   "read",
+   "register"
+  ],
+  "Hyna-hla/dsh-remote:dsh-remote-access": [
+   "act",
+   "read",
+   "register"
+  ],
+  "wecode-ai/Wegent:wework/dsh/plugin-developer": [
+   "register"
+  ],
+  "myYangyunfan/dsh_desktop:dsh-desktop/assets/plugins/dsh-free-search": [
+   "act",
+   "register"
+  ],
+  "huzhengcai471-crypto/dsh-startup-secret:.": [
+   "register"
+  ],
+  "wecode-ai/Wegent:wework/dsh/plugin-developer/codex-plugin/skills/develop-wework-plugin/assets/reference-plugins/focus-board-demo": [
+   "register"
+  ],
+  "hyzyn/dsh-plugin-kit:packages/rss": [
+   "register"
+  ],
+  "yoke233/dsh-openai-codex-auth:.": [
+   "act",
+   "register"
+  ],
+  "TH060419/gatherthread:packages/dsh-host": [
+   "register"
+  ],
+  "LKQ667/metamath-harness:plugins/dsh-cline-key-card": [
+   "register"
+  ],
+  "Small-tailqwq/dsh-deep-whale:skin-manager": [
+   "register"
+  ],
+  "HapyRain/dsh-router-laya:.": [
+   "register"
+  ],
+  "wecode-ai/Wegent:wework/dsh/plugin-developer/codex-plugin/skills/develop-wework-plugin/assets/reference-plugins/sidebar-browser-panel-demo": [
+   "register"
+  ],
+  "Viy1204/recruiting-copilot:.": [
+   "register"
+  ],
+  "wecode-ai/Wegent:wework/dsh/app-wework": [
+   "read",
+   "register",
+   "subscribe"
+  ],
+  "Karbo123/DSH-EvoResearch:packages/evoresearch-app": [
+   "act",
+   "read",
+   "register"
+  ],
+  "techflag/workdsh:packages/providers/identity-local": [
+   "act"
+  ],
+  "techflag/workdsh:packages/plugins/access": [
+   "act",
+   "read"
+  ],
+  "techflag/workdsh:packages/plugins/projects": [
+   "act",
+   "read"
+  ],
+  "techflag/workdsh:packages/plugins/audit": [
+   "act"
+  ],
+  "mrRisega/dsh-remote:packages/dsh-remote-web": [
+   "read"
+  ],
+  "wingsky-1/dsh-plugin-hub:packages/dsh-lan-proxy": [
+   "read",
+   "register"
+  ],
+  "oh-my-dsh/dsh-plugin-upgrade-skill:benchmark/tasks/H9-dsh-web-alpha2/solution/target/packages/dsh-doctor": [
+   "read",
+   "register"
+  ],
+  "IceApriler/dsh-remote-mobile:.": [
+   "act",
+   "read",
+   "register"
+  ],
+  "wecode-ai/Wegent:wework/harness-runtime/plugins/wework-browser-auth": [
+   "read"
+  ],
+  "vibeinging/dsh-desktop:packages/dsh-work-product-host-ipc": [
+   "read"
+  ],
+  "S1N6H/pentest-harness:packages/bundle/web-app": [
+   "read"
+  ],
+  "lhh010/dsh-minigames:.": [
+   "read",
+   "register"
+  ],
+  "zexadev/dsh-tether:.": [
+   "act",
+   "read",
+   "register"
+  ],
+  "Andersen216/dsh-whale-girl-live2d:.": [
+   "read",
+   "register"
+  ],
+  "xliaoy/DeepSeekHarness:app/src/main/assets/builtin-plugins/dsh-balance-panel": [
+   "register"
+  ],
+  "Yiheng-guo/dsh-boot-animation-pro:.": [
+   "register"
+  ],
+  "d-dev0101/open-sea-skin:.": [
+   "register"
+  ],
+  "02Muller25/dsh-api-balance:.": [
+   "register"
+  ],
+  "Jia-HuaWu/AIQuit:.": [
+   "read",
+   "register"
+  ],
+  "flizzywine/dsh-tavern:desktop-launcher": [
+   "register"
+  ],
+  "WZZNNE/DSH-CyberWorkStation:plugins/dsh-skin-loader": [
+   "register"
+  ],
+  "wecode-ai/Wegent:wework/dsh/terminal-runtime": [
+   "register"
+  ],
+  "GDWhisper/dsh-web-startup-auth:.": [
+   "read",
+   "register"
+  ],
+  "wecode-ai/Wegent:wework/dsh/electron-host": [
+   "register"
+  ],
+  "louke6572/dsh-whale-widget-plus:.": [
+   "act",
+   "read",
+   "register"
+  ],
+  "litestartup-com/dsh-api-gateway:.": [
+   "register"
+  ],
+  "aklnaaw/dsh-xiaoke-widget:.": [
+   "act",
+   "read",
+   "register"
+  ],
+  "WZZNNE/DSH-CyberWorkStation:plugins/dsh-quick-workspace": [
+   "act",
+   "read",
+   "register"
+  ],
+  "wecode-ai/Wegent:wework/dsh/plugin-runtime": [
+   "register"
+  ],
+  "chumingjun/dsh-harness-one:dsh-plugins/dsh-ccpg-document-preview": [
+   "register"
+  ],
+  "1420079678-ctrl/agent-body:workspace/plugins/dsh-anatomy-panel": [
+   "register"
+  ],
+  "ZHIGENGNIAO258/dsh-theme-tarkov:.": [
+   "register"
+  ],
+  "oh-my-dsh/dsh-plugin-upgrade-skill:benchmark/tasks/H9-dsh-web-alpha2/solution/target/packages/dsh-perf": [
+   "register"
+  ],
+  "webkubor/dsh-bloom-theme:.": [
+   "register"
+  ],
+  "XHR666/dsh-mpkg-wallpaper:.": [
+   "register"
+  ],
+  "ALPDM00/dsh-theme-mls-desktop:.": [
+   "register"
+  ],
+  "NativeDog1/dsh-boot-animation:.": [
+   "register"
+  ],
+  "WZZNNE/DSH-CyberWorkStation:plugins/dsh-price-hint": [
+   "register"
+  ],
+  "Noob-stupid/dsh-plugin-gating-hub:.": [
+   "register"
+  ],
+  "sryimnoob123/dsh-starter:plugins/dsh-boot-guard": [
+   "act",
+   "read",
+   "register"
+  ],
+  "losebird/dsh-plugin-market:.": [
+   "act",
+   "read",
+   "register"
+  ],
+  "baosfeng/my-dsh-plugins:plugins/dsh-my-observability": [
+   "register"
+  ],
+  "chumingjun/dsh-harness-one:dsh-plugins/dsh-ccpg-web": [
+   "register"
+  ],
+  "jimoto-no-llm/rustdsh:plugins/rdsh-web-cache": [
+   "register"
+  ],
+  "wingsky-1/dsh-plugin-hub:packages/dsh-notifier": [
+   "register"
+  ],
+  "niiang/dsh-kimino-theme:.": [
+   "act",
+   "register"
+  ],
+  "bychv/dsh-preset-enhance:packages/display-regex": [
+   "register"
+  ],
+  "Witherwithwinter/DeepSeek-Balance-Whale-Widget-Bowl:.": [
+   "act",
+   "read",
+   "register"
+  ],
+  "MeteorNOX/DeepSeek-Balance-Whale-Widget:.": [
+   "act",
+   "read",
+   "register"
+  ],
+  "wecode-ai/Wegent:wework/dsh/executor-runtime": [
+   "register"
+  ],
+  "gulagala001/oh-my-dsh:plugins/dsh-extensions": [
+   "act",
+   "register"
+  ],
+  "flizzywine/dsh-tavern:tavern-plugin/packages/dsh-tavern-image-bundled": [
+   "register"
+  ],
+  "chumingjun/dsh-harness-one:dsh-plugins/dsh-ccpg-brand": [
+   "register"
+  ],
+  "yxxbc/dsh-balance-plugin:.": [
+   "register"
+  ],
+  "cyanfish-x/dsh-live2d-pets:.": [
+   "act",
+   "read",
+   "register"
+  ],
+  "Nyasers/DSHana:packages/dsh/app": [
+   "read"
+  ],
+  "teloa-ai/teloa:packages/realtime-voice": [
+   "register"
+  ],
+  "AcidGr/dsh-web-lan-access:.": [
+   "register"
+  ],
+  "Fei2411/DeepSeek-Bot:app/engine": [
+   "act",
+   "register"
+  ],
+  "WSK-build/DSHBox:plugin-manager/dshbox-plugins/assets/plugins/dsh-mobile-adapt/plugin": [
+   "act",
+   "read"
+  ],
+  "ymh0000123/dsh-theme-endfield:.": [
+   "read"
+  ],
+  "Moresyl/dsh-studio:src-tauri/runtime-contract/dsh-studio-integration": [
+   "act",
+   "read",
+   "subscribe"
+  ],
+  "techflag/workdsh:packages/providers/identity-enterprise": [
+   "act"
+  ],
+  "Meredith2328/dsh-sticky-note:.": [
+   "act"
+  ],
+  "oh-my-dsh/dsh-plugin-upgrade-skill:benchmark/tasks/H8-fire-drill/solution/plugin/drill-web": [
+   "act"
+  ],
+  "oh-my-dsh/dsh-plugin-upgrade-skill:benchmark/tasks/M5-token-auth-smoke/solution/plugin": [
+   "act"
+  ],
+  "oh-my-dsh/dsh-plugin-upgrade-skill:benchmark/tasks/H14-mineru-api/solution/plugin": [
+   "act"
+  ],
+  "Ephemeral-AI-Lab/dsh-plugins:plugins/sidechat": [
+   "act"
+  ],
+  "xiajiajun516/dsh-config-manager:.": [
+   "act",
+   "read"
+  ],
+  "wssfk12138/dsh-damage-pulse:.": [
+   "act",
+   "read",
+   "register"
+  ],
+  "hytime/dsh-thinking-effort:.": [
+   "act",
+   "register"
+  ],
+  "memorax-ai/dsh-harmony:.": [
+   "register"
+  ],
+  "yunxiiQwQ/dsh-maid-whale-UI:maid-whale-webui": [
+   "register"
+  ],
+  "eleckoi/ElecKoi:packages/client/features/dsh-client-display-preferences": [
+   "act"
+  ],
+  "Tommy00748/dsh-theme-cyberpunk2077:.": [
+   "act",
+   "register"
+  ],
+  "GGBond2424648901/deep-whale-day-night-theme:.": [
+   "act"
+  ],
+  "superdesigndev/superdesign-skill:.": [
+   "register"
+  ],
+  "dhicoc/dsh-reverse-skill:.": [
+   "register"
+  ],
+  "ningbainb/Dcode:packages/dsh-runtime/vendor/dcode-zcode-skills": [
+   "register"
+  ],
+  "hyhmrright/brooks-lint:.": [
+   "register"
+  ],
+  "vinvcn/mattpocock-skills-zh-CN:dsh-plugin": [
+   "register"
+  ],
+  "dhicoc/dsh-chinese-traditional-wisdom-skill:.": [
+   "register"
+  ],
+  "harrylabsj/kiwi:integrations/plugins/kiwi-dsh-plugin": [
+   "register"
+  ],
+  "ItIsMixian/Orrery:adapters/deepseek-harness": [
+   "register"
+  ],
+  "zhu1090093659/dsh-trading:spikes/s2-skill-provider/spike-skill-pkg": [
+   "register"
+  ],
+  "gongyijie85/dsh-ponytail:.": [
+   "register"
+  ],
+  "zhaiyateng/dsh-design-skills:.": [
+   "register"
+  ],
+  "superdesigndev/treg:.": [
+   "register"
+  ],
+  "citrolabs/ego-lite:plugins/ego": [
+   "register"
+  ],
+  "MJorgin/dsh-media-skills:.": [
+   "register"
+  ],
+  "LayneChai/superpowers-dsh:.": [
+   "register"
+  ],
+  "linhay/harmony-next.skills:.": [
+   "register"
+  ],
+  "gongyijie85/mattpocock-skills-dsh:.": [
+   "register"
+  ],
+  "MarchLiu/hypatia:dsh-hypatia": [
+   "register"
+  ],
+  "zuoyunlai/lunheng-article-pipeline-dsh:.": [
+   "register"
+  ],
+  "akira399/dsh-godot-skill:.": [
+   "register"
+  ],
+  "fishzjp/qa-skills:.": [
+   "register"
+  ],
+  "nullptr-DZF/dsh-academic-research-skills:.": [
+   "register"
+  ],
+  "zhizhuodemao/ai-reverse-resources:dsh/js-reverse-plugin": [
+   "register"
+  ],
+  "xmake-io/xmake-skills:.": [
+   "register"
+  ],
+  "JimmyLv/bibigpt-skill:dsh-plugin": [
+   "register"
+  ],
+  "tririver/arc:.": [
+   "register"
+  ],
+  "Rimagination/scansci-pdf:dsh-plugin": [
+   "register"
+  ],
+  "w2112515/dsh-plugin-development:.": [
+   "register"
+  ],
+  "weishao2/tizhuang-agent-skills:.": [
+   "register"
+  ],
+  "Cerbur/clutch-dsh:packages/clutch-dsh-discuss": [
+   "register"
+  ],
+  "tjxj/dsh-wanghong-handwritten-ppt:.": [
+   "register"
+  ],
+  "PensiveFei/deep-read-summarize:.": [
+   "register"
+  ],
+  "majiayu000/vibeguard:plugins/dsh": [
+   "act",
+   "read"
+  ],
+  "ZhijunLStudio/SearchVidGen:packages/dsh-video-provider": [
+   "read"
+  ],
+  "songoao25/dsh-chatgpt-sub:.": [
+   "act",
+   "read"
+  ],
+  "songoao25/dsh-bottom-info-bar:.": [
+   "read"
+  ],
+  "Ephemeral-AI-Lab/dsh-plugins:plugins/coding-plan": [
+   "act"
+  ],
+  "Ephemeral-AI-Lab/dsh-plugins:plugins/coding-plan/grok": [
+   "act"
+  ],
+  "Ephemeral-AI-Lab/dsh-plugins:plugins/coding-plan/codex": [
+   "act"
+  ],
+  "xiaoxianyu-office/dsh-router-flash:.": [
+   "act",
+   "read"
+  ],
+  "myYangyunfan/dsh_desktop:dsh-desktop/assets/plugins/dsh-offpeak": [
+   "act"
+  ],
+  "PerryLink/dsh-permission-rules:.": [
+   "register"
+  ],
+  "zjunlp/LightRSI:components/adapters/deepseek-harness": [
+   "act",
+   "read",
+   "register"
+  ],
+  "zhu1090093659/dsh-web:market/shell/packages/dsh-web-plugins": [
+   "register"
+  ],
+  "wanghao9610/STAR:.dsh/commands/star": [
+   "register"
+  ],
+  "BrambleXu/dsh-annotate:.": [
+   "act",
+   "register"
+  ],
+  "Make0209/dsh-usage-stats:.": [
+   "read"
+  ],
+  "ParticleLight/dsh-all-usage:.": [
+   "read",
+   "subscribe"
+  ],
+  "fishensw/VLLM-SM75:ultra/source/console/plugins/dsh-watcher": [
+   "register"
+  ],
+  "eleckoi/ElecKoi:packages/host/runtime": [
+   "act",
+   "read"
+  ],
+  "jo32/DeepDeck:plugins/provider-aware-web": [
+   "act",
+   "read",
+   "register"
+  ],
+  "eleckoi/ElecKoi:packages/host/web-search-tavily": [
+   "register"
+  ],
+  "rogerdigital/dsh-searxng:.": [
+   "register"
+  ],
+  "firecrawl/dsh-firecrawl:.": [
+   "register"
+  ],
+  "youdotcom-oss/agent-skills:packages/dsh-plugin": [
+   "register"
+  ],
+  "maxwell-feng/dsh-tinyfish-search:.": [
+   "register"
+  ],
+  "jimoto-no-llm/rustdsh:plugins/rdsh-subagent-optimizer": [
+   "read",
+   "register"
+  ],
+  "LoserFox/distill:.": [
+   "act"
+  ],
+  "SeaOf0/dsh-redteam-model:plugins/dsh-product-subagents": [
+   "register"
+  ],
+  "SeaOf0/dsh-redteam-model:plugins/dsh-auto-advance": [
+   "read"
+  ],
+  "Zoria-Lind/dsh-token-optimizer:.": [
+   "act"
+  ],
+  "joejojoking-cloud/dsh-file-explorer:.": [
+   "act",
+   "read"
+  ],
+  "AskTheWay/dsh-jev-interceptor:.": [
+   "read"
+  ],
+  "taptap/instant-games-open-mcp:packages/dsh-maker": [
+   "register"
+  ],
+  "openma-ai/Martty:npm": [
+   "read"
+  ],
+  "xliaoy/DeepSeekHarness:app/src/main/assets/builtin-plugins/dsh-computer-use-android": [
+   "register"
+  ],
+  "zhu168/dsh-save-money:plugin": [
+   "act"
+  ],
+  "baosfeng/my-dsh-plugins:plugins/dsh-my-guardian": [
+   "act"
+  ]
+ }
+}

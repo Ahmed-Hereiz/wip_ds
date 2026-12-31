@@ -1,0 +1,6 @@
+bundle_id,event
+Karbo123/DSH-EvoResearch:packages/evoresearch-plugin,tools/pre-execute
+PerryLink/dsh-doublecheck:.,agent/turn-stopping
+Phant0Meow/dsh-meow-memory:.,agent/pre-step
+huiliyi37/dsh-tianshu-tui:.,user-questions/request
+zilliztech/memsearch:plugins/dsh,agent/pre-step

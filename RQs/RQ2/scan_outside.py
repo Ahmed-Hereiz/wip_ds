@@ -35,7 +35,7 @@ from pathlib import Path
 csv.field_size_limit(10**9)
 HERE = Path(__file__).resolve().parent
 PROJECT = HERE.parents[1]
-sys.path.insert(0, str(PROJECT / "experiment" / "RQ3"))
+sys.path.insert(0, str(PROJECT / "RQs" / "lib"))
 import code_scan  # noqa: E402
 
 OUT = HERE / "out"
